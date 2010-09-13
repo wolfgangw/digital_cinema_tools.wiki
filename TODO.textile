@@ -1,2 +1,3 @@
 * Check FFmpeg's handling of video bit-depths
-* Robust audio conform (resampling, bit-depth, mapping)
+* Robust audio conform (resampling, bit-depth, channel mapping)
+* Subtitles
