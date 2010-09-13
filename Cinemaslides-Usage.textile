@@ -1,7 +1,23 @@
 h2. Basic usage
 
+p. Cinemaslides lets you create digital slideshows real fast. Pick up your digital camera, shoot some people in the lobby and have them up on the big screen just before the main feature:
+
+@$ cinemaslides --type dcp Madeleine.jpg Happy_Birthday.wav@
+
+Cinemaslides has some defaults so the above will be 5 seconds long, a bit short. Throw some more pictures into the mix and let it play a bit longer:
+
+@$ cinemaslides -t dcp Happy_Birthday.wav Toddler_Madeleine.jpg First_Schoolday.jpg By_the_Sea.jpg Madeleine.jpg -x fade,1,10,1@
+
+where @-x@ (or its long form @--transition_and_timing@) lets you specify how long each image will hold and how the transition between images will be made.
+
 h2. Not so basic usage
+
+Coming up.
 
 h2. The asset depot
 
+Coming up.
+
 h2. And then what? GUI?
+
+Coming up.
