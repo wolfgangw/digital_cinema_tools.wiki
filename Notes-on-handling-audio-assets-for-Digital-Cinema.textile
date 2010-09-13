@@ -1,0 +1,3 @@
+"asdcplib":http://www.cinecert.com/asdcplib/ is a reference implementation of SMPTE and MXF Interop "Sound & Picture Track File" formats. You can use it in the command line to stuff digital cinema assets into MXF "containers", calculate message digests of these containers (needed in CPL and PKL), generate UUIDs, extract track essence etc.
+
+* Channel mapping for audio assets: DCI allows for 5.1, 6.1, 7.1 up to 14 + HI (hearing impaired listeners track) + VI (visually impaired listeners track). asdcplib's main tool *asdcp-test* maps given audio files in the order they appear on the command line.
