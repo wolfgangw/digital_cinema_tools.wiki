@@ -12,7 +12,7 @@ A basic workflow to create DCDMs/DCPs would include
 * Colorspace conversion from RGB to XYZ
 * Chromatic adaptation to the targeted white gamut (if necessary)
 * Gamma encoding to 2.6
-* Encoding to JPEG2000 codestream files (both lossy and lossless are viable)
+* Encoding to JPEG2000 codestream files (mathematically lossy)
 * Collecting assets (images, audio) in MXF containers/streams
 * Creating the basic infrastructure of a DCP (composition playlist, packing list, assetmap, volindex)
 
