@@ -3,4 +3,4 @@
 ** DPX to MJPEG: @for f in *.dpx; do convert $f ppm:-; done | ffmpeg -an -y -f image2pipe -vcodec ppm -i - -pix_fmt yuvj422p -vcodec mjpeg -qscale 1 out_mjpeg.mov@
 
 * "Using ImageMagick's -clut":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=15903#p57217
-* "Fred's Summed Area Tables or Integral Images":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=14092
+* "Fred Weinhaus' Summed Area Tables or Integral Images":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=14092
