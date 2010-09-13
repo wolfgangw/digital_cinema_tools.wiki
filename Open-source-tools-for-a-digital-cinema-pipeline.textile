@@ -1,4 +1,4 @@
-The following are basic building blocks for an ad-hoc digital cinema pipeline based on open source tools. Keep in mind that none of this is overly practical for production.
+The following are basic building blocks for an ad-hoc digital cinema pipeline based on open source tools. Keep in mind that none of this is overly practical for production, though.
 
 Key problem being the massive amount of cycles the JPEG2000 encoding consumes. There really is no way around dedicated hardware to solve this: There are FPGA/ASIC solutions (not easily affordable) and there is CUDA (on off-the-shelf GPUs, quite affordable) and the likes. I'll definitely be looking more into the latter. See "CUJ2K":http://cuj2k.sourceforge.net/index.html for an example -- alas, as of February 2010, CUJ2K v1.1 does not produce DCI compliant "Profile-3":http://www.digitalpreservation.gov/formats/fdd/fdd000211.shtml/ and "Profile-4":http://www.digitalpreservation.gov/formats/fdd/fdd000213.shtml codestreams. Maybe that can change.
 
