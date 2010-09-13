@@ -16,7 +16,7 @@ Like
 
 * How to convert sRGB (Gamma ~2.2) to XYZ (Gamma 2.6): "ImageMagick's":http://www.imagemagick.org/script/index.php convert, display and identify let you (among a gazillion things) perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
 
-Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindbloom.com/. See "RGB/XYZ Matrices":http://www.brucelindbloom.com/Eqn_RGB_XYZ_Matrix.html for RGB to XYZ color transform math and important notes.
+Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindbloom.com/. See "RGB/XYZ Matrices":http://www.brucelindbloom.com/Eqn_RGB_XYZ_Matrix.html for RGB <> XYZ color transform equations and important notes.
 
 For example 
 
