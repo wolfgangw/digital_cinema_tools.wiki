@@ -1,10 +1,21 @@
-The following are basic building blocks for an ad-hoc digital cinema pipeline based on open source tools. Keep in mind that none of this is overly practical for production, though.
+p. The following are basic building blocks for an ad-hoc digital cinema pipeline based on open source tools. Keep in mind that none of this is overly practical for production, though.
 
-Key problem being the massive amount of cycles the JPEG2000 encoding consumes. There is no way around dedicated hardware to solve this, really. Any general-purpose-CPU-based implementation will eventually fall behind the parallel computing power of specialized hardware, I reckon: There are FPGA/ASIC solutions (not easily affordable) and there is CUDA (on off-the-shelf GPUs, quite affordable) and the likes. I'll definitely be looking more into the latter. See "CUJ2K":http://cuj2k.sourceforge.net/index.html for an example -- alas, as of February 2010, CUJ2K v1.1 does not produce DCI compliant "Profile-3":http://www.digitalpreservation.gov/formats/fdd/fdd000212.shtml and "Profile-4":http://www.digitalpreservation.gov/formats/fdd/fdd000213.shtml codestreams. Maybe that can change.
+p. Key problem being the massive amount of cycles the JPEG2000 encoding consumes. There is no way around dedicated hardware to solve this, really. Any general-purpose-CPU-based implementation will eventually fall behind the parallel computing power of specialized hardware, I reckon: There are FPGA/ASIC solutions (not easily affordable) and there is CUDA (on off-the-shelf GPUs, quite affordable) and the likes. I'll definitely be looking more into the latter. See "CUJ2K":http://cuj2k.sourceforge.net/index.html for an example -- alas, as of February 2010, CUJ2K v1.1 does not produce DCI compliant "Profile-3":http://www.digitalpreservation.gov/formats/fdd/fdd000212.shtml and "Profile-4":http://www.digitalpreservation.gov/formats/fdd/fdd000213.shtml codestreams. Maybe that can change.
 
-Efficiency: Setting up a shell script to walk all those steps is as easy as it is inefficient. Every image file would be touched a number of times. Every step would involve disk access to and fro. Some of the tools are not multi-threaded. Etc.pp.
+p. Efficiency: Setting up a shell script to walk all those steps is as easy as it is inefficient. Every image file would be touched a number of times. Every step would involve disk access to and fro. Some of the tools are not multi-threaded. Etc.pp.
 
-Still, it's a perfectly viable process for tests and short features. And, most of all, it's a transparent process.
+p. Still, it's a perfectly viable process for tests and short features. And, most of all, it's a transparent process.
+
+p. Required steps:
+# Prepare the source material (Create an image sequence, wrap audio in Broadcast WAV container)
+# Linearize (s)RGB
+# Transform color from source color to XYZ (see this "nice visual CIE XYZ primer":http://www.youtube.com/watch?v=x0-qoXOCOow)
+# Chromatic adaptation to the targeted white point (need to understand the problem better, see [[White Gamut]])
+# Encode with SMPTE spec'd gamma (2.6)
+# Compress to JPEG2000 codestream files (The JPEG 2000 Profiles 3 and 4, used here, are lossy, btw)
+# Collect assets (images, audio) in MXF containers/streams
+# Create the basic infrastructure of a DCP (composition playlist, packing list, assetmap, volindex)
+
 
 * *How to create an image sequence from a video file*: "FFmpeg":http://ffmpeg.org/ and "MPlayer/Mencoder":http://www.mplayerhq.hu/design7/news.html are swiss army knives for pretty much anything you want to do with video and image sequences. In this context FFmpeg is used to create an image sequence from a given video file.
 
