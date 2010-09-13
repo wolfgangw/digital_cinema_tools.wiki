@@ -1,0 +1,8 @@
+# Download "opencinematools 1.1.2":http://opencinematools.googlecode.com/files/opencinematools-1.1.2-src.zip and unzip
+# Download "digital cinema tools scriptball":http://github.com/wolfgangw/digital_cinema_tools/archives/master (bunch of other stuff in there) and unzip or copy from raw view
+# Put @opencinematools-mpeg2_support.diff@ next to the opencinematools-1.1.2 dir
+
+@$ cat opencinematools-mpeg2_support.diff | patch -p0@
+@$ cd opencinematools-1.1.2/build/unix@
+@$ make all@
+@$ cp ../../bin/mk* [to ~/bin or wherever]@
