@@ -15,7 +15,7 @@ p. To establish an open platform for digital cinema production and distribution 
 
 p. The DCI[1] had realized that in order to create a platform good for decades to come they needed to adhere to tried and tested standards. As a result you can satisfy the requirements for DCDM[2]/DCP[3] mastering and authoring with a set of freely available (open source) tools. Which is the laudable kind of __Good Thing__ geeks feel irresistibly attracted to, like bears to the honey pot.
 
-p. Film production, on the technical side of the imaging part, is all about workflows. There are a number of parties involved: Cinematography/Acquisition, editorial, color mastering, archiving, delivery (film prints, digital cinema packages, BluRay/DVD, TV deliverables). When film production was a film-only process (up until the early 1990s) the steps and processes involved were, for the most part, clearly defined.
+p. Film production, on the technical side of the imaging part, is all about workflows. There are a number of parties involved: Cinematography/Acquisition, editorial, color mastering, archiving, delivery (film prints, digital cinema packages, BluRay/DVD, TV deliverables). When film production was a film-only process (up until the early 1990s) the steps and processes involved were, for the most part, clearly defined[4].
 
 p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility workflows must accomplish) in the age of digital became more flexible and less defined at the same time.
 [...]
@@ -42,3 +42,5 @@ fn1. Founding DCI members (2002): Disney, Fox, MGM, Paramount, Sony, Universal, 
 fn2. DCDM: __Digital Cinema Distribution Master__, collection of image, sound and subtitle/caption files ready (in compliance with SMPTE standards 428-1, 428-2, 428-3, 428-7, 428-9 and 428-10) for packaging.
 
 fn3. DCP: __Digital Cinema Package__, collection of, at least, one packing list and all its referenced assets. Possible assets are MXF containers with compressed (JPEG 2000) and optionally encrypted image and sound files, subtitle resources and playlists.
+
+fn4. A voice, coming from an unidentified lab, says __Define defined__. Right. Color timers were actually considered wizard magicians. It is outright stunning what they could achieve with the limited tools they had.
