@@ -24,7 +24,7 @@ Basically an image sequence (the film) is encoded to a well-defined, cinema-spec
 
 h2. Can I do it?
 
-"Absolutely":http://wiki.github.com/wolfgangw/digital_cinema_tools/open-source-tools-for-a-digital-cinema-pipeline. Keep in mind that Digital Cinema will not, through some magic spells, turn 8bpc material into smooth 12bpc delight. It will not make up for the shortcomings of your acquisition gear. It _might_ turn a dull story into epic drama, though, and it just _might_ deliver world peace in due time.
+"Absolutely":http://wiki.github.com/wolfgangw/digital_cinema_tools/open-source-tools-for-a-digital-cinema-pipeline. Keep in mind that Digital Cinema will not, through some magic spells, turn 8bpc material into smooth 12bpc delight. It will not make up for the shortcomings of your acquisition gear and post-production decisions. It _might_ turn a dull story into epic drama, though, and it just _might_ deliver world peace in due time.
 
 h2. 
 
