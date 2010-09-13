@@ -13,7 +13,7 @@ A basic workflow to create DCDMs/DCPs would include
 * Chromatic adaptation to the targeted white gamut (if necessary)
 * Gamma encoding to 2.6
 * Encoding to JPEG2000 codestream files (both lossy and lossless are viable)
-* Collecting the assets (images, audio) in MXF containers/streams
+* Collecting assets (images, audio) in MXF containers/streams
 * Creating the basic infrastructure of a DCP (composition playlist, packing list, assetmap, volindex)
 
 The required information and knowledge is somewhat buried in man-pages, specs and SMPTE papers. Post-production facilities in the business are, understandably and yet regrettably, not exactly eager to share experience and practices. However there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media. That is the point of the platform.
