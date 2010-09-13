@@ -19,4 +19,4 @@ I wonder: How will DAWs which can export multi-channel Broadcast WAV map discret
 *** -vn (disable video)
 *** -sn (disable subtitle)
 ** relevant sox options:
-*** -t wavpcm (see Peter Forret's comments at http://code.google.com/p/opencinematools/issues/detail?id=29#c0 and http://code.google.com/p/opencinematools/issues/detail?id=29#c2)
+*** -t wavpcm (see Peter Forret's comments at [http://code.google.com/p/opencinematools/issues/detail?id=29#c0] and [http://code.google.com/p/opencinematools/issues/detail?id=29#c2])
