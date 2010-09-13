@@ -1,3 +1,4 @@
+* "ImageMagick file magic for truetype fonts":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=16319
 * How to build asdcplib's S429-5-cgi.cpp (at least on my box):
 @$ cd $ASDCPLIB_CURRENT/src@
 @gcc -o S429-5-cgi S429-5-cgi.cpp -lkumu -lasdcp -D_FILE_OFFSET_BITS=64@
