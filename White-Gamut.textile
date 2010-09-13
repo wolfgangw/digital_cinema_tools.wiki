@@ -14,3 +14,4 @@ Well, what to make of that?
 
 Human vision is an immensely capable and fascinating system. Capable in terms of dynamic range, spatial resolution, "luminance awareness" etc. Fascinating in that it is the current __state of the art__ with a background of millions of years of merciless selection -- not seeing good, among other things, made you prey, end of story. None of our ancestors could have had bad vision. Granted, at least one prominent exception comes to mind ...
 
+One of the many fascinating aspects of human vision is its ability to perceive a color illuminated by midday light or by dusk light to be quite similar -- although the spectral energy of the 2 illuminants is quite different.
