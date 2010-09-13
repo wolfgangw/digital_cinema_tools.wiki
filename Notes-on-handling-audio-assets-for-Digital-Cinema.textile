@@ -13,8 +13,6 @@ Also see asdcplib's @src/AS_DCP.h@:
 @CF_CFG_2, // 6.1 (5.1 + center surround) with optional HI/VI@
 @CF_CFG_3, // 7.1 with optional HI/VI@
 
-I wonder: How will DAWs which can export multi-channel Broadcast WAV map discrete channels? Metadata? Stack order on the timeline?
-
 * *Notes for a ffmpeg/sox audio pipeline*:
 ** relevant ffmpeg options:
 *** -acodec (see available formats with "ffmpeg -formats", among those see pcm_s24daud/PCM D-Cinema audio signed 24-bit)
