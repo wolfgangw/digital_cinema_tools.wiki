@@ -37,6 +37,6 @@ fn1. Founding DCI members (2002): Disney, Fox, MGM, Paramount, Sony, Universal, 
 
 fn2. DCDM: __Digital Cinema Distribution Master__, collection of image, sound and subtitle/caption files ready (in compliance with SMPTE standards 428-1, 428-2, 428-3, 428-7, 428-9 and 428-10) for packaging.
 
-fn3. DCP: __Digital Cinema Package__, collection of, at least, one packing list and all its referenced assets. Possible assets are MXF containers with compressed (JPEG 2000) and optionally encrypted image and sound files, subtitle resources and playlists.
+fn3. DCP: __Digital Cinema Package__, collection of, at least, one packing list and all its referenced assets. Possible assets are MXF containers with compressed (JPEG 2000, MPEG2 elementary stream) and optionally encrypted image and sound essence, subtitle resources and playlists.
 
 fn4. A voice, coming from an unidentified lab, says __Define defined__. Right. Color timers were actually considered wizard magicians. It is outright stunning what they could achieve with the limited tools (in comparison to today's digital color kits) they had.
