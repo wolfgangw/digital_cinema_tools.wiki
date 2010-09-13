@@ -1,4 +1,4 @@
-This patch lets you use opencinematools (1.1.2, latest release as of April 2010) to wrap up MPEG2 essence in a DCP. Useful for a number of purposes. The patch is quite trivial in that it simply fills a bailout stub in oct with the according namespace and descriptors provided by "asdcplib":http://www.cinecert.com/asdcplib/ (CineCert's/John Hurst's standard AS-DCP library)
+This patch lets you use opencinematools (1.1.2, latest release as of April 2010) to wrap up MPEG2 (elementary stream) essence in a DCP. Useful for a number of purposes. The patch is quite trivial in that it simply fills a bailout stub in oct with the according namespace and descriptors provided by "asdcplib":http://www.cinecert.com/asdcplib/ (CineCert's/John Hurst's standard AS-DCP library)
 
 Read @[asdcplib]/src/KM_fileio.h@ (part @#ifndef KM_SMALL_FILES_OK@) for an explanation for the CFLAGS addition.
 
