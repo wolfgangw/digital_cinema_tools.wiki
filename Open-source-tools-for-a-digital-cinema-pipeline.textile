@@ -14,7 +14,7 @@ Like
 
 (TODO: Check FFmpeg's handling of bit-depths)
 
-* *How to convert sRGB (Gamma ~2.2) to XYZ (Gamma 2.6)*: "ImageMagick's":http://www.imagemagick.org/script/index.php *convert* lets you perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
+* *How to convert sRGB (Gamma ~2.2) to X'Y'Z' (Gamma 2.6)*: "ImageMagick's":http://www.imagemagick.org/script/index.php *convert* lets you perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
 
 Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindbloom.com/. See "RGB/XYZ Matrices":http://www.brucelindbloom.com/Eqn_RGB_XYZ_Matrix.html for RGB <> XYZ color transform equations and important notes.
 
