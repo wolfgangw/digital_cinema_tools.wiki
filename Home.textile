@@ -19,11 +19,16 @@ p. Film production, on the technical side of the imaging part, is all about work
 
 p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility workflows must accomplish) in the age of digital became more flexible and less defined at the same time.
 
-p. Because DCI was aiming for a well-defined digital cinema standard the engineers came up with a gatekeeper mechanism (my words) that would precede the authoring of digital cinema packages (digital equivalent of screening prints): It is called __Digital Cinema Distribution Master__ (DCDM) and consists of image, sound and subtitle/caption files with, for the most part, clearly defined properties.
+p. Because DCI was aiming for a well-defined digital cinema standard the engineers came up with a gatekeeper mechanism (my words) that would precede the authoring of digital cinema packages (digital equivalent of screening prints): It is called __Digital Cinema Distribution Master__ (DCDM) and consists of image, sound and subtitle/caption files with, for the most part, clearly defined properties:
 
-p. See [[Open source tools for a digital cinema pipeline]] for commandline examples.
+* Black and white levels, bits per color channel, transfer function, colorspace and aspect ratio for images
+* Bit depth, sample rate, channel count and reference level for sound
 
-p. The required information and knowledge is somewhat buried in man-pages, specs and SMPTE papers. However, there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media. That is the point of the platform.
+p. A DCDM is transformed -- via a meticulously defined process -- into a DCP.
+
+p. See [[Open source tools for a digital cinema pipeline]] for commandline examples (keeping in mind that, due to the nature of these ad-hoc examples, the border between DCDM and DCP can be rather blurry).
+
+p. The required information and knowledge is, while public, somewhat buried in man-pages, specs and SMPTE standards. However, there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media.
 
 Feedback, corrections, insights, code etc. very welcomed and much appreciated.
 Wolfgang Woehl
