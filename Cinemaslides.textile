@@ -4,5 +4,6 @@ p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/c
 
 Technically, it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's asdcplib, ImageMagick, MPlayer, OpenJPEG/Kakadu, opencinematools and bash.
 
-Run @cinemaslides --help@ to learn about options and parameters.
-Run @cinemaslides --examples@ to see a couple of example invocations.
+@cinemaslides --help@ to learn about options and parameters.
+@cinemaslides --examples@ to see a couple of example invocations.
+@cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides
