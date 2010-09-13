@@ -18,7 +18,7 @@ Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindblo
 
 For example (assuming sRGB source)
 
-@for f in *tiff; do echo $f; convert $f -alpha off -depth 12 -gamma 0.454545 -resize 2048x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -gamma 2.6 xyz-2.6-$f; done@
+@for f in *tiff; do echo $f; convert $f -alpha off -depth 12 -gamma 0.454545 -resize 1998x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -gamma 2.6 xyz-2.6-$f; done@
 
 takes all tiffs in the current directory, drops the alpha channel, adjusts bit-depth to the DCI spec'd 12 bits per component (depending on the material you throw at it this will truncate or pad least significant bits), decodes gamma (from sRGB's standard and approximated 2.2), scales to 2K (keeping the original aspect ratio), applies an sRGB to XYZ color transform and finally encodes to the DCI spec'd gamma of 2.6. (You want to transform color with linear values, hence the gamma decode, then the color transform and then the concluding gamma encode.)
 
