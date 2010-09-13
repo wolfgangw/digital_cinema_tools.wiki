@@ -2,7 +2,7 @@ The following are basic building blocks for an ad-hoc digital cinema pipeline ba
 
 Key problem being the massive amount of cycles the JPEG2000 encoding consumes. There really is no way around hardware to solve this: There are FPGA/ASIC solutions (not easily affordable) and there is CUDA (on off-the-shelf GPUs, quite affordable) and the likes. I'll definitely be looking more into the latter. See "CUJ2K":http://cuj2k.sourceforge.net/index.html for an example -- alas, as of February 2010, CUJ2K v1.1 does not produce DCI compliant Profile-3/4 codestreams. Maybe that can change.
 
-Efficency: Setting up a shell script to walk all those steps is as easy as it is inefficient. Every image file would be touched a number of times. Every step would involve disk access to and fro. Some of the tools are not multi-threaded. Etc.pp.
+Efficiency: Setting up a shell script to walk all those steps is as easy as it is inefficient. Every image file would be touched a number of times. Every step would involve disk access to and fro. Some of the tools are not multi-threaded. Etc.pp.
 
 Still, it's a perfectly viable process for tests and short features. And, most of all, it's a transparent process.
 
