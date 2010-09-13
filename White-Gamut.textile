@@ -4,7 +4,7 @@ bq. By using the XYZ color space, the SMPTE Standards and Recommended Practices 
 For example, if your DI mastering suite were set up in RGB for a D55 white point at 48 cd/m², projectors in current digital cinema exhibition practice, using the projector configuration file DCDM_XYZ_239, would not accurately reproduce the encoded master at peak white.
 Further, there is significant confusion between White Point, the color with maximum possible luminance, and Calibration White, a specific color chosen for calibration or verification purposes.
 
-One of the study group's tasks was to survey projector measured color gamuts in the field. The authors collected projector setup data from 245 projectors and conclude
+One of the study group's tasks was to survey projector measured color gamuts in the field. The authors collected projector setup data from 245 projectors and conclude:
 
 bq. There is a common perception that current Digital Cinema projectors have a native white point close to __Calibration White__. It can be clearly seen from Fig. 1 that this is not true because the projector native white points cluster away from __Calibration White__.
 
