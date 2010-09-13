@@ -4,6 +4,14 @@ p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/c
 
 p. Technically, it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's asdcplib, ImageMagick, MPlayer, OpenJPEG/Kakadu, opencinematools and bash.
 
+p. One thing that bugs me the most about it: For now cinemaslides creates full-length trackfiles which is kind of nuts for slideshows. One way to reduce size is to use _sparse assets_ -- minimum-length trackfiles (1 second each) and to reference those via reels for the full-length run of each slide.
+
 @cinemaslides --help@ to learn about options and parameters.
 @cinemaslides --examples@ to see a couple of example invocations.
 @cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
+
+p. Terrence Meiczinger had a terrific "idea":http://reduser.net/forum/showthread.php?p=607408#post607408:
+
+bq. I wonder if slideshows could also be achieved using timed-text tracks.
+
+p. Subtitles can be delivered in the form of PNG image files, referenced by subtitle trackfiles. They can be tiny, they can be the same size as the main picture essence. I wonder if there's a bpc limit in cinema servers' subtitling implementations? PNG can, I think, carry up to 16bpc, can have alpha. All in all, if this would fly the resulting DCP's would be very small and way more elegant. We'll see ...
