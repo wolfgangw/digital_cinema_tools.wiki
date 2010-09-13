@@ -14,4 +14,4 @@ p. Terrence Meiczinger had a terrific "idea":http://reduser.net/forum/showthread
 
 bq. I wonder if slideshows could also be achieved using timed-text tracks.
 
-p. Subtitles can be delivered in the form of PNG image files, referenced by subtitle trackfiles (Although: Maybe only the alpha channel is used?). They can be the same size as the main picture essence. I wonder if there's a bpc limit in cinema servers' subtitling implementations? PNG can, I think, carry up to 16bpc, can have alpha. All in all, if this would fly the resulting DCP's would be very small and way more elegant.
+p. Subtitles can be delivered in the form of PNG image files, referenced by subtitle trackfiles (Although: Maybe only the alpha channel is used? DCI specs are not explicit about this, unless I missed it). They can be the same size as the main picture essence. I wonder if there's a bpc limit in cinema servers' subtitling implementations? PNG can, I think, carry up to 16bpc, can have alpha. All in all, if this would fly the resulting DCP's would be very small and way more elegant.
