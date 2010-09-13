@@ -1,4 +1,5 @@
-* How to build asdcplib's S429-5-cgi.cpp (at least on my box :)
+* How to build asdcplib's S429-5-cgi.cpp (at least on my box):
+@$ cd $ASDCPLIB_CURRENT/src@
 @gcc -o S429-5-cgi S429-5-cgi.cpp -lkumu -lasdcp -D_FILE_OFFSET_BITS=64@
 * "asdcplib":http://www.cinecert.com/asdcplib/ 2010.05.13 - bug fixes, enhancements, v1.6.34 "Changed AudioDescriptor 'SampleRate' element name to 'EditRate' to make it consistent with the other types."
 
