@@ -1,1 +1,2 @@
 * "Calculate chromatic adaptation transformation matrices":http://github.com/wolfgangw/digital_cinema_tools/blob/master/chromatic_adaptation.rb. See [[White Gamut]] for more.
+* A script to calculate the 3x3 matrix needed to transform ITU REC. 709 to XYZ: "rec709-xyz_matrix.rb":http://github.com/wolfgangw/digital_cinema_tools/blob/master/rec709-xyz_matrix.rb
