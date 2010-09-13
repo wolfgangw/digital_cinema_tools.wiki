@@ -24,4 +24,6 @@ h2. Can I do it?
 
 "Absolutely":http://wiki.github.com/wolfgangw/digital_cinema_tools/open-source-tools-for-a-digital-cinema-pipeline. Keep in mind that Digital Cinema will not, through some magic spells, turn 8bpc material into smooth 12bpc delight. It will not make up for the shortcomings of your acquisition gear. It _might_ turn a dull story into epic drama, though, and it just _might_ deliver world peace in due time.
 
+h2. 
+
 fn1. _What's a release print got to do with anything?_ you might wonder. Well, in film preservation and restoration very often the only surviving materials are release prints. Also, when you deal with color film, a release print often is the only surviving color/contrast etc. reference. Think of a _day for night_ shot on camera negative: Without a release reference you might end up with a re-release which has a peculiar daylight scene noone ever saw before ... That's why the state of release prints matters.
