@@ -1,1 +1,5 @@
 * The Key Delivery Message (KDM) is an XML document that contains cryptographic information necessary to reproduce an encrypted composition. A KDM also contains metadata about the cryptographic information, such as the validity period and the associated Composition Playlist (CPL). The format of the KDM file is specified by [SMPTE-430-1-2006]. A KDM is a type of Extra-Theater Message (ETM), as specified by [SMPTE-430-3-2008]. ("Digital Cinema System Specification -- Compliance Test Plan, 3.2. Key Delivery Message example":http://www.dcimovies.com/DCI_CTP_v1_1.pdf)
+
+* [DCIP FLM] DCIP Facility List Message Non-Critical Extension
+* [SMPTE 430-3] SMPTE Standard 430-3 D-Cinema Operation-Generic Extra-Theatre Message Format
+* [SMPTE 430-7] SMPTE Standard 430-7 for D-Cinema: Facility List Message
