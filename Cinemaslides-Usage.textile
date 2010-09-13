@@ -12,7 +12,7 @@ where @-x@ (or its long form @--transition_and_timing@) lets you specify how lon
 
 Cinemaslides has (as of @v0.2010.09.06@) 3 basic transition types: Cut, fade in/out and crossfade.
 
-@[...] -x crossfade,2,10@ will take 2 seconds to blend from 1 image to the next which will then be held for 10 seconds.
+@[...] -x crossfade,2,10@ will take 2 seconds to blend from one image to the next which will then be held for 10 seconds.
 
 You can see how both these transition types imply the most basic transition type, the simple cut: Just say @0@ for the fade in/out or crossfade part, like @[...] -x fade,0,10,0@ or @[...] -x crossfade,0,10@.[1]
 
