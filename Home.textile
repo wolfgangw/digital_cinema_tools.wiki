@@ -1,8 +1,13 @@
 p. Hi and welcome.
 
-p. Here you'll find a growing collection of useful documents, [[scripts]] and [[notes]] which deal -- in the broadest sense -- with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is.
+p. Here you'll find a growing collection of useful documents, [[scripts]] and [[notes]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is.
 
-p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which houses an extensive film collection. In addition we restore and publish forgotten, so-called __lost__ gems of film history and provide daily screenings -- spanning film history in all of its fascinating diversity.[...]
+p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which houses an extensive film collection. In addition we restore and publish forgotten, so-called __lost__ gems of film history and provide daily screenings -- spanning film history in all of its fascinating diversity.
+
+p. What we take away, technically, from tracking down and screening thousands of film prints throughout the years, are two major trends:
+
+* Significant deterioration of most prints (not only old prints, mind you)
+* Serious -- and in extreme cases scientific -- effort and investment to restore historic works and produce new prints
 
 p. To establish an open platform for digital cinema production and distribution was the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
 
