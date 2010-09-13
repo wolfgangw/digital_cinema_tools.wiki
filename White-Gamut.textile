@@ -8,3 +8,9 @@ One of the study group's tasks was to survey projector measured color gamuts in 
 
 bq. There is a common perception that current Digital Cinema projectors have a native white point close to __Calibration White__. It can be clearly seen from Fig. 1 that this is not true because the projector native white points cluster away from __Calibration White__.
 
+Btw, see the "Wikipedia stub":http://en.wikipedia.org/wiki/Chromatic_adaptation for some background on chromatic adaptation.
+
+Well, what to make of that?
+
+Human vision is an immensely capable and fascinating system. Capable in terms of dynamic range, spatial resolution, "luminance awareness" etc. Fascinating in that it is the current __state of the art__ with a background of millions of years of merciless selection -- not seeing good, among other things, made you prey, end of story. None of our ancestors could have had bad vision. Granted, at least one prominent exception comes to mind ...
+
