@@ -1,0 +1,1 @@
+* "Calculate chromatic adaptation transformation matrices":http://github.com/wolfgangw/digital_cinema_tools/blob/master/chromatic_adaptation.rb. See [[White Gamut]] for more.
