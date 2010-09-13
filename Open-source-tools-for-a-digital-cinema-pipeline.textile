@@ -1,3 +1,11 @@
+The following are basic building blocks for an ad-hoc digital cinema pipeline based on open source tools. Keep in mind that none of this is practical for production.
+
+Key problem being the massive amount of cycles the JPEG2000 encoding consumes. There really is no way around hardware to solve this: There are FPGA/ASIC solutions (not easily affordable) and there is CUDA (on off-the-shelf GPUs, quite affordable) and the likes. I'll definitely be looking more into the latter. See "CUJ2K":http://cuj2k.sourceforge.net/index.html for an example -- alas, as of February 2010, CUJ2K v1.1 does not produce DCI compliant Profile-3/4 codestreams. Maybe that can change.
+
+Efficency: Setting up a shell script to walk all those steps is as easy as it is inefficient. Every image file would be touched a number of times. Every step would involve disk access to and fro. Some of the tools are not multi-threaded. Etc.pp.
+
+Still, it's a perfectly viable process for tests and short features. And, most of all, it's a transparent process.
+
 * How to create an image sequence from a video file: "FFmpeg":http://ffmpeg.org/ and "MPlayer/Mencoder":http://www.mplayerhq.hu/design7/news.html are swiss army knives for pretty much anything you want to do with video and image sequences. In this context FFmpeg is used to create an image sequence from a given video file.
 
 Like 
@@ -18,4 +26,6 @@ takes all tiffs in the current directory, drops the alpha channel, adjusts bit-d
 
 @image_to_j2k -cinema2K 24  -ImgDir XYZ -OutFor j2c@
 
-encodes all tiffs in XYZ/ to DCI compliant JPEG2000 codestream files (Suffix "j2c"). This is a lossy process as Profiles 3 and 4 specify maximum file sizes and bit rates of streams.
+encodes all tiffs in XYZ/ to DCI compliant JPEG2000 codestream files (Suffix "j2c"). This is (potentially) a lossy process as Profiles 3 and 4 specify maximum file sizes and bit rates of streams. Encoding time for a 2K tiff on a recent Intel core is around 2-4 seconds. That's around 5 days for a 100-minute feature. So there :)
+
+* Coming up: Wrapping image and audio essence into MXF containers and building a DCP infrastructure with "asdcplib":http://www.cinecert.com/asdcplib/ and "Open Cinema Tools":http://code.google.com/p/opencinematools/wiki/GettingStarted
