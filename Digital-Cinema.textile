@@ -2,7 +2,7 @@ _in progress..._
 
 h2. What is it?
 
-p. It's a platform. 
+p. It's a platform. Film history is -- among many other things -- a story of technical and artistic processes. Both evolutionary and revolutionary. 
 
 h2. How does it work?
 
