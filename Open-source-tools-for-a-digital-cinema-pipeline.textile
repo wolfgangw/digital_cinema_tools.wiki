@@ -18,7 +18,7 @@ Like
 
 Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindbloom.com/. See "RGB/XYZ Matrices":http://www.brucelindbloom.com/Eqn_RGB_XYZ_Matrix.html for RGB <> XYZ color transform equations and important notes.
 
-For example 
+For example (assuming sRGB source)
 
 @for f in *tiff; do echo $f; convert $f -alpha Off -depth 12 -gamma 0.454545 -resize 2048x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -gamma 2.6 xyz-2.6-$f; done@
 
