@@ -2,11 +2,11 @@ _in progress..._
 
 h2. What is it?
 
-p. It's a platform. Fully spec'd and standardized. High quality motion pictures in the age of files.
-
-p. 35mm is a _platform_. Film history is -- among many other things -- a story of technical and artistic processes. Both evolutionary and revolutionary. 
+p. It's a platform (Like 35mm film is a platform): Fully spec'd and standardized. High quality motion pictures in the age of files. The point of a platform is everyone involved knows how to use it. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage. Another aspect of the platform is its quality level. Once you've seen a standard digital cinema screening you will not miss film. The latter is disputed, naturally, like pretty much anything, be it the most obvious thing one could run into. I call it _labor pains_. They're finite and then a baby is born.
 
 h2. What's the benefit?
+
+* A digital cinema package (DCP, digital cinema's equivalent of a distribution print) can carry a number of sound/language versions, title versions, subtitles, even different edits of the film if it's called for. It's a very flexible format.
 
 * A digital cinema projector can be color-corrected. Which means producers -- for the first time in film history -- can actually get their graded colors back from theatre's screens. With 35mm projectors you could, of course, also correct color shifts introduced by the Xenon lamp, the mirror and the heat shield, but it's just not done. Ever saw a black and white feature on a changeover setup? Every reel change means a jump in color temperature. Sucks big time. With digital cinema projectors color correction and calibration is built-in.
 
@@ -16,6 +16,8 @@ h2. What's the benefit?
 
 h2. How does it work?
 
-
+Basically an image sequence (the film) is encoded to JPEG 2000. Packed up (alongside with sound and subtitles) in MXF containers and composed through the means of descriptive XML to what will be shown on the screen. These _compositions_ are what make a DCP such a powerful and flexible format because a DCP can carry a number of these. Final package gets copied onto harddrive, memory stick, optical medium, and ingested on a digital cinema server. Finally someone hits _Play_.
 
 h2. Can I do it?
+
+Absolutely. Keep in mind that Digital Cinema will not, through some magic spells, turn 8bpc material into smooth 12bpc delight. It will not make up for the shortcomings of your acquisition gear. It _might_ turn a dull story into epic drama, though, and it just _might_ deliver world peace in due time.
