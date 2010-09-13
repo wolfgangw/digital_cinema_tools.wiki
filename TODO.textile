@@ -1,0 +1,2 @@
+* Check FFmpeg's handling of video bit-depths
+* Robust audio conform (resampling, bit-depth, mapping)
