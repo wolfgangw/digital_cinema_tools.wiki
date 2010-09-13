@@ -1,4 +1,4 @@
-* openjpeg v2: @svn checkout http://openjpeg.googlecode.com/svn/trunk/ openjpeg-read-only@, has a Makefile
+* openjpeg v2: @svn checkout http://openjpeg.googlecode.com/svn/trunk/ openjpeg-read-only@
 * Sony SRX-R320 Xenon color primaries (x, y): R 0.68, 0.32 | G 0.265, 0.69 | B 0.15, 0.06
 * "DNxHD related post on ffmpeg-user:":http://archives.free.net.ph/message/20091126.015123.b2b38636.en.html
 ** DPX to DNxHD 36: @for f in *.dpx; do convert $f -depth 16 -sampling-factor 4:2:2 -interlace plane -resize 1920x1080! -size 1920x1080 yuv:-; done | ffmpeg -threads 8 -s 1920x1080 -pix_fmt yuv422p -f rawvideo -i - -vcodec dnxhd -b 36Mb -r 23.9760 -y -an out.mov@
