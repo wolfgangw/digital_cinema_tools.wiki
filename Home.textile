@@ -2,7 +2,7 @@ Hi and welcome.
 
 Here you'll find a growing collection of useful [[scripts]] and [[notes]] to set up an open source based pipeline for Digital Cinema Mastering. Read [[Mystery Meat]] to learn where the beef is.
 
-To establish an open platform for digital cinema production and distribution is the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm platform__ which has worked pretty good for almost a century.
+To establish an open platform for digital cinema production and distribution is the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform which has worked pretty good for almost a century.
 
 The DCI had realized that in order to create a platform good for decades to come they needed to adhere to tried and tested standards. As a result you can satisfy the requirements for DCDM/DCP mastering and production with a set of almost ubiquitous open source tools. Which is the laudable kind of __Good Thing__ geeks feel irresistibly attracted to, like bears to the honey pot.
 
