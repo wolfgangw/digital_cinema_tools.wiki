@@ -6,4 +6,4 @@ In order to map discrete 5.1 files you would tell asdcp-test to
 
 @asdcp-test -c audio.mxf audio_left.wav audio_right.wav audio_center.wav audio_low_frequency_effect.wav audio_left_surround.wav audio_right_surround.wav@
 
-because @L - R - C - LFE - LS - LR@ is the 6-channel mapping order specified in the DCI specs (See section __3.3.3 Channel Mapping__ for 6-channel and 8-channel mappings)
+because @L - R - C - LFE - LS - LR@ is the 6-channel mapping order specified in the "DCI specs":http://www.dcimovies.com/specification/index.tt2 (See section __3.3.3 Channel Mapping__ for 6-channel and 8-channel mappings)
