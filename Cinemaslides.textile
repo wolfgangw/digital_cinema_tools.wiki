@@ -10,7 +10,7 @@ p. Technically, it's a ruby script acting as glue and organizer between a number
 
 p. Cinemaslides provides a basic set of transitions: Cuts, Fades and Crossfades. The latter step through a sigmoid function which creates a much nicer look than linear transitioning. (If you love fades make sure to watch Almodóvar's _Los abrazos rotos_)
 
-p. By the way: As of now (v0.2010.09.05) there's no black _fill_ between fades. Which is a problem when you watch fades in a dark theater on a big screen because human vision adapts to darkness. There are a number of non-trivial effects going on when you watch dark images, surrounded by darkness. The darker the environment the stronger the effect, it seems. Thinking about automatically providing that fill (possibly in relation to fade-out duration). Coming up.
+p. By the way: As of now (v0.2010.09.05) there's no black _fill_ between fades. Which is a problem when you watch fades in a dark theater on a big screen because human vision adapts to darkness. There are a number of non-trivial effects going on when you watch dark images, surrounded by darkness. The darker the environment the stronger the effect, it seems. (Thinking about an option to automatically provide that fill, possibly in relation to fade-out duration.)
 
 p. Cinemaslides checks for and tells you about missing tools. It stores assets (frames that were cpu-expensive to create) in a depot and picks them up when they're eventually needed again. Instead of copying files it links to files whenever it makes sense.
 
