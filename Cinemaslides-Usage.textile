@@ -1,6 +1,6 @@
 h2. Basic usage
 
-h2. Advanced usage (as in _not so obvious usage_)
+h2. Not so basic usage
 
 h2. The asset depot
 
