@@ -1,3 +1,4 @@
+* Leonard Levy, over on "CML":http://www.cinematography.net/, mentioned how to fade-out your own vision: Close one eye and don't move your head. Stare at a single point. Avoid _looking_.
 * "The problems with wavelets":http://x264dev.multimedia.cx/?p=317
 * @-recolor@ and @-color-matrix@ related: "-recolor missing from options page":http://www.imagemagick.org/discourse-server/viewtopic.php?f=3&t=16312. Turns out the -recolor functionality actually moved to @magick/deprecate.c@ in ImageMagick 6.6.1 (which means it is still working).
 * Color-profiles-related post at "|magick-developers| about color-space management":http://studio.imagemagick.org/pipermail/magick-developers/2006-October/002666.html
