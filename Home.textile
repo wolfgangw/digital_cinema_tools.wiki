@@ -1,12 +1,19 @@
-Hi and welcome.
+p. Hi and welcome.
 
-Here you'll find a growing collection of useful [[scripts]] and [[notes]] to set up an open source based pipeline for [[Digital Cinema]] authoring. Read [[Mystery Meat]] to learn where the beef is.
+p. Here you'll find a growing collection of useful documents, [[scripts]] and [[notes]] which deal -- in the broadest sense -- with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is.
 
-To establish an open platform for digital cinema production and distribution is the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
+p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which houses an extensive film collection. In addition we restore and publish forgotten, so-called __lost__ gems of film history and provide daily screenings -- spanning film history in all of its fascinating diversity.[...]
 
-The DCI had realized that in order to create a platform good for decades to come they needed to adhere to tried and tested standards. As a result you can satisfy the requirements for DCDM/DCP mastering and production with a set of almost ubiquitous open source tools. Which is the laudable kind of __Good Thing__ geeks feel irresistibly attracted to, like bears to the honey pot.
+p. To establish an open platform for digital cinema production and distribution was the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
 
-A basic workflow to create DCPs includes
+p. The DCI[1] had realized that in order to create a platform good for decades to come they needed to adhere to tried and tested standards. As a result you can satisfy the requirements for DCDM[2]/DCP[3] mastering and authoring with a set of freely available (open source) tools. Which is the laudable kind of __Good Thing__ geeks feel irresistibly attracted to, like bears to the honey pot.
+
+p. Film production, on the technical side of the imaging part, is all about workflows. There are a number of parties involved: Cinematography/Acquisition, editorial, color mastering, archiving, delivery (film prints, digital cinema packages, BluRay/DVD, TV deliverables). When film production was a film-only process (up until the early 1990s) the steps and processes involved were, for the most part, clearly defined.
+
+p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility __workflows__ must accomplish) in the age of digital became more flexible and more complicated at the same time.
+[...]
+
+[rewrite]A basic workflow to create DCPs includes
 # Prepare the source material (Create an image sequence consisting of TIFF/DPX/Cineon files, wrap audio in Broadcast WAV container)
 # Linearize RGB
 # Transform color from source color to XYZ (see this "nice visual CIE XYZ primer":http://www.youtube.com/watch?v=x0-qoXOCOow)
@@ -18,7 +25,13 @@ A basic workflow to create DCPs includes
 
 See [[Open source tools for a digital cinema pipeline]] for commandline examples.
 
-The required information and knowledge is somewhat buried in man-pages, specs and SMPTE papers. Post-production facilities in the business are, understandably and yet regrettably, not exactly eager to share experience and practices. However there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media. That is the point of the platform.
+p. The required information and knowledge is somewhat buried in man-pages, specs and SMPTE papers. Post-production facilities in the business are, understandably and yet regrettably, not exactly eager to share experience and practices. However there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media. That is the point of the platform.[/rewrite]
 
-Feedback, insights, code etc. very welcomed and much appreciated.
+Feedback, corrections, insights, code etc. very welcomed and much appreciated.
 Wolfgang Woehl
+
+fn1. Founding DCI members (2002): Disney, Fox, MGM, Paramount, Sony, Universal, Warner
+
+fn2. DCDM: __Digital Cinema Distribution Master__, collection of image, sound and subtitle/caption files ready (in compliance with SMPTE standards 428-1, 428-2, 428-3, 428-7, 428-9 and 428-10) for packaging.
+
+fn3. DCP: __Digital Cinema Package__, collection of, at least, one packing list and all its referenced assets. These assets are MXF containers with compressed (JPEG 2000) and optionally encrypted image and sound files and subtitle resources.
