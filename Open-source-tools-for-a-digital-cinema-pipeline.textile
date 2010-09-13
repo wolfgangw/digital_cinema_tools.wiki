@@ -1,5 +1,21 @@
-* "FFmpeg":http://ffmpeg.org/ and "MPlayer/Mencoder":http://www.mplayerhq.hu/design7/news.html are swiss army knives for pretty much anything you want to do with video and image sequences. In this context FFmpeg is used to create an image sequence from a given video file. Like @ffmpeg -i video.m2v -f image2 -vcodec tiff %06d.tiff@
-(Need to check FFmpeg's handling of bit-depths)
+* How to create an image sequence from a video file: "FFmpeg":http://ffmpeg.org/ and "MPlayer/Mencoder":http://www.mplayerhq.hu/design7/news.html are swiss army knives for pretty much anything you want to do with video and image sequences. In this context FFmpeg is used to create an image sequence from a given video file.
 
-* "ImageMagick's":http://www.imagemagick.org/script/index.php convert, display and identify let you (among a gazillion things) perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
-For example @for f in *tif; do echo $f; convert $f -alpha Off -depth 12 -gamma 0.454545 -resize 2048x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -gamma 2.6 xyz-2.6-$f; done@ takes all tiffs in the current directory, drops the alpha channel, adjusts bit-depth to the DCI spec'd 12 bits per component, decodes gamma (from sRGB's standard and approximated 2.2), scales to 2K (keeping the original aspect ratio), applies an sRGB to XYZ color transform and finally encodes to the DCI spec'd gamma of 2.6. You want to color transform with linear values, hence the gamma decode, then the color transform and then the concluding gamma encode.
+Like 
+
+@ffmpeg -i video.m2v -f image2 -vcodec tiff %06d.tiff@
+
+(TODO: Check FFmpeg's handling of bit-depths)
+
+* How to convert sRGB (Gamma ~2.2) to XYZ (Gamma 2.6): "ImageMagick's":http://www.imagemagick.org/script/index.php convert, display and identify let you (among a gazillion things) perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
+
+For example 
+
+@for f in *tif; do echo $f; convert $f -alpha Off -depth 12 -gamma 0.454545 -resize 2048x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -gamma 2.6 xyz-2.6-$f; done@
+
+takes all tiffs in the current directory, drops the alpha channel, adjusts bit-depth to the DCI spec'd 12 bits per component (depending on the material you throw at it this will truncate or pad least significant bits), decodes gamma (from sRGB's standard and approximated 2.2), scales to 2K (keeping the original aspect ratio), applies an sRGB to XYZ color transform and finally encodes to the DCI spec'd gamma of 2.6. You want to color transform with linear values, hence the gamma decode, then the color transform and then the concluding gamma encode.
+
+* How to encode to DCI compliant JPEG2000 (Profiles 3 and 4): "OpenJPEG's":http://www.openjpeg.org/index.php?menu=main image_to_j2k implements JPEG Profiles 3 and 4 (for 2K and 4K material, respectively) and creates JPEG2000 codestream files.
+
+@image_to_j2k -cinema2K 24  -ImgDir XYZ -OutFor j2c@
+
+encodes all tiffs in XYZ/ to DCI compliant JPEG2000 codestream files (Suffix "j2c"). This is a lossy process as Profiles 3 and 4 specify maximum file sizes and bit rates of streams.
