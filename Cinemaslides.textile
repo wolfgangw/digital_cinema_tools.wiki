@@ -13,7 +13,7 @@ p. Another idea is to merely build new composition playlists targeting _fat_ sli
 @cinemaslides --help@ to learn about options and parameters.
 @cinemaslides --examples@ to see a couple of example invocations.
 @cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
-@cinemaslides -t dcp -x fade,0,0.0416666666666667,0 motion_sequence/@ works, too, in a sort of bass-ackwards way (quite inefficiently on a first run, though.) 
+@cinemaslides -t dcp -x fade,0,0.0416666666666667,0 motion_sequence/@ works, too, in a sort of bass-ackwards way. 
 
 p. Terrence Meiczinger had a terrific "idea":http://reduser.net/forum/showthread.php?p=607408#post607408:
 
