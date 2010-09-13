@@ -16,7 +16,7 @@ h2. What's the benefit?
 
 h2. How does it work?
 
-Basically an image sequence (the film) is encoded to JPEG 2000. Packed up (alongside with sound and subtitles) in MXF containers and composed through the means of descriptive XML to what will be shown on the screen. These _compositions_ are what make DCP such a powerful and flexible format because a DCP can carry a number of these. Final package gets copied onto harddrive, memory stick, optical medium, and ingested on a digital cinema server. Finally someone hits _Play_.
+Basically an image sequence (the film) is encoded to JPEG 2000. Packed up (alongside with sound and subtitles) in MXF containers and composed through the means of descriptive XML to what will be shown on the screen. These _compositions_ are what make DCP such a powerful and flexible format because a DCP can carry a number of them. Final package gets copied onto harddrive, memory stick, optical medium, and ingested on a digital cinema server. Finally someone hits _Play_.
 
 h2. Can I do it?
 
