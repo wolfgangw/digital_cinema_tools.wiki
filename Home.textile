@@ -4,7 +4,7 @@ p. Here you'll find a growing collection of useful documents, [[scripts]] and [[
 
 p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which houses an extensive film collection. In addition we restore and publish forgotten, so-called __lost__ gems of film history and provide daily screenings -- spanning film history in all of its fascinating diversity.
 
-p. What we take away, technically, from tracking down and screening thousands of film prints throughout the years, are two major trends:
+p. What we take away from tracking down and screening thousands of film prints throughout the years, are, from a technical point of view, two major trends:
 
 * Significant deterioration of most prints (not only old prints, mind you)
 * Serious and, in many cases, scientific effort and investment to restore and secure select historic works and produce new negatives and screening prints
