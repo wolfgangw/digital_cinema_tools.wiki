@@ -1,4 +1,4 @@
-* "TIFF tools":http://www.libtiff.org/tools.html
+* "TIFF tools":http://www.libtiff.org/tools.html (tiffinfo among those)
 * openjpeg v2: @svn checkout http://openjpeg.googlecode.com/svn/branches/v2/ openjpeg-read-only@
 * Sony SRX-R320 Xenon color primaries (x, y): R 0.68, 0.32 | G 0.265, 0.69 | B 0.15, 0.06
 * "DNxHD related post on ffmpeg-user:":http://archives.free.net.ph/message/20091126.015123.b2b38636.en.html
