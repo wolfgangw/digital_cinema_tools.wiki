@@ -17,10 +17,10 @@ p. The DCI[1] had realized that in order to create a platform good for decades t
 
 p. Film production, on the technical side of the imaging part, is all about workflows. There are a number of parties involved: Cinematography/Acquisition, editorial, color mastering, archiving, delivery (film prints, digital cinema packages, BluRay/DVD, TV deliverables). When film production was a film-only process (up until the early 1990s) the steps and processes involved were, for the most part, clearly defined.
 
-p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility __workflows__ must accomplish) in the age of digital became more flexible and less defined at the same time.
+p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility workflows must accomplish) in the age of digital became more flexible and less defined at the same time.
 [...]
 
-[rewrite]A basic workflow to create DCPs includes
+[...]A basic workflow to create DCPs includes
 # Prepare the source material (Create an image sequence consisting of TIFF/DPX/Cineon files, wrap audio in Broadcast WAV container)
 # Linearize RGB
 # Transform color from source color to XYZ (see this "nice visual CIE XYZ primer":http://www.youtube.com/watch?v=x0-qoXOCOow)
@@ -32,7 +32,7 @@ p. This changed dramatically with the advent of digital tools and processes. Con
 
 See [[Open source tools for a digital cinema pipeline]] for commandline examples.
 
-p. The required information and knowledge is somewhat buried in man-pages, specs and SMPTE papers. Post-production facilities in the business are, understandably and yet regrettably, not exactly eager to share experience and practices. However there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media. That is the point of the platform.[/rewrite]
+p. The required information and knowledge is somewhat buried in man-pages, specs and SMPTE papers. Post-production facilities in the business are, understandably and yet regrettably, not exactly eager to share experience and practices. However there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media. That is the point of the platform.[...]
 
 Feedback, corrections, insights, code etc. very welcomed and much appreciated.
 Wolfgang Woehl
