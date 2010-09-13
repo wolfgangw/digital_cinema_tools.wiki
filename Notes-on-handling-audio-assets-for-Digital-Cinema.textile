@@ -10,4 +10,11 @@ because @L - R - C - LFE - LS - LR@ is the 6-channel mapping order specified in 
 
 I wonder: How will DAWs which can export multi-channel Broadcast WAV map discrete channels? Metadata? Stack order on the timeline?
 
-* *Notes for a ffmpeg/sox audio pipeline*
+* *Notes for a ffmpeg/sox audio pipeline*:
+** relevant ffmpeg options:
+*** -acodec (see available formats with "ffmpeg -formats", among those see pcm_s24daud/PCM D-Cinema audio signed 24-bit)
+*** -map (set stream mapping from input streams to output streams)
+*** -ar (set the audio sampling frequency)
+*** -ac (set the number of audio channels)
+*** -vn (disable video)
+*** -sn (disable subtitle)
