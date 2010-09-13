@@ -1,4 +1,4 @@
-@2010 Mar 14@ See "patch":http://github.com/wolfgangw/digital_cinema_tools/blob/master/opencinematools-mpeg2_support.diff for MPEG2 essence support for "opencinematools 1.1.2":http://code.google.com/p/opencinematools/
+@2010 Mar 14@ See "patch":http://github.com/wolfgangw/digital_cinema_tools/blob/master/opencinematools-mpeg2_support.diff and "how to apply":http://wiki.github.com/wolfgangw/digital_cinema_tools/mpeg2-essence-support-for-opencinematools-112 for MPEG2 essence support for "opencinematools 1.1.2":http://code.google.com/p/opencinematools/
 
 @2010 Feb 26@ See "rec709-xyz_matrix.rb":http://github.com/wolfgangw/digital_cinema_tools/blob/master/rec709-xyz_matrix.rb for a script to calculate the 3x3 matrix needed to transform ITU REC. 709 to XYZ.
 
