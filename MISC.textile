@@ -1,5 +1,6 @@
+* @-recolor@ and @-color-matrix@ related: "-recolor missing from options page":http://www.imagemagick.org/discourse-server/viewtopic.php?f=3&t=16312. Turns out the -recolor functionality actually moved to @magick/deprecate.c@ in ImageMagick 6.6.1 (which means it is still working).
 * Color-profiles-related post at "|magick-developers| about color-space management":http://studio.imagemagick.org/pipermail/magick-developers/2006-October/002666.html
-* "tiff:alpha=associated":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=16530&sid=04be2d02b6cd5c639b74db3c22a30050#p60486
+* "tiff:alpha=associated":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=16530
 * "ImageMagick file magic for truetype fonts":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=16319
 Example ~/.magick/magic.xml to solve the issue:
 @<?xml version="1.0" encoding="UTF-8"?>@
