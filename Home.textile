@@ -11,7 +11,7 @@ A basic workflow to create DCPs would include
 # Linearize RGB
 # Transform color from source color to XYZ
 # Chromatic adaptation to the targeted white gamut (need to understand the problem better, see [[White Gamut]])
-# Encode DCI spec'd gamma (2.6)
+# Encode with DCI spec'd gamma (2.6)
 # Encode to JPEG2000 codestream files (The JPEG 2000 Profiles 3 and 4, used here, are lossy, btw)
 # Collect assets (images, audio) in MXF containers/streams
 # Create the basic infrastructure of a DCP (composition playlist, packing list, assetmap, volindex)
