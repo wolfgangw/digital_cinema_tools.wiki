@@ -1,9 +1,13 @@
-p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides is a commandline-tool to build slideshows and pack them up as "digital cinema packages (DCPs)":http://wiki.github.com/wolfgangw/digital_cinema_tools/digital-cinema. It has preview modes to check how transitions (fades, crossfades, cuts) and timings play out. It -- or rather "ImageMagick":http://www.imagemagick.org/script/index.php, source of endless awesomeness -- conforms a wide range of image types to cinema specs and tries to be smart and fast (Couple of todo's lurking right there). Also, it is a work in progress (wrt sound, 3D).
+p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides is a commandline-tool to build slideshows and pack them up as "digital cinema packages (DCPs)":http://wiki.github.com/wolfgangw/digital_cinema_tools/digital-cinema. It has preview modes to check how transitions (fades, crossfades, cuts) and timings play out.
 
-p. Technically, it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes), opencinematools and bash.
+p. It -- or rather "ImageMagick":http://www.imagemagick.org/script/index.php, source of endless awesomeness, as well as "Sound eXchange":http://sox.sourceforge.net/ -- conforms a wide range of image and audio files to cinema specs and tries to be smart and fast (Couple of todo's lurking right there).
+
+p. Also, it is a work in progress (wrt 3D). Thanks go out to Ronan Delacroix for discussion and patches wrt cinemaslides' audio section.
+
+p. Technically, it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, SoX, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes), opencinematools and bash.
 
 p. Cinemaslides provides a basic set of transitions: Cuts, Fades and Crossfades. The latter step through a sigmoid function which creates a much nicer look than linear transitioning. (If you love fades make sure to watch Almodóvar's _Los abrazos rotos_)
-By the way: As of now (v0.2010.08.01) there's no black fill between fades. Which is a problem when you watch fades in a dark theater on a big screen because human vision tends to "burn in" images. The darker the environment the stronger the effect, it seems. I'm thinking about a solid algorithm to automatically provide that fill (possibly in relation to fade-out duration). Coming up.
+By the way: As of now (v0.2010.09.05) there's no black fill between fades. Which is a problem when you watch fades in a dark theater on a big screen because human vision tends to "burn in" images. The darker the environment the stronger the effect, it seems. Thinking about automatically providing that fill (possibly in relation to fade-out duration). Coming up.
 
 p. Cinemaslides checks for and tells you about missing tools. It stores assets (frames that were cpu-expensive to create) in a depot and picks them up when they're eventually needed again. Instead of copying files it links to files whenever it makes sense.
 
@@ -22,4 +26,4 @@ p. Something to get you started:
 @cinemaslides --help@ to learn about options and parameters.
 @cinemaslides --examples@ to see a couple of example invocations.
 @cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
-@cinemaslides -t dcp -x fade,0,0.0416666666666667,0 motion_sequence/@ works, too, in a sort of bass-ackwards way. 
+@cinemaslides -t dcp -x fade,0,0.0416666666666667,0 motion_sequence/ audio.wav@ works, too, in a sort of bass-ackwards way. 
