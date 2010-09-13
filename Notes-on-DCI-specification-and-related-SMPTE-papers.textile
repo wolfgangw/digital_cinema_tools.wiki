@@ -1,4 +1,4 @@
-* "Theater black: SMPTE 431-24 assumes a theater black of 0.024 cd/m²"
+* Theater black: "SMPTE 431-24 assumes a theater black of 0.024 cd/m²"
 Gamma: "It is important to note that the selection of the value 2.6 has nothing to do with the physics or electronics of any display device. The decision was made based on the ability to encode the luminance values at a modulation that will not limit the quality of the encoded images. Although the emphasis has been on a 5000:1 sequential contrast, the gamma value of 2.6 will not be a limiting factor in image quality, even if a future projector were to reach a sequential contrast of 1,000,000:1
 Source: "Color Processing for Digital Cinema 1: Background, Encoding and Decoding Equations, Encoding Primaries, and the Exponent (1/2.6)":http://www.smpte.org/journal/?p=2652 by Thomas O. Maier
 
