@@ -1,6 +1,6 @@
 h2. What is it?
 
-p. It's a platform (Like 35mm film is a platform): Fully spec'd and standardized. High quality motion pictures in the age of files. The point of a platform is everyone involved knows how to use it. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage. Another aspect of the platform is its quality level. Once you've seen a standard digital cinema screening you will not miss film. The latter is disputed, naturally, like pretty much anything, be it the most obvious thing one could run into. I call it _labor pains_. They're finite and then a baby is born.
+p. It's a platform (Like 35mm film is a platform): Fully spec'd and standardized. High quality motion pictures in the age of files. The point of a platform is everyone involved knows how to use it. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage. Another aspect of the platform is its quality level. Once you've seen a standard digital cinema screening you will not miss film. The latter is disputed, naturally, like pretty much anything, be it the most obvious thing one could run into. It's what they call _labor pains_. They're finite and then a baby is born.
 
 p. By the way, __Avatar__ ran on ~26.000 screens worldwide. 8000 of those were Digital Cinema screens (7.382 digital 3D, 553 digital 2D). Baby is out of school already.
 
