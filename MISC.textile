@@ -14,9 +14,9 @@ Example ~/.magick/magic.xml to solve the issue:
 @<magicmap>@
 @<magic name="TTF" offset="0" target="\000\001\000\000"/>@
 @</magicmap>@
-* How to build asdcplib's S429-5-cgi.cpp (at least on my box):
+* How to build asdcplib's S429-5-cgi.cpp:
 @$ cd $ASDCPLIB_CURRENT/src@
-@gcc -o S429-5-cgi S429-5-cgi.cpp -lkumu -lasdcp -D_FILE_OFFSET_BITS=64@
+@make S429-5-cgi@ (Terrence, thanks for insisting :)
 * "asdcplib":http://www.cinecert.com/asdcplib/ 2010.05.13 - bug fixes, enhancements, v1.6.34 "Changed AudioDescriptor 'SampleRate' element name to 'EditRate' to make it consistent with the other types."
 
 This will break building opencinematools-1.1.2. Change opencinematools-1.1.2/src/mkcpl:592
