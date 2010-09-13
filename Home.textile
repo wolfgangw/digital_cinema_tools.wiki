@@ -4,7 +4,7 @@ Here you'll find a growing collection of useful [[scripts]] and [[notes]] to set
 
 To establish an open platform for digital cinema production and distribution is the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
 
-The DCI had realized that in order to create a platform good for decades to come they needed to adhere to tried and tested standards. As a result you can satisfy the requirements for DCDM/DCP mastering and production with a set of almost ubiquitous open source tools. Which is the laudable kind of __Good Thing__ geeks feel irresistibly attracted to, like bears to the honey pot.
+The DCI had realized that in order to create a platform good for decades to come they needed to adhere to tried and tested standards. Plus every now and then big players (MGM, Paramount, Sony, Fox, Universal, Disney and Warner in this case) seem to regard sitting down together and smoking out what's good for business in general beneficial. As a result you can satisfy the requirements for DCDM/DCP mastering and production with a set of almost ubiquitous open source tools. Which is the laudable kind of __Good Thing__ geeks feel irresistibly attracted to, like bears to the honey pot.
 
 A basic workflow to create DCPs includes
 # Prepare the source material (Create an image sequence consisting of TIFF/DPX/Cineon files, Audio in Broadcast WAV container)
