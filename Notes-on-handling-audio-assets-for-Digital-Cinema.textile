@@ -8,6 +8,11 @@ In order to map discrete 5.1 files you would tell asdcp-test to
 
 because @L - R - C - LFE - LS - LR@ is the 6-channel mapping order specified in the "DCI specs":http://www.dcimovies.com/specification/index.tt2 (See section __3.3.3 Channel Mapping__ for 6-channel and 8-channel mappings).
 
+Also see asdcplib's @src/AS_DCP.h@:
+@CF_CFG_1, // 5.1 with optional HI/VI@
+@CF_CFG_2, // 6.1 (5.1 + center surround) with optional HI/VI@
+@CF_CFG_3, // 7.1 with optional HI/VI@
+
 I wonder: How will DAWs which can export multi-channel Broadcast WAV map discrete channels? Metadata? Stack order on the timeline?
 
 * *Notes for a ffmpeg/sox audio pipeline*:
