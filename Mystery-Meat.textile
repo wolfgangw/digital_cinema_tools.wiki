@@ -1,1 +1,3 @@
+@February 21st, 2010@ See [[Open source tools for a digital cinema pipeline]] for a sort-of step-by-step DCP pipeline.
+
 @January 17th, 2010@ You're looking at an initial commit to the repository. Right now there is "chromatic_adaptation.rb":http://github.com/wolfgangw/digital_cinema_tools/blob/master/chromatic_adaptation.rb to play with chromatic adaptation numbers. This might be useful when targeting a specific white gamut of digital cinema projectors. See [[White Gamut]] for some notes on the problem.
