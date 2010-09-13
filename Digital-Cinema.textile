@@ -2,7 +2,17 @@ _in progress..._
 
 h2. What is it?
 
-p. It's a platform. Film history is -- among many other things -- a story of technical and artistic processes. Both evolutionary and revolutionary. 
+p. It's a platform. Fully spec'd and standardized. High quality motion pictures in the age of files.
+
+p. 35mm is a _platform_. Film history is -- among many other things -- a story of technical and artistic processes. Both evolutionary and revolutionary. 
+
+h2. What's the benefit?
+
+* A digital cinema projector can be color-corrected. Which means producers -- for the first time in film history -- can actually get their graded colors back from theatre's screens. With 35mm projectors you could, of course, also correct color shifts introduced by the Xenon lamp, the mirror and the heat shield, but it's just not done. Ever saw a black and white feature on a changeover setup? Every reel change means a jump in color temperature. Sucks big time. With digital cinema projectors color correction and calibration is built-in.
+
+* No more mutilated prints. What _some_ projectionists do to film prints goes well beyond a motion picture engineer's worst nightmares. I'm telling you, you would not believe what some people come up with when they're asked to handle a film print. Prints with perfect changeover cues get the _Big X Scratch_ treatment -- not once, but many times. Up to entire scenes go missing at reel boundaries. Show up again in random places -- if you're lucky. Headers and tails get mixed up. Tail 3 ends up as header 4. Accordingly prints are being shown in mixed up order. Over and over. Emulsion gets licked (Yes: A mouth, saliva and a film print going in-fighting) to see whether it's, well, the emulsion side. Prints are dragged through projectors that haven't been touched ever again after installation, let alone _cleaned_.  Some prints clearly are stored outside, without cans, in the dirt. Some prints have obviously been attacked with weapons -- I don't even want to have a clue as for why and how, but the scars leave no other explanation. Some projectionists in the game are wizards: They figured out ways to destroy _polyester_ prints, like on the first screening (Try to tear a piece of polyester leader. It's hard.). All in all: It's nothing short of a miracle we have _any_ artifacts left from the vast terrain of film history. Digital cinema ends this. Pristine image quality from day 1 until the end of time.
+
+* It's inherently and potentially cheap to hit the big screen with no/low/modest budget productions.
 
 h2. How does it work?
 
