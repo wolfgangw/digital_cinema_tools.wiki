@@ -15,7 +15,7 @@ p. And yet another way would be what Terrence Meiczinger casually "mentions":htt
 
 bq. I wonder if slideshows could also be achieved using timed-text tracks.
 
-p. That would be quite elegant, indeed. 8 bpc only, though.
+p. That should be quite elegant, indeed. 8 bpc only, though.
 
 p. Something to get you started:
 
