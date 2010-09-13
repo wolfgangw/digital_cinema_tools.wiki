@@ -26,4 +26,4 @@ h2. Can I do it?
 
 h2. 
 
-fn1. _What's a release print got to do with anything?_ you might wonder. Well, in film preservation and restoration very often the only surviving materials are release prints. Also, when you deal with color film, a release print often is the only surviving color/contrast etc. reference. Think of a _day for night_ shot on camera negative: Without a release reference you might end up with a re-release which has a peculiar daylight scene noone ever saw before ... That's why the state of release prints matters.
+fn1. _What's a release print got to do with anything?_ you might wonder. Well, in film preservation and restoration very often the only surviving materials are release prints. Also, when you deal with color film, a release print often is the only surviving color/contrast etc. reference. Think of a _day for night_ shot on camera negative: Without a release reference you might end up with a re-release which has a peculiar daylight scene noone ever saw before ... So, apart from the obvious shortcomings for contemporary audiences, that's why the state of release prints matters.
