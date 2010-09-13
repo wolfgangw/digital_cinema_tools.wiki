@@ -7,9 +7,9 @@ p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which house
 p. What we take away, technically, from tracking down and screening thousands of film prints throughout the years, are two major trends:
 
 * Significant deterioration of most prints (not only old prints, mind you)
-* Serious and, in many cases, scientific effort and investment to restore historic works and produce new prints
+* Serious and, in many cases, scientific effort and investment to restore and secure select historic works and produce new screening prints
 
-p. So, while some select works enjoy proper attention and care, large parts of our film heritage are literally doomed. This is mostly due to the lack of incentive: [...]
+p. In other words: While some select works enjoy proper attention and care, large parts of our film heritage are literally doomed, mostly due to the lack of incentive and the significant costs of re-releases to screening prints (which begin to deteriorate the moment they leave the lab).
 
 p. To establish an open platform for digital cinema production and distribution was the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
 
@@ -41,4 +41,4 @@ fn1. Founding DCI members (2002): Disney, Fox, MGM, Paramount, Sony, Universal, 
 
 fn2. DCDM: __Digital Cinema Distribution Master__, collection of image, sound and subtitle/caption files ready (in compliance with SMPTE standards 428-1, 428-2, 428-3, 428-7, 428-9 and 428-10) for packaging.
 
-fn3. DCP: __Digital Cinema Package__, collection of, at least, one packing list and all its referenced assets. These assets are MXF containers with compressed (JPEG 2000) and optionally encrypted image and sound files and subtitle resources.
+fn3. DCP: __Digital Cinema Package__, collection of, at least, one packing list and all its referenced assets. Possible assets are MXF containers with compressed (JPEG 2000) and optionally encrypted image and sound files, subtitle resources and playlists.
