@@ -16,6 +16,10 @@ Cinemaslides has (as of @v0.2010.09.06@) 3 basic transition types: Cut, fade in/
 
 You can see how both these transition types imply the most basic transition type, the simple cut: Just say @0@ for the fade in/out or crossfade part, like @[...] -x fade,0,10,0@ or @[...] -x crossfade,0,10@.[1]
 
+_Wait_, you might wonder, _we have a 4K digital cinema projector and the Scope aspect ratio on these looks stunning_. While any 4K DCI projector can, of course, play 2K material (cinemaslides defaults to 2K) out of the box, you can also say
+
+@$ cinemaslides -t dcp --size 4k --aspect scope [...]@. If your source material has the resolution 4K stills will look glorious indeed.
+
 h2. Not so basic usage
 
 Coming up.
