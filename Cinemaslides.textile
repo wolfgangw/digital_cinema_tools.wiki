@@ -9,7 +9,8 @@ p. Also, it is a work in progress (e.g. no 3D slideshows yet). Thanks go out to 
 p. Technically, it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, SoX, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes), opencinematools and bash.
 
 p. Cinemaslides provides a basic set of transitions: Cuts, Fades and Crossfades. The latter step through a sigmoid function which creates a much nicer look than linear transitioning. (If you love fades make sure to watch Almodóvar's _Los abrazos rotos_)
-By the way: As of now (v0.2010.09.05) there's no black fill between fades. Which is a problem when you watch fades in a dark theater on a big screen because human vision tends to "burn in" images. The darker the environment the stronger the effect, it seems. Thinking about automatically providing that fill (possibly in relation to fade-out duration). Coming up.
+
+p. By the way: As of now (v0.2010.09.05) there's no black _fill_ between fades. Which is a problem when you watch fades in a dark theater on a big screen because human vision adapts to darkness. There are a number of non-trivial effects going on when you watch dark images, surrounded by darkness. The darker the environment the stronger the effect, it seems. Thinking about automatically providing that fill (possibly in relation to fade-out duration). Coming up.
 
 p. Cinemaslides checks for and tells you about missing tools. It stores assets (frames that were cpu-expensive to create) in a depot and picks them up when they're eventually needed again. Instead of copying files it links to files whenever it makes sense.
 
