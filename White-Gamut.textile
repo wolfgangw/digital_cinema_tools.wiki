@@ -14,6 +14,6 @@ Well, what to make of that?
 
 Human vision is an immensely capable and fascinating system. Capable in terms of dynamic range, spatial resolution, "luminance awareness" etc. Fascinating in that it is the current __state of the art__ with a background of millions of years of merciless selection -- not seeing good, among other things, made you prey, end of story. None of our ancestors could have had bad vision. Granted, at least one prominent exception comes to mind ...
 
-One of the many fascinating aspects of human vision is its ability to perceive an object illuminated by midday light or by dusk light to be quite similar in color -- although the spectral energy of the 2 illuminants is quite different. You can take pictures of stuff in varying light conditions (no auto white-balance, of course) and crop out color patches. Put them next to each other and compare what you see with your subjective perception at the time.
+One of the many fascinating aspects of human vision is its ability to perceive an object illuminated by midday light or by dusk light to be quite similar in color -- although the spectral energy of the 2 illuminants is quite different. You can take pictures of stuff in varying light conditions (auto white-balance off) and crop out color patches. Put them next to each other and compare what you see with your subjective perception at the time.
 
 (to be continued: What Glenn Kennel says about white points in digital cinema. What the specs say.)
