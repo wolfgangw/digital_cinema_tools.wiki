@@ -9,7 +9,7 @@ The DCI had realized that in order to create a platform good for decades to come
 A basic workflow to create DCPs includes
 # Prepare the source material (Create an image sequence consisting of TIFF/DPX/Cineon files, Audio in Broadcast WAV container)
 # Linearize RGB
-# Transform color from source color to XYZ
+# Transform color from source color to XYZ ("nice visual CIE XYZ primer":http://www.youtube.com/watch?v=x0-qoXOCOow)
 # Chromatic adaptation to the targeted white point (need to understand the problem better, see [[White Gamut]])
 # Encode with DCI spec'd gamma (2.6)
 # Encode to JPEG2000 codestream files (The JPEG 2000 Profiles 3 and 4, used here, are lossy, btw)
