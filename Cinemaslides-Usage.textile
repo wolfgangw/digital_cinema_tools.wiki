@@ -8,7 +8,11 @@ Cinemaslides has some defaults so the above will be 5 seconds long, a bit short.
 
 @$ cinemaslides -t dcp Happy_Birthday.wav Toddler_Madeleine.jpg First_Schoolday.jpg By_the_Sea.jpg Madeleine.jpg -x fade,1,10,1@
 
-where @-x@ (or its long form @--transition_and_timing@) lets you specify how long each image will hold and how the transition between images will be made.
+where @-x@ (or its long form @--transition_and_timing@) lets you specify how long each image will hold and how the transition between images will be made: Fade in for 1 second, hold for 10 seconds, fade out for another second.
+
+Cinemaslides has (as of v0.2010.09.06) 3 basic transition types: Cut, fade in/out and crossfade.
+
+@[...] -x crossfade,2,10@ will take 2 seconds to blend from 1 image to the next which will then be held for 10 seconds.
 
 h2. Not so basic usage
 
