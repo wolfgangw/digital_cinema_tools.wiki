@@ -1,4 +1,4 @@
-* "[magick-developers] about color-space management":http://studio.imagemagick.org/pipermail/magick-developers/2006-October/002666.html
+* Color-profiles-related post at "|magick-developers| about color-space management":http://studio.imagemagick.org/pipermail/magick-developers/2006-October/002666.html
 * "tiff:alpha=associated":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=16530&sid=04be2d02b6cd5c639b74db3c22a30050#p60486
 * "ImageMagick file magic for truetype fonts":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=16319
 Example ~/.magick/magic.xml to solve the issue:
