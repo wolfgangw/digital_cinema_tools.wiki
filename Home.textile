@@ -17,7 +17,7 @@ p. The DCI[1] had realized that in order to create a platform good for decades t
 
 p. Film production, on the technical side of the imaging part, is all about workflows. There are a number of parties involved: Cinematography/Acquisition, editorial, color mastering, archiving, delivery (film prints, digital cinema packages, BluRay/DVD, TV deliverables). When film production was a film-only process (up until the early 1990s) the steps and processes involved were, for the most part, clearly defined.
 
-p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility __workflows__ must accomplish) in the age of digital became more flexible and more complicated at the same time.
+p. This changed dramatically with the advent of digital tools and processes. Connecting the dots (which is what intra- and inter-facility __workflows__ must accomplish) in the age of digital became more flexible and less defined at the same time.
 [...]
 
 [rewrite]A basic workflow to create DCPs includes
