@@ -8,6 +8,8 @@ p. Cinemaslides checks for and tells you about missing tools. It stores assets (
 
 p. One thing that bugs me about it: For now cinemaslides creates full-length trackfiles which is kind of nuts for slideshows. One way to reduce size is to use _sparse assets_ -- minimum-length trackfiles (1 second each) and to reference those via reels for the full-length run of each slide. To do.
 
+p. Another idea is to merely build new composition playlists targeting _fat_ slideshow essence already ingested on a cinema server. Like daily remixes.
+
 @cinemaslides --help@ to learn about options and parameters.
 @cinemaslides --examples@ to see a couple of example invocations.
 @cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
