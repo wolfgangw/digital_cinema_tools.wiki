@@ -1,6 +1,6 @@
 Hi and welcome.
 
-Here you'll find a growing collection of useful [[scripts]] and [[notes]] to set up an open source based pipeline for "Digital Cinema":[[digital-cinema]] authoring. Read [[Mystery Meat]] to learn where the beef is.
+Here you'll find a growing collection of useful [[scripts]] and [[notes]] to set up an open source based pipeline for [[Digital Cinema]] authoring. Read [[Mystery Meat]] to learn where the beef is.
 
 To establish an open platform for digital cinema production and distribution is the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
 
