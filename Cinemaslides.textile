@@ -6,7 +6,7 @@ p. It -- or rather "ImageMagick":http://www.imagemagick.org/script/index.php, so
 
 p. Also, it is a work in progress (e.g. no 3D slideshows yet). Thanks go out to Ronan Delacroix for discussion and patches wrt cinemaslides' audio section.
 
-p. Technically, it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, SoX, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes) and bash.
+p. Technically it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, SoX, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes) and bash.
 
 p. Apart from expressing my affection for slideshows Cinemaslides also serves as some sort of testbed for _Dietrich_, which will be awesome :)
 
