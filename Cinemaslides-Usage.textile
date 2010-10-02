@@ -10,7 +10,7 @@ Cinemaslides has some defaults so the above will be 5 seconds long, a bit short.
 
 where @-x@ (or its long form @--transition_and_timing@) lets you specify how long each image will hold and how the transition between images will be made: Fade in for 1 second, hold for 10 seconds, fade out for another second.
 
-Cinemaslides has (as of @v0.2010.09.06@) 3 basic transition types: Cut, fade in/out and crossfade.
+Cinemaslides has (as of @v0.2010.10.02@) 3 basic transition types: Cut, fade in/out and crossfade.
 
 @[...] -x cut,5@ will splice images (each with 5 seconds at full level) together.
 
