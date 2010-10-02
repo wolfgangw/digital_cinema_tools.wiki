@@ -18,13 +18,17 @@ Cinemaslides has (as of @v0.2010.09.06@) 3 basic transition types: Cut, fade in/
 
 @[...] -x crossfade,2,10@ will take 2 seconds to blend from one image to the next which will then be held for 10 seconds.
 
-_Wait_, you might wonder, _we have a 4K digital cinema projector and the Scope aspect ratio on these looks stunning_. While any 4K DCI projector can, of course, play 2K material (cinemaslides defaults to 2K) out of the box, you can also say
+While any 4K DCI projector can play 2K material out of the box, you can also say
 
 @$ cinemaslides -t dcp --size 4k --aspect scope [...]@. If your source material has the resolution 4K stills will look glorious indeed.
 
 h2. Not so basic usage
 
-Coming up.
+You know how motion pictures are actually __rapid slideshows__, right? Which means you can use Cinemaslides to wrap up a feature film for digital cinema distribution:
+
+@$ cinemaslides --type dcp --dcp-out /path/to/big/disk/my_short_film --title "My short film" --kind short --aspect flat --size 2k --fps 24 --dont-check /store/dcdm/image/* /store/dcdm/audio/audio.wav -x cut,0.0416666666666667@
+
+where @0.0416666666666667@ (1 second/24 frames) specifies the duration of each frame in a 24-fps motion picture (You can round to @0.042@).
 
 h2. The asset depot
 
