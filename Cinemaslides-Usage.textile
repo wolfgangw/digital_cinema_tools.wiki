@@ -33,7 +33,7 @@ where @0.0416666666666667@ (1 second/24 frames) specifies the duration of each f
 * Another not so obvious option is @--wrap-stereoscopic@. Use it to create a (monoscopic) slideshow that will play on 3D projector presets. Cinemaslides will adjust encoding parameters and MXF creation in order to create a fully compliant __3D__ DCP. This can be useful if you have monoscopic source material that needs to be shown as part of a 3D presentation, avoiding lengthy projector preset switches.
 Keep in mind that this option is used exclusively for wrapping monoscopic essence. @cinemaslides left_eye.tiff right_eye.tiff@ is not a feature. Yet :)
 
-* When you specify an existing output location for your DCP (with @--dcp-out <path>@ or @-o <path>@) Cinemaslides checks whether the location already carries some DCP content and asks you what to do. You can choose to extend the existing DCP and Cinemaslides will update the packing list and asset map to carry all compositions within. Not exactly uber-useful but it can be a neat way to pack up a number of compositions.
+* When you specify an existing output location for your DCP (with @--dcp-out <path>@ or @-o <path>@) Cinemaslides checks whether the location already carries some DCP content and asks you what to do. You can choose to extend the existing DCP and Cinemaslides will update the packing list and the asset map. Not exactly uber-useful but it can be a neat way to pack up a number of compositions.
 
 h2. The asset depot
 
