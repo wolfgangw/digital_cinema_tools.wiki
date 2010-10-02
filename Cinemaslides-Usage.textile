@@ -28,7 +28,9 @@ You know how motion pictures are actually __rapid slideshows__, right? Which mea
 
 @$ cinemaslides --type dcp --dcp-out /path/to/big/disk/my_short_film --title "My short film" --kind short --aspect flat --size 2k --fps 24 --dont-check /store/dcdm/image/* /store/dcdm/audio/audio.wav -x cut,0.0416666666666667@
 
-where @0.0416666666666667@ (1 second/24 frames) specifies the duration of each frame in a 24-fps motion picture (You can round to @0.042@).
+where @0.0416666666666667@ (1 second/24 frames) specifies the duration of each frame in a 24-fps motion picture (You can round to @0.042@). The @--dont-check@ option skips the informative file checks (you already know everything about the frames of your motion sequence).
+
+Another not so obvious option is @--wrap-stereoscopic@. Use it to create a (monoscopic) slideshow that will play on 3D projector presets. Cinemaslides will adjust encoding parameters and MXF creation in order to create a fully compliant __3D__ DCP. This can be useful if you have monoscopic source material that needs to be shown as part of a 3D presentation, avoiding lengthy projector preset switches.
 
 h2. The asset depot
 
