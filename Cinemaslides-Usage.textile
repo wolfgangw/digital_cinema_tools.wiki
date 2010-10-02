@@ -24,7 +24,7 @@ While any 4K DCI projector can play 2K material out of the box, you can also say
 
 h2. Not so basic usage
 
-You know how motion pictures are actually __rapid slideshows__, right? Which means you can use Cinemaslides to wrap up a feature film for digital cinema distribution:
+You know how motion pictures are actually __rapid slideshows__, right? Which means you can use Cinemaslides to wrap up a feature film for digital cinema:
 
 @$ cinemaslides --type dcp --dcp-out /path/to/big/disk/my_short_film --title "My short film" --kind short --aspect flat --size 2k --fps 24 --dont-check /store/dcdm/image/* /store/dcdm/audio/audio.wav -x cut,0.0416666666666667@
 
