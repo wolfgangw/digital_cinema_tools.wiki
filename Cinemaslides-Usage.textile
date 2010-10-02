@@ -12,9 +12,11 @@ where @-x@ (or its long form @--transition_and_timing@) lets you specify how lon
 
 Cinemaslides has (as of @v0.2010.09.06@) 3 basic transition types: Cut, fade in/out and crossfade.
 
-@[...] -x crossfade,2,10@ will take 2 seconds to blend from one image to the next which will then be held for 10 seconds.
+@[...] -x cut,5@ will splice images (each with 5 seconds at full level) together.
 
-You can see how both these transition types imply the most basic transition type, the simple cut: Just say @0@ for the fade in/out or crossfade part, like @[...] -x fade,0,10,0@ or @[...] -x crossfade,0,10@.[1]
+@[...] -x fade,1,10,1@ will fade in for 1 second, hold for 10, fade out for 1.
+
+@[...] -x crossfade,2,10@ will take 2 seconds to blend from one image to the next which will then be held for 10 seconds.
 
 _Wait_, you might wonder, _we have a 4K digital cinema projector and the Scope aspect ratio on these looks stunning_. While any 4K DCI projector can, of course, play 2K material (cinemaslides defaults to 2K) out of the box, you can also say
 
@@ -31,7 +33,3 @@ Coming up.
 h2. And then what? GUI?
 
 Coming up.
-
-h2. 
-
-fn1. Should Cinemaslides have an explicit @-x cut,<duration>@ argument? Probably :)
