@@ -16,6 +16,8 @@ h2. What's the benefit?
 
 * Pristine image quality from opening night until the end of time. No more mutilated prints. What some projectionists do to film prints goes well beyond a motion picture engineer's worst nightmares: Prints with perfect changeover cues get the _big X scratch_ treatment -- not once, but many times. Up to entire scenes go missing at reel boundaries. Show up again in random places -- if you're lucky. Headers and tails get mixed up. Tail 3 ends up as header 4. Emulsion gets licked to see whether it's, well, the emulsion side (sic). Prints are dragged through projectors that haven't been taken proper care of, ever. All in all: It's nothing short of a miracle we have _any_  film history artefacts left.[1] Digital cinema ends this.
 
+* Digital cinema offers strong content protection which in turn allows for easy distribution. As opposed to film prints that are being accompanied by security personnel.
+
 * With digital cinema it's inherently easy and cheap to reach the big screen with no/low/modest budget productions. Current quotes from post facilities and labs offering digital cinema services might suggest the opposite. But this will change, you can bet on that.
 
 h2. How does it work?
