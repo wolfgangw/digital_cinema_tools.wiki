@@ -28,6 +28,8 @@ p. A DCDM is transformed -- via a meticulously defined process -- into a DCP.
 
 p. See [[Open source tools for a digital cinema pipeline]] for commandline examples (keeping in mind that, due to the nature of these ad-hoc examples, the border between DCDM and DCP can be rather blurry).
 
+p. See [[Cinemaslides]] for a DIY glue tool to create slideshow (or motion picture, for that matter) DCPs.
+
 p. The required information and knowledge is, while public, somewhat buried in man-pages, specs and SMPTE standards. However, there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media.
 
 Feedback, corrections, insights, code etc. very welcomed and much appreciated.
