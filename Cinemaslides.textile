@@ -1,4 +1,4 @@
-p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides is a commandline-tool to build slideshows and pack them up as "digital cinema packages (DCPs)":http://wiki.github.com/wolfgangw/digital_cinema_tools/digital-cinema. It has preview modes to check how transitions (fades, crossfades, cuts) and timings play out.
+p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides is a commandline-tool to build slideshows and pack them up as "digital cinema packages (DCPs)":http://wiki.github.com/wolfgangw/digital_cinema_tools/digital-cinema. It has preview modes to check how transitions (fades, crossfades, cuts) and timings play out. If you must you can also tell Cinemaslides to go 24fps-carousel-berserk and pack up your motion picture[1].
 
 p. Look at [[cinemaslides usage]] for examples and tips.
 
@@ -33,4 +33,7 @@ p. Something to get you started:
 @cinemaslides --help@ to learn about options and parameters.
 @cinemaslides --examples@ to see a couple of example invocations.
 @cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
-@cinemaslides -t dcp -x fade,0,0.0416666666666667,0 motion_sequence/ audio.wav@ works, too, in a sort of bass-ackwards way. 
+
+h2. 
+
+fn1. @cinemaslides --type dcp -x fade,0,0.0416666666666667,0 motion_sequence/ audio.wav@ (frame duration 1/24th of a second) 
