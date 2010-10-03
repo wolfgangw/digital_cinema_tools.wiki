@@ -8,11 +8,11 @@ p. [[Cinemaslides]] lets you create digital slideshows real fast. Pick up your d
 
 @cinemaslides --type dcp Happy_Birthday.wav Toddler_Madeleine.jpg First_Schoolday.jpg By_the_Sea.jpg Madeleine.jpg -x fade,1,10,1@
 
-where @-x@ (or its long form @--transition-and-timing@) lets you specify how long each image will hold and how the transition between images will be made: @-x fade,1,10,1@ means fade in for 1 second, hold for 10 seconds, fade out for another second. Separate those numbers with comma (no spaces).
+where @-x@ (or its long form @--transition-and-timing@) lets you specify how long each image will hold and how the transition between images will be made: @-x fade,1,10,2@ means fade in for 1 second, hold for 10 seconds, fade out for 2 seconds. Separate those numbers with comma (no spaces).
 
 [[Cinemaslides]] handles options rather liberally: You can specify them in any order and many options can be specified in short or long form. See @cinemaslides --help@ (or @cinemaslides -h@ for that matter) for all the gory details.
 
-[[Cinemaslides]] (as of @v0.2010.10.02@) offers 3 basic transition types: Cut, fade in/out and crossfade.
+[[Cinemaslides]] offers 3 basic transition types: Cut, fade in/out and crossfade.
 
 @[...] -x cut,5@ will splice images (each with 5 seconds at full level) together.
 
