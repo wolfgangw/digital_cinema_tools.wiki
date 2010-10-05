@@ -37,9 +37,13 @@ Keep in mind that this option is used exclusively for wrapping monoscopic essenc
 
 * When you specify an existing output location for your DCP (with @--dcp-out <path>@ or @-o <path>@) [[Cinemaslides]] checks whether the location already carries some DCP content and asks you what to do. You can choose to extend the existing DCP and [[Cinemaslides]] will update the packing list and the asset map. Not exactly uber-useful but it can be a neat way to pack up a number of compositions.
 
-h2. Previews
+h2. Using previews
 
-Coming up
+Because making a DCP is quite CPU-expensive [[Cinemaslides]] offers previews, which are less expensive to render. Previews let you check whether your images need some cropping, timings of fades/crossfades and hold times, aspect ratios etc. There are 2 types of previews:
+
+* A montage summary which will display all your images in thumbnail form. [[Cinemaslides]] will always fit your images, no matter what dimensions (aspect ratios), into a target container. Standard containers are 1:1.85 (2K@1998x1080 or 4K@3996x2160), 1:2.39 (2K@2048x858 or 4K@4096x1716). This means it will pad images with differing dimensions. The montage summary gives you a chance to check the results of that padding early on, without spending too many CPU-cycles on it.
+
+* Slideshow previews which will play back the actual slideshow. Use @--type preview@ for half size and @--type fullpreview@ for full size. There's a catch: Previews (as of v0.2010.10.05) are hardcoded to use 8bpc renders. This means with previews you can't fully judge image quality, given your source material has exceeding tonality.
 
 h2. The asset depot
 
