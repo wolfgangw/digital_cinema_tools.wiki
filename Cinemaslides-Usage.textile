@@ -39,7 +39,9 @@ Keep in mind that this option is used exclusively for wrapping monoscopic essenc
 
 h2. The asset depot
 
-Coming up.
+The high quality level offered by digital cinema carries a price tag: Material needs to be color-transformed and compressed and encoded to a JPEG 2000 codestream. [[Cinemaslides]] pushes the price even higher by rendering fades and crossfades. CPU-wise these are rather expensive operations. For any given material you want to do this __once and once only__.
+
+[[Cinemaslides]] solves this by storing expensive frames in a directory (__the asset depot__). Whenever a specific state of an image is needed it checks whether that frame already exists in the asset depot. [[Cinemaslides]] carefully checks files and processing targets to make sure it can uniquely match those frames.
 
 h2. And then what? GUI?
 
