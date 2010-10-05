@@ -51,7 +51,7 @@ You benefit from this the moment you reuse frames. Consider an image that fades 
 
 Audio elements live in their own asset depot. Again [[Cinemaslides]] will check for existing audio edits (matched by length, bitrate etc.) and reuse.
 
-The asset depot can collect -- depending on your usage -- a significant amount of files. For example, if you use [[Cinemaslides]] to create a standard motion DCP all elements of your image sequence will be stored in the asset depot, conformed to digital cinema specs. While you can delete the asset depot anytime you will want to think about possible reuse, re-authoring etc. before you do so. (By the way: Use @--dont-check@ for motion DCPs which will skip file checks for type and aspect ratio on startup.)
+The asset depot can collect, depending on your usage, a significant amount of files. For example, if you use [[Cinemaslides]] to create a standard motion DCP all elements of your image sequence will be stored in the asset depot, conformed to digital cinema specs. While you can delete the asset depot anytime you will want to think about possible reuse, re-authoring etc. before you do so. (By the way: Use @--dont-check@ for motion DCPs which will skip file checks for type and aspect ratio on startup.)
 
 h2. And then what? GUI?
 
