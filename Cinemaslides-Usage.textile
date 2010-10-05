@@ -57,6 +57,8 @@ Audio elements live in their own asset depot. Again [[Cinemaslides]] will check 
 
 The asset depot can collect, depending on your usage, a significant amount of files. For example, if you use [[Cinemaslides]] to create a standard motion DCP all elements of your image sequence will be stored in the asset depot, conformed to digital cinema specs. While you can delete the asset depot anytime you will want to think about possible reuse, re-authoring etc. before you do so. (By the way: Use @--dont-check@ for motion DCPs which will skip file checks for type and aspect ratio on startup.)
 
+By default [[Cinemaslides]] will create a working directory for its needs, located at @HOME/cinemaslidesdir@ (@HOME@ is your home directory, on linux systems something like @/home/<your login>@). This directory holds the asset depot and directories for preview files (which are just links to files in the asset depot). You can tell it to use another location by putting something like @export CINEMASLIDESDIR=/big/disk/slideshows@ in your @bashrc@ (a resource and configuration file for your bash shell. See @HOME/.bashrc@ and mind the @.@ in @.bashrc@).
+
 h2. And then what? GUI?
 
 Coming up.
