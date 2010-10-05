@@ -47,7 +47,11 @@ The high quality level offered by digital cinema carries a price tag: Material n
 
 [[Cinemaslides]] solves this by storing expensive frames in a directory (the asset depot). Whenever a specific state of an image is needed it checks whether that frame already exists in the asset depot. [[Cinemaslides]] carefully checks files and processing targets to make sure it can uniquely match those frames.
 
+You benefit from this the moment you reuse frames. Consider an image that fades in for 2 seconds. For a 24-fps slideshow [[Cinemaslides]] will render 48 frames, ranging from black to full level. All of these frames are stored in the asset depot. While you're previewing you realize a 1-second fade might be more like it. [[Cinemaslides]] calculates the required levels and checks the asset depot for pre-rendered files. Turns out it will roughly pick up every 2nd frame from the stored 48 frames instead of re-rendering. __Roughly__ because float math implementation sometimes misses by a notch.
 
+Audio elements live in their own asset depot. Again [[Cinemaslides]] will check for existing audio edits (matched by length, bitrate etc.) and reuse.
+
+The asset depot 
 
 h2. And then what? GUI?
 
