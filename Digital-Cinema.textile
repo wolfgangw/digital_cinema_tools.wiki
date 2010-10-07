@@ -1,5 +1,7 @@
 h2. What is it?
 
+p. Digital Cinema will replace film projection within the decade.
+
 p. It's a platform (Like 35mm film is a platform): Fully spec'd and standardized. High quality motion pictures in the age of files.
 
 p. One of the key points of a platform is: Everyone knows how to use it and it works the same everywhere. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage.
