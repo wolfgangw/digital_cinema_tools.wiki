@@ -4,7 +4,7 @@ p. Look at [[cinemaslides usage]] for examples and tips.
 
 p. It -- or rather "ImageMagick":http://www.imagemagick.org/script/index.php, source of endless awesomeness, as well as "Sound eXchange":http://sox.sourceforge.net/ -- conforms a wide range of image and audio files to cinema specs and tries to be smart and fast (Couple of todo's lurking right there).
 
-p. Also, it is a work in progress (e.g. no 3D slideshows yet). Thanks go out to Ronan Delacroix for discussion and patches wrt cinemaslides' audio section.
+p. Also, it is a work in progress (e.g. no 3D slideshows yet. It _can_ wrap slides as stereoscopic packages, though). Thanks go out to Ronan Delacroix for discussion and patches wrt cinemaslides' audio section.
 
 p. Technically it's a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, SoX, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes) and bash.
 
