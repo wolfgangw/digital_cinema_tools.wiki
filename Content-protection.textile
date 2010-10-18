@@ -2,7 +2,7 @@ h2. Objective
 
 p. On this page we intend to collect as much know-how and information about Digital Cinema content protection as possible. We aim at providing a transparent and accessible description how Digital Cinema content can be protected with open source tools.
 
-h2. Basics -- What's missing?
+h2. Basic operation -- What's missing?
 
 p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key (or a number of keys). If you have the key you can decrypt the content.
 
