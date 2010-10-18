@@ -1,8 +1,8 @@
-.h2 Objective
+h2. Objective
 
 On this page we intend to collect as much know-how and information about Digital Cinema content protection as possible. We aim at providing a transparent and accessible description how Digital Cinema content can be protected with open source tools.
 
-.h2 Basics -- What's missing?
+h2. Basics -- What's missing?
 
 a) The DCPs content (trackfiles) gets encrypted. Result: encrypted trackfiles and a key (or a number of keys). If you have the key you can decrypt the content.
 
@@ -14,7 +14,7 @@ d) The encrypted content keys are packed up in a key delivery message (KDM) and 
 
 It's a neat system, in theory. You only need 2 safe places and a couple of guardians (for example a list of trusted devices and a mechanism to revoke trust). The communication channel between the 2 safe places can be quite insecure: DCPs on disks anyone can copy, KDMs via email anyone can read.
 
-.h2 Related SMPTE Standards -- What's missing?
+h2. Related SMPTE Standards -- What's missing?
 
 * SMPTE 429-6-2006 D-Cinema Packaging – MXF Track File Essence Encryption
 * SMPTE 430-1-2006 D-Cinema Operations – Key Delivery Message
