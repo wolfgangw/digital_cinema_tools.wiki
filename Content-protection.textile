@@ -4,7 +4,7 @@ p. On this page we intend to collect as much know-how and information about Digi
 
 h2. Basics -- What's missing?
 
-p. a) The DCPs content (trackfiles) gets encrypted. Result: encrypted trackfiles and a key (or a number of keys). If you have the key you can decrypt the content.
+p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key (or a number of keys). If you have the key you can decrypt the content.
 
 p. b) You keep the key in a very safe place. Now you can distribute your encrypted DCP to pretty much anyone. No playback without the key. If you lose the key all distributed DCPs would become unusable. Unfortunate, but not disastrous. You can make a new encrypted DCP and a new key.
 
