@@ -24,7 +24,7 @@ h2. What's the benefit?
 
 h2. How does it work?
 
-Basically an image sequence (the motion picture) is compressed and encoded to a well-defined, cinema-specific JPEG 2000 codestream. Packed up (alongside with sound and subtitles) in MXF containers and composed through the means of descriptive XML to what will be shown on the screen. These _compositions_ are what make DCP such a powerful and flexible format. Final package gets copied onto a harddrive (or flash disk, optical medium etc.) and ingested on a digital cinema server. Finally, someone hits _Play_.
+Basically an image sequence (the motion picture) is compressed and encoded to a well-defined, cinema-specific JPEG 2000 codestream. Packed up (alongside with sound and subtitles) in MXF containers and composed through the means of descriptive XML to what will be shown on the screen. These _compositions_ are what make DCP such a powerful and flexible format. Final package gets copied onto a harddrive (or flash disk, optical medium etc.) and ingested on a digital cinema server. Finally, someone hits _Play_.[2]
 
 h2. Can I do it?
 
@@ -33,3 +33,5 @@ h2. Can I do it?
 h2. 
 
 fn1. _What's a release print got to do with anything?_ you might wonder. In film preservation and restoration very often the only surviving materials are release prints. Also, when you deal with color film, a release print often is the only surviving color/contrast etc. reference. Think of a _day for night_ shot on camera negative: Without a release reference you might end up with a re-release which has a peculiar daylight scene noone has ever seen before ... So, apart from the obvious relevance for contemporary audiences, that's why the state of release prints matters.
+
+fn2. Of course, like with any technology, a number of things can go wrong: Like any other equipment the digital projector can be in bad shape, badly maintained, badly or not at all calibrated. Projector presets can be wrong. Cinema servers and projectors can have bugs in their software, may not support all DCP features correctly etc. Staff will not always be able to tackle problems on site. I think it is useful to think of these problems as teething problems. Once the technology settles in it will actually be as easy to handle as described above.
