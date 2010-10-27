@@ -1,6 +1,6 @@
 h2. Objective
 
-p. On this page we intend to collect as much know-how and information about Digital Cinema content protection as possible. We aim at providing a transparent and accessible description how Digital Cinema content can be protected with open source tools.
+p. On this page we intend to collect as much know-how and information about Digital Cinema content protection as possible. We aim at providing a transparent and accessible description of how Digital Cinema content can be protected with open source tools.
 
 h2. Basic operation -- What's missing?
 
