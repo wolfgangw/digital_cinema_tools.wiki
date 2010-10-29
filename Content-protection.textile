@@ -27,7 +27,7 @@ h2. Related SMPTE Standards -- What's missing?
 h2. Notes -- Let's collect what we have so far
 
 * "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html
-* @openssl genrsa -out ca.key 2048@ generates a key pair.
+* @openssl genrsa -out ca.key 2048@ generates a key pair (no passphrase protection)
 * @$ openssl x509 -text -noout -in certificate@ prints a certificate's metadata.
 * Fabrizio Carraro on "Digital Cinema Package":http://www.reduser.net/forum/showpost.php?p=630751&postcount=314:
 The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
