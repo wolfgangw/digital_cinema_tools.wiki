@@ -158,5 +158,6 @@ You can check the dnQualifier with
 @$ openssl x509 -pubkey -noout -in vendor.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@[1]
 
 h2. 
+
 fn.1 See "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
 
