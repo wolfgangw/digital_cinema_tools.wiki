@@ -1,6 +1,6 @@
-h1. Objective
+h1. Digital cinema content protection
 
-p. On this page we'll collect information about Digital Cinema content protection. We aim at providing a transparent and accessible description of how Digital Cinema content can be protected with open source tools.
+On this page we'll collect information about Digital Cinema content protection. We aim at providing a transparent and accessible description of how Digital Cinema content can be protected with open source tools.
 
 h1. Basic operation -- What's missing?
 
@@ -153,12 +153,15 @@ You can check the dnQualifier with
 @$ openssl x509 -pubkey -noout -in vendor.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@[1]
 
 h2. 
+
 "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html
 
 h2. 
+
 @openssl genrsa -out ca.key 2048@ generates a key pair (no passphrase protection)
 
 h2. 
+
 Fabrizio Carraro on "Digital Cinema Package":http://www.reduser.net/forum/showpost.php?p=630751&postcount=314:
 The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
 
