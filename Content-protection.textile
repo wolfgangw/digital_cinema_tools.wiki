@@ -33,8 +33,9 @@ h2. Notes -- Let's collect what we have so far
 The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
 * An example for a vendor root certificate (Doremi):
 
-@cat vendor.pem@
+@$ cat vendor.pem@
 
+```
 -----BEGIN CERTIFICATE-----
 MIIEcjCCA1qgAwIBAgIBATANBgkqhkiG9w0BAQsFADCBgDEhMB8GA1UEChMYREMy
 LlNNUFRFLkRPUkVNSUxBQlMuQ09NMRowGAYDVQQLExFEQy5ET1JFTUlMQUJTLkNP
@@ -61,10 +62,11 @@ KfNSyGKiafhuKGqTnqDrr/74/gIq8ZGl/doidoF/DBiiQlYR7eqlMCsTDam+C9E2
 cpwBN3A15yeuD8d+foFVYVmIR71pHFrJ6tRzuRDwqWdVNQa6/kk3pS1Lut7AWpmN
 irjIhKWJgDW57KlDGIswBw/YZzykpHYmuzBxLriBb5TYsWziILI=
 -----END CERTIFICATE-----
+```
 
-@openssl x509 -text -noout -in vendor.pem@
+@$ openssl x509 -text -noout -in vendor.pem@
 
-
+```
 Certificate:
     Data:
         Version: 3 (0x2)
@@ -126,3 +128,4 @@ Certificate:
         99:8d:8a:b8:c8:84:a5:89:80:35:b9:ec:a9:43:18:8b:30:07:
         0f:d8:67:3c:a4:a4:76:26:bb:30:71:2e:b8:81:6f:94:d8:b1:
         6c:e2:20:b2
+```
