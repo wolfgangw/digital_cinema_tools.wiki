@@ -159,5 +159,5 @@ You can check the dnQualifier with
 
 h2. 
 
-fn.1 See "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
+fn1. See "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
 
