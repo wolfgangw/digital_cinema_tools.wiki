@@ -153,3 +153,10 @@ The above @vendor.pem@ is a self-signed (aka root) certificate:
 @Issuer: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
 @Subject: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
 as the dnQualifier (a base64 encoded SHA-1 digest of the certificate's public key) is identical.
+
+You can check the dnQualifier with
+@$ openssl x509 -pubkey -noout -in vendor.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@[1]
+
+h2. 
+fn.1 See "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
+
