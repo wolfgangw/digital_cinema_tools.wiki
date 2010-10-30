@@ -1,6 +1,6 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about Digital Cinema content protection. We aim at providing a transparent and accessible description of how Digital Cinema content can be protected with open source tools.
+On this page we'll collect information about Digital Cinema authentication and content protection. Bits and pieces so far (10/2010). Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw
 
 h1. Basic operation -- What's missing?
 
