@@ -148,3 +148,8 @@ Data
         X509v3 Authority Key Identifier
 Signature Algorithm
 ```
+
+The above @vendor.pem@ is a self-signed (aka root) certificate:
+@Issuer: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
+@Subject: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
+as the dnQualifier (a base64 encoded SHA-1 digest of the certificate's public key) is identical.
