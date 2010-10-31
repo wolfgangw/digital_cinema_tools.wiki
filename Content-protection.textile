@@ -167,5 +167,5 @@ The Cipherdata section of the KDM was successfully decrypted using @base64 -di c
 
 h2. 
 
-fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure (Section 4.2.1.2 option 1)":http://www.ietf.org/rfc/rfc3280.txt and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
+fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
 
