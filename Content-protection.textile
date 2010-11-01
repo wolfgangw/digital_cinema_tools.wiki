@@ -158,7 +158,25 @@ h2.
 
 h2. 
 
-@openssl genrsa -out ca.key 2048@ generates a key pair (no passphrase protection)
+@openssl genrsa -out ca.key 2048@ generates a key pair without passphrase protection.
+@openssl rsa -outform PEM -pubout -in ca.key | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@ writes out the base64 encoded SHA-1 digest of ca.key's public key which will be used as the @dnQualifier@ part of issuer's common name.
+```console
+cat > ca.cnf << EOF
+[ req ]
+distinguished_name	= req_distinguished_name
+x509_extensions	= v3_ca
+[ v3_ca ]
+basicConstraints = critical,CA:true,pathlen:3
+keyUsage = keyCertSign,cRLSign
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer:always
+[ req_distinguished_name ]
+O = Digital.Cinema.Tools
+OU = CA.Digital.Cinema.Tools
+CN = 123456789
+EOF
+```
+
 
 h2. 
 
