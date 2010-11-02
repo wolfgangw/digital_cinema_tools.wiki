@@ -154,7 +154,7 @@ You can check the dnQualifier with
 
 h2. 
 
-"x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html
+Check out "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html for details on openssl's X.509 configuration. Mandatory reading.
 
 h2. DC-Certificates
 
