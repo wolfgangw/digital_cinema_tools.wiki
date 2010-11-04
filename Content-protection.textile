@@ -176,7 +176,7 @@ OU = ca.rumford.de
 CN = .entity_that_keeps.ROOT
 EOF
 ```
-and @openssl req -new -x509 -sha256 -config ca.cnf -days 365 -set_serial 1 -subj '/O=rumford.de/OU=ca.rumford.de/CN=.somebox.ROOT/dnQualifier=$ca_dnqualifier' -key ca.key -outform PEM -out ca.pem@ create a root certificate. Does this (@ca.pem@) need to be signed explicitly? (Note: @$ca_dnqualifier@ can hold values like @x+FmrbVgmu+JNQRdk3qj2KQUp/Y=@ -- note the @/@ -- which in turn can screw up openssl req's subject parsing. Proper escaping or quoting required, I'm afraid. Please do "get in touch":http://github.com/wolfgangw if you have hints and solutions. Much appreciated.)
+and @openssl req -new -x509 -sha256 -config ca.cnf -days 365 -set_serial 1 -subj '/O=rumford.de/OU=ca.rumford.de/CN=.somebox.ROOT/dnQualifier=$ca_dnqualifier' -key ca.key -outform PEM -out ca.pem@ create a root certificate. ___Does this (@ca.pem@) need to be signed explicitly?___ (Note: @$ca_dnqualifier@ can hold values like @x+FmrbVgmu+JNQRdk3qj2KQUp/Y=@ -- note the @/@ -- which in turn can screw up openssl req's subject parsing. Proper escaping or quoting required, I'm afraid. Please do "get in touch":http://github.com/wolfgangw if you have hints and solutions. Much appreciated.)
 
 h2. 
 
