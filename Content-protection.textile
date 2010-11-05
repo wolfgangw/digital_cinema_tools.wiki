@@ -130,7 +130,7 @@ All the above sections need to be present in a certificate in order to make it a
 The above @vendor.pem@ is a self-signed (aka root) certificate:
 @Issuer: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
 @Subject: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
-(@Issuer@'s and @Subject@'s dnQualifier -- a base64 encoded SHA-1 digest of the certificate's public key -- is identical.
+(The @Issuer@ and @Subject@ dnQualifiers -- base64 encoded SHA-1 digests of the certificate's public key -- are identical)
 
 You can check the dnQualifier with
 @$ openssl x509 -pubkey -noout -in vendor.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@[1]
@@ -141,12 +141,11 @@ Check out "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html fo
 
 h2. Roll your own certificate chain
 
-Straightforward ruby script to generate a self-signed root certificate (which will act as trust anchor, aka certificate authority), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate. I think, there is still a problem with it wrt the @dnQualifier@ part of the common name. See "openssl's req documentation":http://www.openssl.org/docs/apps/req.html#DISTINGUISHED_NAME_AND_ATTRIBUTE and the part that reads:
+Straightforward ruby script to generate a self-signed root certificate (which will act as trust anchor, aka certificate authority), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
 
-bq. The actual permitted field names are any object identifier short or long names. These are compiled into OpenSSL and include the usual values such as commonName, countryName, localityName, organizationName, organizationUnitName, stateOrProvinceName. Additionally emailAddress is include as well as name, surname, givenName initials and dnQualifier.
-Additional object identifiers can be defined with the oid_file or oid_section options in the configuration file. Any additional fields will be treated as though they were a DirectoryString.
+In the script the @dnQualifier@ part is simply concatenated to the common name string. I'm not sure that that's the right way. "Get in touch":http://github.com/wolfgangw if you know the answer.
 
-In the script the @dnQualifier@ part is simply concatenated to the common name string and that might be wrong.  "Get in touch":http://github.com/wolfgangw if you know the answer.
+The script intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This will hopefully make the process quite transparent. 
 
 ```ruby
 #!/usr/bin/env ruby
