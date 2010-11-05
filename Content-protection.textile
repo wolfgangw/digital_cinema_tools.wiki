@@ -156,29 +156,121 @@ h2.
 
 Check out "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html for details on openssl's X.509 configuration. Mandatory reading.
 
-h2. DC-Certificates
+h2. Roll your own certificate chain
 
-@openssl genrsa -out ca.key 2048@ generates a key pair without passphrase protection.
-@openssl rsa -outform PEM -pubout -in ca.key | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@ writes out the base64 encoded SHA-1 digest of ca.key's public key which will be used as the @dnQualifier@ part of issuer's common name.
-```console
-cat > ca.cnf << EOF
+Straightforward ruby script to generate a self-signed root certificate (which will act as trust anchor, aka certificate authority), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate. I think, there is still a problem with it wrt the @dnQualifier@ part of the common name. See "openssl's req documentation":http://www.openssl.org/docs/apps/req.html#DISTINGUISHED_NAME_AND_ATTRIBUTE and the part that reads:
+
+bq. The actual permitted field names are any object identifier short or long names. These are compiled into OpenSSL and include the usual values such as commonName, countryName, localityName, organizationName, organizationUnitName, stateOrProvinceName. Additionally emailAddress is include as well as name, surname, givenName initials and dnQualifier.
+Additional object identifiers can be defined with the oid_file or oid_section options in the configuration file. Any additional fields will be treated as though they were a DirectoryString.
+
+In the script the @dnQualifier@ part is simply concatenated to the common name string and that might be wrong.  "Get in touch":http://github.com/wolfgangw if you know the answer.
+
+```ruby
+#!/usr/bin/env ruby
+
+# clean up previous runs
+old = Dir.glob( [ 'ca.*', 'inter.*', 'cs.*' ] )
+old.each do |file|
+  File.delete( file )
+end
+
+# Generate CA key and certificate:
+puts "MAKING ca.key"
+`openssl genrsa -out ca.key 2048`
+
+puts "MAKING ca.cnf"
+ca_cnf = <<EOF
 [ req ]
-distinguished_name = req_distinguished_name
+distinguished_name	= req_distinguished_name
 x509_extensions	= v3_ca
 [ v3_ca ]
 basicConstraints = critical,CA:true,pathlen:3
 keyUsage = keyCertSign,cRLSign
 subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always,issuer:always
+[ req_distinguished_name ]
+O = Unique organization name
+OU = Organization unit
+CN = Entity and dnQualifier
+EOF
+File.open( 'ca.cnf', 'w' ) { |f| f.write( ca_cnf ) }
+
+puts "MAKING self-signed ca certificate"
+# Subject dnQualifier:
+ca_dnq = `openssl rsa -outform PEM -pubout -in ca.key | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64`.chomp
+ca_dnq = ca_dnq.gsub( '/', '\/' )
+ca_subject = '/O=example.com/OU=csc.example.com/CN=dcstore.ROOT/dnQualifier=' + ca_dnq
+`openssl req -new -x509 -sha256 -config ca.cnf -days 365 -set_serial 5 -subj "#{ ca_subject }" -key ca.key -outform PEM -out ca.pem`
+
+puts "INFO ca.pem"
+puts `openssl x509 -text -noout -inform PEM -in ca.pem`
+
+puts "\nGenerate intermediate key and certificate:\n"
+puts "MAKING inter.key"
+`openssl genrsa -out inter.key 2048`
+
+puts "MAKING inter.cnf"
+inter_cnf = <<EOF
+[ default ]
+distinguished_name	= req_distinguished_name
+x509_extensions	= v3_ca
+[ v3_ca ]
+basicConstraints = critical,CA:true,pathlen:2
+keyUsage = keyCertSign,cRLSign
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always,issuer:always
+[ req_distinguished_name ]
+O = Unique organization name
+OU = Organization unit
+CN = Entity and dnQualifier
+EOF
+File.open( 'inter.cnf', 'w' ) { |f| f.write( inter_cnf ) }
+
+puts "MAKING inter certificate"
+inter_dnq = `openssl rsa -outform PEM -pubout -in inter.key | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64`.chomp
+inter_dnq = inter_dnq.gsub( '/', '\/' )
+inter_subject = "/O=example.com/OU=csc.example.com/CN=dcstore.INTER/dnQualifier=" + inter_dnq
+`openssl req -new -config inter.cnf -days 365 -subj "#{ inter_subject }" -key inter.key -out inter.csr`
+
+puts "MAKING inter certificate, signed by ca.pem"
+`openssl x509 -req -sha256 -days 365 -CA ca.pem -CAkey ca.key -set_serial 6 -in inter.csr -extfile inter.cnf -extensions v3_ca -out inter.signed.pem`
+
+puts "INFO inter.signed.pem"
+puts `openssl x509 -text -noout -inform PEM -in inter.signed.pem`
+
+puts "\nGenerate content signing certificate:\n"
+puts "MAKING content signing key"
+`openssl genrsa -out cs.key 2048`
+
+puts "MAKING cs.cnf"
+cs_cnf = <<EOF
+[ default ]
+distinguished_name	= req_distinguished_name
+x509_extensions	= v3_ca
+[ v3_ca ]
+basicConstraints = critical,CA:false,pathlen:0
+keyUsage = digitalSignature,keyEncipherment
+subjectKeyIdentifier = hash
 authorityKeyIdentifier = keyid,issuer:always
 [ req_distinguished_name ]
-O = rumford.de
-OU = ca.rumford.de
-CN = .entity_that_keeps.ROOT
+O = Unique organization name
+OU = Organization unit
+CN = Entity and dnQualifier
 EOF
-```
-and @openssl req -new -x509 -sha256 -config ca.cnf -days 365 -set_serial 1 -subj '/O=rumford.de/OU=ca.rumford.de/CN=.somebox.ROOT/dnQualifier=$ca_dnqualifier' -key ca.key -outform PEM -out ca.pem@ create a self-signed, digital cinema compliant root certificate. Well, _compliant_ until proved otherwise.
+File.open( 'cs.cnf', 'w' ) { |f| f.write( cs_cnf ) }
 
-Note: @$ca_dnqualifier@ can hold values like @x+FmrbVgmu+JNQRdk3qj2KQUp/Y=@ -- note the @/@ -- which in turn will screw up openssl req's subject parsing. Proper escaping or quoting required, at least when you do this in bash. Please do "get in touch":http://github.com/wolfgangw if you have bash hints and solutions. Much appreciated.
+puts "MAKING CS signing certificate"
+content_dnq = `openssl rsa -outform PEM -pubout -in cs.key | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64`.chomp
+content_dnq = content_dnq.gsub( '/', '\/' )
+content_subject = "/O=example.com/OU=csc.example.com/CN=CS dcstore.CONTENT/dnQualifier=" + content_dnq
+`openssl req -new -config cs.cnf -days 365 -subj "#{ content_subject }" -key cs.key -outform PEM -out cs.csr`
+
+puts "MAKING CS certificate, signed by inter.pem"
+`openssl x509 -req -sha256 -days 365 -CA inter.signed.pem -CAkey inter.key -set_serial 7 -in cs.csr -extfile cs.cnf -extensions v3_ca -out cs.signed.pem`
+
+puts "INFO cs.signed.pem"
+puts `openssl x509 -text -noout -inform PEM -in cs.signed.pem`
+```
 
 h2. 
 
