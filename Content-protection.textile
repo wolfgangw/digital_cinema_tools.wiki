@@ -247,7 +247,7 @@ content_dnq = content_dnq.gsub( '/', '\/' )
 content_subject = "/O=example.com/OU=csc.example.com/CN=CS dcstore.CONTENT/dnQualifier=" + content_dnq
 `openssl req -new -config cs.cnf -days 365 -subj "#{ content_subject }" -key cs.key -outform PEM -out cs.csr`
 
-puts "MAKING CS certificate, signed by inter.pem"
+puts "MAKING CS certificate, signed by inter.signed.pem"
 `openssl x509 -req -sha256 -days 365 -CA inter.signed.pem -CAkey inter.key -set_serial 7 -in cs.csr -extfile cs.cnf -extensions v3_ca -out cs.signed.pem`
 
 puts "INFO cs.signed.pem"
