@@ -141,7 +141,7 @@ Check out "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html fo
 
 h2. Roll your own certificate chain
 
-Straightforward ruby script to generate a self-signed root certificate (which will act as trust anchor, aka certificate authority), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
+Straightforward ruby script to generate a self-signed root certificate (which will act as trust anchor for the certificate chain), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
 
 In the script the @dnQualifier@ part is simply concatenated to the common name string. I'm not sure that that's the right way. "Get in touch":http://github.com/wolfgangw if you know the answer.
 
