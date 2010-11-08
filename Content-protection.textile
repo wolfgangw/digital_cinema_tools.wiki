@@ -4,6 +4,12 @@ On this page we'll collect information about Digital Cinema authentication and c
 
 h1. Basic operation -- What's missing?
 
+h2. Signatures
+
+a) Do yourself a favour and go read Peter Gutmann's "X.509 Style Guide":http://www.cs.auckland.ac.nz/~pgut001/pubs/x509guide.txt. It's wonderful, it really is. Laugh out loud reading it and know that this will be your last laugh before you move ahead, digging into digital cinema certificates.
+
+h2. Essence encryption
+
 p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key (or a number of keys). If you have the key you can decrypt the content.
 
 p. b) You keep the key in a very safe place. Now you can distribute your encrypted DCP to pretty much anyone. No playback without the key. If you lose the key all distributed DCPs would become unusable. Unfortunate, but not disastrous. You can make a new encrypted DCP and a new key.
