@@ -1,4 +1,4 @@
-* [[Digital cinema authentication]]
+* Digital cinema authentication and [[Content protection]]
 * [[Open source tools for a digital cinema pipeline]]
 * [[Notes on DCI specification and related SMPTE papers]]
 * [[Notes on handling audio assets for Digital Cinema]]
