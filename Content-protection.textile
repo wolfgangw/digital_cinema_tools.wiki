@@ -1,6 +1,6 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about Digital Cinema authentication and content protection. First practical goal is to make a X.509 certificate chain which can be used to sign CPLs and PKLs (Update: See "make-dc-certificate-chain.rb"::https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script for the first step towards that goal). Bits and pieces so far (11/2010). Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
+On this page we'll collect information about Digital Cinema authentication and content protection. First practical goal is to make a X.509 certificate chain which can be used to sign CPLs and PKLs (Update: See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script for the first step towards that goal). Bits and pieces so far (11/2010). Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
 
 h1. Basic operation -- What's missing?
 
