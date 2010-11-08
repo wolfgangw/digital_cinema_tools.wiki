@@ -145,7 +145,7 @@ See "proof-of-concept script to generate a self-signed root certificate":https:/
 
 In "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb the @dnQualifier@ part is simply concatenated to the common name string. I'm not sure that that's the right way. "Get in touch":http://github.com/wolfgangw if you know the answer.
 
-"make-dc-certificate-chain.rb" intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This will hopefully make the process quite transparent and easy to port to different environments.
+"make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This will hopefully make the process quite transparent and easy to port to different environments.
 
 h2. 
 
