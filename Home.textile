@@ -1,6 +1,6 @@
 p. Hi and welcome.
 
-p. Here you'll find a growing collection of useful documents, [[scripts]] and [[notes]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is.
+p. Here you'll find a growing collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[notes]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is.
 
 p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which houses an extensive film collection. In addition we restore and publish forgotten, so-called __lost__ gems of film history and provide daily screenings -- spanning film history in all of its fascinating diversity.
 
