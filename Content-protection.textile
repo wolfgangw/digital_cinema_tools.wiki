@@ -6,7 +6,7 @@ h1. Basic operation -- What's missing?
 
 h2. Signatures
 
-a) Do yourself a favour and go read Peter Gutmann's "X.509 Style Guide":http://www.cs.auckland.ac.nz/~pgut001/pubs/x509guide.txt. It's wonderful, it really is. Enjoy a good laugh while reading it and know that this will be your last laugh before you move ahead, digging into X.509 certificates. Well, it's not that bad.
+a) Do yourself a favour and go read Peter Gutmann's "X.509 Style Guide":http://www.cs.auckland.ac.nz/~pgut001/pubs/x509guide.txt. It's wonderful, it really is. Enjoy a good laugh while reading it and know that this will be your last laugh before you move ahead, digging into X.509 certificates. Well, it's not all that bad (Probably the authors of _SMPTE 430-2-2006 D-Cinema Operations – Digital Certificate_ had read Gutmann, too).
 
 h2. Essence encryption
 
