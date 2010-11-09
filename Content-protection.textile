@@ -171,5 +171,15 @@ bq. The Cipherdata section of the KDM was successfully decrypted using @base64 -
 
 h2. 
 
+Shouldn't @dc-thumbprint leaf.pem@ and @openssl x509 -pubkey -noout -in leaf.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@ produce identical results? Are they even operating on the same data?
+
+@dc-thumbprint.c:59@ has a comment about the _certificate body_:
+```c
+byte_t p_key_buf[8192]; /* buffer holds DER encoded certificate body */
+```
+and @p_key_buf@ has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
+
+h2. 
+
 fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
 
