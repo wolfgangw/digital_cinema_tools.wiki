@@ -177,7 +177,7 @@ Shouldn't @dc-thumbprint leaf.pem@ and @openssl x509 -pubkey -noout -in leaf.pem
 ```c
 byte_t p_key_buf[8192]; /* buffer holds DER encoded certificate body */
 ```
-and @p_key_buf@ has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
+and ```p_key_buf``` has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
 
 h2. 
 
