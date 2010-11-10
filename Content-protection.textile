@@ -171,7 +171,17 @@ bq. The Cipherdata section of the KDM was successfully decrypted using @base64 -
 
 h2. 
 
-Shouldn't @dc-thumbprint leaf.pem@ and @openssl x509 -pubkey -noout -in leaf.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@ produce identical results? Are they even operating on the same data?
+Update: CTP C.2. dc-thumbprint says
+
+bq. This program reads a PEM formatted X509 certificate and calculates a SHA-1 message digest over the signed portion of the certificate as required by [SMPTE-430-2-2006]. The value is encoded as a Base64 string and returned on stdout.
+
+and SMPTE 430-2-2006 says
+
+bq. A Public Key Thumbprint shall be the SHA-1 hash (see [FIPS-180-2]) of the contents of the SubjectPublicKey BIT STRING in the SubjectPublicKeyInfo field (excluding the DER tag, length, and number of unused bits count in the DER header for the BIT STRING). For details on computing this value see [RFC3280] section 4.2.1.2 option 1. For using the DnQualifier attribute in certificate names, the Public Key Thumbprint may be Base64 encoded (see [Base64]) to create a printable representation.
+
+bq. The Certificate Thumbprint is a computed value that is the SHA-1 hash of the To-Be-Signed portion of the certificate excluding the DER encoding tag and length. The Certificate Thumbprint may be Base64 encoded (see [Base64]) to create a printable representation.
+
+-Shouldn't @dc-thumbprint leaf.pem@ and @openssl x509 -pubkey -noout -in leaf.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@ produce identical results? Are they even operating on the same data?-
 
 @dc-thumbprint.c:59@ has a comment about the _certificate body_:
 ```c
