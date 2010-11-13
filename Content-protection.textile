@@ -193,14 +193,13 @@ h2. Test pass: certificate chain and signed XML verification and server ingest
 
 @Nov 13 2010@:
 
-Verify signed XML (signed with @leaf.key@. @leaf.signed.pem@ would be the corresponding certificate, signed by @intermediate.key@. The certificate @intermediate.signed.pem@ is signed by @ca.key@).
+Verify signed XML (signed with @leaf.key@. @leaf.signed.pem@ would be the corresponding certificate, signed by @intermediate.key@. The certificate @intermediate.signed.pem@ is signed by @ca.key@. These keys and certificates were created with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb).
 ```console
 $ xmlsec1 --verify --trusted-pem ca.self-signed.pem --trusted-pem intermediate.signed.pem cpl.xml 
 OK
 SignedInfo References (ok/all): 1/1
 Manifests References (ok/all): 0/0
-```
-```console
+
 $ openssl verify -CAfile ca.self-signed.pem -untrusted intermediate.signed.pem leaf.signed.pem 
 leaf.signed.pem: OK
 ```
