@@ -189,6 +189,23 @@ byte_t p_key_buf[8192]; /* buffer holds DER encoded certificate body */
 ```
 and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
 
+h2. Test pass: certificate chain and signed XML verification and server ingest
+
+@Nov 13 2010@:
+
+Verify signed XML (signed with @leaf.key@. @leaf.signed.pem@ would be the corresponding certificate, signed by @intermediate.key@. The certificate @intermediate.signed.pem@ is signed by @ca.key@).
+```console
+$ xmlsec1 --verify --trusted-pem ca.self-signed.pem --trusted-pem intermediate.signed.pem cpl.xml 
+OK
+SignedInfo References (ok/all): 1/1
+Manifests References (ok/all): 0/0
+```
+```console
+$ openssl verify -CAfile ca.self-signed.pem -untrusted intermediate.signed.pem leaf.signed.pem 
+leaf.signed.pem: OK
+```
+Things seem to be fine here. 
+
 h2. 
 
 fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
