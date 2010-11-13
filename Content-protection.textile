@@ -203,7 +203,9 @@ Manifests References (ok/all): 0/0
 $ openssl verify -CAfile ca.self-signed.pem -untrusted intermediate.signed.pem leaf.signed.pem 
 leaf.signed.pem: OK
 ```
-Things seem to be fine here. 
+Things _seem_ to be fine here. CPLs signed with leaf.key and the corresponding certificate chain ingest in Fraunhofer's @easyDCP Player@ without messages. Ingest on an XDC Solo G3, too, but with the error message @XML certificate chain is invalid. Signature verification is skipped@
+
+Trying to hunt this down right now.
 
 h2. 
 
