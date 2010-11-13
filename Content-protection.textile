@@ -167,7 +167,7 @@ h2.
 
 Fabrizio Carraro on "Digital Cinema Package":http://www.reduser.net/forum/showpost.php?p=630751&postcount=314:
 
-bq. The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
+bq. [...] The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
 
 h2. 
 
