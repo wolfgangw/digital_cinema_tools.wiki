@@ -6,7 +6,7 @@ h1. Basic operation -- What's missing?
 
 h2. Digital certificates and D-Cinema signatures
 
-If you have the time go read Peter Gutmann's "X.509 Style Guide":http://www.cs.auckland.ac.nz/~pgut001/pubs/x509guide.txt. It's wonderful in a fiendish way, it really is. Enjoy a good laugh while reading it and know that this will be your last laugh before you move ahead, digging into X.509 certificates. Well, it's not all that bad (Maybe the authors of _SMPTE 430-2-2006 D-Cinema Operations – Digital Certificate_ had read Gutmann, too).
+If you have the time go read Peter Gutmann's "X.509 Style Guide":http://www.cs.auckland.ac.nz/~pgut001/pubs/x509guide.txt. It's wonderful in a fiendish way, it really is. Enjoy a good laugh while reading it and know that this will be your last laugh before you move ahead, digging into X.509 certificates. Well, it's not all that bad (Gutmann's guide is listed in _SMPTE 430-2-2006_'s bibliography).
 
 Here's merely one gem, taken from Gutmann's "X.509 Style Guide":http://www.cs.auckland.ac.nz/~pgut001/pubs/x509guide.txt, regarding X.509's _Validity_ specification:
 
