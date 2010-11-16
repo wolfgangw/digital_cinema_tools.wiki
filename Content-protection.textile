@@ -24,7 +24,7 @@ p. a) Content intended for distribution via DCP gets encrypted. Result: encrypte
 
 p. b) You keep the key in a very safe place. Now you can distribute your encrypted DCP to pretty much anyone. No playback without the key. If you lose the key all distributed DCPs would become unusable. Unfortunate, but not disastrous. You can make a new encrypted DCP and a new key.
 
-p. c) The key is crucial: You want noone to be able to ever read it in cleartext except some digital cinema servers. So when you want to give the key to someone you encrypt it with the public part of a digital cinema server's certificate. The private (secret) part of that certificate is stored in another, supposedly safe, place: secured storage on the cinema server board.
+p. c) The key is crucial: You want noone to be able to read it in plaintext except some digital cinema servers. So when you want to give the key to someone you encrypt it with the public key of a digital cinema server's key pair (which has a public and a private component). You get the public key from the server's certificate. Only that server's private (secret) key can decrypt the content key. The server's private key is stored in another, supposedly safe, place: secured storage on the cinema server board. Decryption of the content takes place in a, supposedly and crucially, tamper-resistant environment on the server. Which means noone can easily copy decrypted content.
 
 p. d) The encrypted content keys are packed up in a key delivery message (KDM) and you could actually put it on billboards without doing any harm. Only the targeted cinema server(s) can make use of it. This relation to specific cinema servers gives distributors the fine-grained playback control they need.
 
