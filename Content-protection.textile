@@ -169,6 +169,19 @@ Fabrizio Carraro on "Digital Cinema Package":http://www.reduser.net/forum/showpo
 
 bq. [...] The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
 
+Alternatively, use "CTP's":http://www.dcimovies.com/DCI_CTP_v1_1.pdf @kdm-decrypt <kdm file> <target private key>@ (section C. Source code C.4) for a plaintext representation of a KDM's Cipherdata payloads:
+```console
+ CipherDataID: f1dc124460169a0e85bc300642f866ab
+SignerThumbprint: f8DEbBTn2bfjZ5uWnAi0xWNiy2Q=
+ CPL Id: 01fd6ce3-6da2-4be5-b3c7-422260c2169b
+ Key Id: e47b76ad-1bcf-49e8-bb6d-3d86a79f27e2
+ Key Type: MDIK
+ Not Before: 2010-11-02T20:04:19-00:00
+ Not After: 2010-12-02T20:04:19-00:00
+ Key Data: 3f28f88e6326bb57392cf56340a1ab4b
+[more Cipherdata sections]
+```
+
 h2. 
 
 Update: CTP C.2. dc-thumbprint says
