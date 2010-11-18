@@ -204,9 +204,9 @@ and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbpri
 
 h2. Test pass: Signed DCPs -- Server ingest and verification
 
-@Nov 17 2010@:
+h3. Nov 17 2010
 
-Realised I had a wrong Algorithm specification in @<SignatureMethod>@, probably from staring too long at Interop cpl's, where @2000/09/xmldsig#rsa-sha1@ seems to be valid (Keep in mind that @xmlsec@ will act accordingly when calculating @<SignatureValue>@). Targeting SMPTE packages here, of course, so this got changed to @2001/04/xmldsig#rsa-sha256@.
+Realised I had a wrong Algorithm specification in @<SignatureMethod>@, probably from staring too long at Interop cpl's, where @2000/09/xmldsig#rsa-sha1@ seems to be valid (Keep in mind that @xmlsec@ will act accordingly when calculating @<SignatureValue>@). Targeting SMPTE packages here, of course, so this got changed to the required @2001/04/xmldsig#rsa-sha256@.
 
 Figured I would have to change the CN RDN of the signing certificate as well: It had a non-compliant @<roles> <entity label>@ sequence in there, like @CS dcstore.leaf@ instead of the compliant @CS.dcstore.leaf@ (Note the leftmost @.@). With more than 1 role this would have to be something like @RO CS.dcstore.leaf@. Standards and CTP are explicit on this topic, so servers should fail when this is wrong.
 
@@ -217,9 +217,7 @@ and another one with @<SignatureMethod>@ declared as @2000/09/xmldsig#rsa-sha1@ 
 
 The first verifies without errors, the second fails. In my opinion both should fail. This on an XDC Solo G3 (5.5.3.88)
 
-h3. 
-
-@Nov 13 2010@:
+h3. Nov 13 2010
 
 Verify signed XML (signed with @leaf.key@. @leaf.signed.pem@ would be the corresponding certificate, signed by @intermediate.key@. The certificate @intermediate.signed.pem@ is signed by @ca.key@. These keys and certificates were created with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb).
 ```console
