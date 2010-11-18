@@ -235,7 +235,7 @@ Trying to hunt this down right now.
 
 h2. XDC Intermediate certificate change
 
-Apparently XDC has, at one point in time, issued an intermediate certificate with a different (corrected?) serial number. I guess it was a correction because only then did the file name (@XDC.CSC-INTER.V2.000002_cert.pem@) match its serial number (@1@ before the change, @2@ after the change). You can get XDC certificates from ftp.xdcinema.com (@user: certif@, @pass: certif@).
+Apparently XDC has, at one point in time, issued an intermediate certificate with a different (corrected?) serial number. I'm assuming it was a correction because only then did the file name (@XDC.CSC-INTER.V2.000002_cert.pem@) match its serial number (@1@ before the change, @2@ after the change). You can get XDC certificates from ftp.xdcinema.com (@user: certif@, @pass: certif@).
 
 h2. 
 
