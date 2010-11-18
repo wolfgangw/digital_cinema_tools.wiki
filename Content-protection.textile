@@ -202,7 +202,20 @@ byte_t p_key_buf[8192]; /* buffer holds DER encoded certificate body */
 ```
 and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
 
-h2. Test pass: certificate chain and signed XML verification and server ingest
+h2. Test pass: Signed DCPs -- Server ingest and verification
+
+@Nov 17 2010@:
+
+Realised I had a wrong Algorithm specification in @<SignatureMethod>@, probably from staring too long at Interop cpl's, where @2000/09/xmldsig#rsa-sha1@ seems to be valid (Keep in mind that @xmlsec@ will act accordingly when calculating @<SignatureValue>@). Targeting SMPTE packages here, of course, so this got changed to @2001/04/xmldsig#rsa-sha256@.
+
+Figured I would have to change the CN RDN of the signing certificate as well: It had a non-compliant @<roles> <entity label>@ sequence in there, like @CS dcstore.leaf@ instead of the compliant @CS.dcstore.leaf@ (Note the leftmost @.@). With more than 1 role this would have to be something like @RO CS.dcstore.leaf@. Standards and CTP are explicit on this topic, so servers should fail when this is wrong.
+
+Funny thing is:
+
+I have 1 package with @<SignatureMethod>@ declared as @2000/09/xmldsig#rsa-sha1@ and a signer cert's CN with @RO SM CS.dcstore.leaf@
+and another one with @<SignatureMethod>@ declared as @2000/09/xmldsig#rsa-sha1@ and a signer cert's CN with @CS.dcstore.leaf@
+
+The first verifies without errors, the second fails. In my opinion both should fail. This on an XDC Solo G3 (5.5.3.88)
 
 @Nov 13 2010@:
 
