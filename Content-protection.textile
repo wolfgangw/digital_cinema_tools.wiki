@@ -42,7 +42,7 @@ h1. Related SMPTE Standards -- What's missing?
 
 h1. Notes -- Let's collect what we have so far
 
-h2. Exemplary vendor root certificate (Doremi)
+h2. Exemplary SMPTE 430-2-2006 compliant vendor root certificate (Doremi)
 
 @$ cat vendor.pem@
 
