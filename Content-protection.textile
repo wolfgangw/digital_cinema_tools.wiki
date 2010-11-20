@@ -206,11 +206,15 @@ h2. Test pass: Signed DCPs -- Server ingest and verification
 
 h3. Nov 19 2010
 
-Something interesting came up with another test DCP (Encrypted essence. CPL and PKL carrying certificates made with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb @v0.2010.11.16@ -- these had 365 days validity periods each): Upon select for playback -- which, expectedly, fails because the CPL has no valid KDM associated -- our XDC logs
+Something interesting came up with another test DCP (Encrypted essence. CPL and PKL carrying certificates made with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb @v0.2010.11.16@ -- these had validity periods of 365 days each): Upon select for playback -- which, expectedly, fails because the CPL has no valid KDM associated -- our XDC logs
 
 bq. Certificate chain verification should fail: issuer-subject validities do not fit
 
-Looking at the respective certificates I realized that [tbc, got to run]
+Examination of the certificates revealed that the leaf certificate's validity period exceeded the validity period of its issuer, the intermediate certificate -- by 1 minute. Obviously a minute had flipped during script execution. According to _SMPTE 430-2-2006 section 6.2 Validation rules_ this would lead to verification failure:
+
+bq. Reject the certificate if the validity dates of the child certificate are not contained within the validity dates of the parent certificate. Specifically, the start date of the child certificate shall be identical to or later than the start date of the parent certificate, and the end date of the child certificate shall be identical to or earlier than the end date of the parent certificate. (Validation rule 18)
+
+Interestingly enough the XDC Solo G3 (5.5.3.88) explicitly logs @... verification should fail@ instead of the expected @... verification failed@. XDC?
 
 h3. Nov 17 2010
 
