@@ -202,7 +202,7 @@ byte_t p_key_buf[8192]; /* buffer holds DER encoded certificate body */
 ```
 and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
 
-h2. Test pass: Signed DCPs -- Server ingest and verification
+h2. Test passes: Signed/Encrypted DCPs -- Server ingest and verification
 
 h3. Nov 19 2010
 
