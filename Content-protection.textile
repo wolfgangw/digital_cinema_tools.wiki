@@ -210,11 +210,19 @@ Something interesting came up with another test DCP (Encrypted essence. CPL and 
 
 bq. Certificate chain verification should fail: issuer-subject validities do not fit
 
-Examination of the certificates revealed that the leaf certificate's validity period exceeded the validity period of its issuer, the intermediate certificate -- by 1 minute. Obviously a minute had flipped during script execution. According to _SMPTE 430-2-2006 section 6.2 Validation rules_ this would lead to verification failure:
+Examination of the certificates revealed that the leaf certificate's validity period[2] exceeded the validity period of its issuer, the intermediate certificate -- by 1 minute. Obviously a minute had flipped during script execution. According to _SMPTE 430-2-2006 section 6.2 Validation rules_ this would lead to verification failure:
 
-bq. Reject the certificate if the validity dates of the child certificate are not contained within the validity dates of the parent certificate. Specifically, the start date of the child certificate shall be identical to or later than the start date of the parent certificate, and the end date of the child certificate shall be identical to or earlier than the end date of the parent certificate. (Validation rule 18)
+bq. Reject the certificate if the validity dates of the child certificate are not contained within the validity dates of the parent certificate. Specifically, the start date of the child certificate shall be identical to or later than the start date of the parent certificate, and the end date of the child certificate shall be identical to or earlier than the end date of the parent certificate. [_Validation rule 18_]
 
 Interestingly enough the XDC Solo G3 (5.5.3.88) explicitly logs @... verification should fail@ instead of the expected @... verification failed@. XDC?
+
+It's useful to ponder the concept of validity periods and their constraints on certificate chains: If an issuing certificate authority is asked to vouch (by signing) for a certificate the above restriction allows to technically verify the issued certificate _at any given time during its validity period_. Had the issuer certificate's validity expired there would be no technical way to verify, its life-span having run out.
+
+I'm thinking: If an issuer's authority was incontestable vouching for a certificate whose validity period exceeded the authority's would be conceivable just as well. Though there would be no technical verification path the general assumption _could_ be 
+
+bq. If, at any point in time, the certificate authority was ready to vouch (by signing) for this certificate its intentions could well include vouching for a period of time exceeding its own life-span. Like a father or a mother pass their names on to their children, well aware of the fact that their life-span will end before their children's.
+
+But then again, of course, the whole point of a _technical certification_ is a _technical verification path_. Well, just pondering.
 
 h3. Nov 17 2010
 
@@ -254,4 +262,4 @@ Apparently XDC has, at one point in time, issued an intermediate certificate wit
 h2. 
 
 fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
-
+fn2. The _validity period_ of a X.509 certificate means _The certificate is valid from this point in time until that point in time. It is invalid before and after this time span_.
