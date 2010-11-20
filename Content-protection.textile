@@ -218,7 +218,7 @@ Interestingly enough the XDC Solo G3 (5.5.3.88) explicitly logs @... verificatio
 
 It's useful to ponder the concept of validity periods and their constraints on certificate chains: If an issuing certificate authority is asked to vouch (by signing) for a certificate the above restriction allows to technically verify the issued certificate _at any given time during its validity period_. Had the issuer certificate's validity expired there would be no technical way to verify, its life-span having run out.
 
-I'm thinking: If an issuer's authority was incontestable vouching for a certificate whose validity period exceeded the authority's would be conceivable just as well. Though there would be no technical verification path the general assumption _could_ be 
+I'm thinking: If an issuer's authority was incontestable vouching for a certificate whose validity period exceeded the authority's would be conceivable just as well. Though there would be no technical verification path the general assumption could be 
 
 bq. If, at any point in time, the certificate authority was ready to vouch (by signing) for this certificate its intentions could well include vouching for a period of time exceeding its own life-span. Like a father or a mother pass their names on to their children, well aware of the fact that their life-span will end before their children's.
 
