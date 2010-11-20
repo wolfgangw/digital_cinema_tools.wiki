@@ -204,11 +204,19 @@ and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbpri
 
 h2. Test pass: Signed DCPs -- Server ingest and verification
 
+h3. Nov 19 2010
+
+Something interesting came up with another test DCP (Encrypted essence. CPL and PKL carrying certificates made with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb @v0.2010.11.16@ -- these had 365 days validity periods each): Upon select for playback -- which, expectedly, fails because the CPL has no valid KDM associated -- our XDC logs
+
+bq. Certificate chain verification should fail: issuer-subject validities do not fit
+
+Looking at the respective certificates I realized that [tbc, got to run]
+
 h3. Nov 17 2010
 
 Realised I had a wrong Algorithm specification in @<SignatureMethod>@, probably from staring too long at Interop cpl's, where @2000/09/xmldsig#rsa-sha1@ seems to be valid (Keep in mind that @xmlsec@ will act accordingly when calculating @<SignatureValue>@). Targeting SMPTE packages here, of course, so this got changed to the required @2001/04/xmldsig#rsa-sha256@.
 
-Figured I would have to change the CN RDN of the signing certificate as well: It had a non-compliant @<roles> <entity label>@ sequence in there, like @CS dcstore.leaf@ instead of the compliant @CS.dcstore.leaf@ (Note the leftmost @.@). With more than 1 role this would have to be something like @RO CS.dcstore.leaf@. Standards and CTP are explicit on this topic, so servers should fail when this is wrong.
+Figured I would have to change the CN RDN of the signing certificate as well: It had a non-compliant @<roles> <entity label>@ sequence in there, like @CS dcstore.leaf@ instead of the compliant @CS.dcstore.leaf@ (Note the leftmost @.@). With more than 1 role this would have to be something like @RO CS.dcstore.leaf@. Standards and CTP are explicit on this topic, so servers' verification should fail when this is wrong.
 
 Funny thing is:
 
