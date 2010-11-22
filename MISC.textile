@@ -44,7 +44,7 @@ to fix it.
 * "Fred Weinhaus' Summed Area Tables or Integral Images":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=14092
 * Digital cinema servers and capabilities:
 ```console
-          Supported package formats |SMPTE  |Interop |Ropa CS1
+                                     |SMPTE  |Interop |Ropa CS1
 --------------------------------------------------------------
 Dolby DSP 100 & DSS 100             |   X   |   X    |       |
 Dolby DSP 200 & DSS 200             |   X   |   X    |       |
@@ -62,5 +62,4 @@ Sony Media Block 4K                 |   X   |        |       |
 T-Systems Server                    |   X   |        |       |
 XDC CineStore Solo G2               |       |   X    |       |
 XDC CineStore Solo G3               |   X   |   X    |       |
-
 ```
