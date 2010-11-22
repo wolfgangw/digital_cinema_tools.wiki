@@ -1,6 +1,6 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about Digital Cinema authentication and content protection, also known as Signatures, essence encryption and key delivery messages (KDM).
+On this page we'll collect information about digital cinema authentication and content protection: signatures, essence encryption and key delivery messages (KDM).
 
 First practical goal is to make a digital cinema compliant X.509 certificate chain which can be used to sign CPLs, PKLs and KDMs (Update: See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script for the first tiny step towards that goal).
 
