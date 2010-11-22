@@ -167,7 +167,7 @@ In "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_to
 
 "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This will hopefully make the process quite transparent and easy to port to different environments.
 
-h2. 
+h2. Decrypting a KDM's CipherData payload
 
 Fabrizio Carraro on "Digital Cinema Package":http://www.reduser.net/forum/showpost.php?p=630751&postcount=314:
 
@@ -186,7 +186,7 @@ SignerThumbprint: f8DEbBTn2bfjZ5uWnAi0xWNiy2Q=
 [more Cipherdata sections]
 ```
 
-h2. 
+h2. Certificate thumbprint and public key thumbprint
 
 Update: CTP C.2. dc-thumbprint says
 
