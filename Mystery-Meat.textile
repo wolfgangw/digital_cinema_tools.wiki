@@ -1,3 +1,5 @@
+@2010 Nov 22@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to create digital cinema compliant X.509 certificate chains. These can be used to sign CPLs, PKLs and KDMs.
+
 @2010 Sep 21@ See "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides (classes CPL_SMPTE_429_7_2006, PKL_SMPTE_429_8_2007 and AM_SMPTE_429_9_2007) for an example replacement for "opencinematools":http://code.google.com/p/opencinematools/' mkcpl, mkpkl and mkmap.
 
 @2010 Aug 07@ "SMPTE-430-3-2008-ETM.xsd":http://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd/SMPTE-430-3-2008-ETM.xsd and "SMPTE-430-1-2006-Amd-1-2009-KDM.xsd":http://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd/SMPTE-430-1-2006-Amd-1-2009-KDM.xsd (including a correction from SMPTE-Amendment-1-2009) are the normative XML Schema documents to test key delivery messages (KDM) for well-formedness and SMPTE compliance.  Use @schema-check@ from DCI's "Compliance Test Plan v1.1":http://www.dcimovies.com/DCI_CTP_v1_1.pdf to perform those tests.
