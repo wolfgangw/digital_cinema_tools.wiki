@@ -1,7 +1,7 @@
 h2. Featured
 
 * Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
-* Chris Perry's "Making a DCP entirely with open source tools (update)":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
+* Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
 
 h2. Encryption, KDMs
 
