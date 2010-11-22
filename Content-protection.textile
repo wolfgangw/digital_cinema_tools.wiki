@@ -150,7 +150,7 @@ All the above sections need to be present in a certificate in order to make it a
 The above @vendor.pem@ is a self-signed (aka root) certificate:
 @Issuer: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
 @Subject: O=DC2.SMPTE.DOREMILABS.COM, OU=DC.DOREMILABS.COM, CN=.ROOT.DC2.SMPTE/dnQualifier=a/wUIHLuFW7RKXpNQGmQ966xOv8=@
-(The @Issuer@ and @Subject@ dnQualifiers -- base64 encoded SHA-1 digests of the certificate's public key -- are identical)
+(The @Issuer@ and @Subject@ RDNs and dnQualifiers -- base64 encoded SHA-1 digests of the referred certificate's public key -- are identical. @Issuer@ and @Subject@ are identical _only_ in self-signed certificates.)
 
 You can check the dnQualifier with
 @$ openssl x509 -pubkey -noout -in vendor.pem | openssl base64 -d | dd bs=1 skip=24 2>/dev/null | openssl sha1 -binary | openssl base64@[1]
