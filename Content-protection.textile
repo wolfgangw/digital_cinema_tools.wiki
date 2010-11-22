@@ -44,7 +44,7 @@ h1. Related SMPTE Standards -- What's missing?
 * SMPTE 430-7-2008 D-Cinema Operations – Facility List Message
 * SMPTE 430-9-2008 D-Cinema Operations – Key Delivery Bundle
 
-h1. Notes -- Let's collect what we have so far
+h1. Bits and pieces
 
 h2. Exemplary SMPTE 430-2-2006 compliant vendor root certificate (Doremi)
 
