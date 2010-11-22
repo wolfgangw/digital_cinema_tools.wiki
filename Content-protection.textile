@@ -267,6 +267,11 @@ h2. XDC Intermediate certificate change
 
 Apparently XDC has, at one point in time, issued an intermediate certificate with a different (corrected?) serial number. I'm assuming it was a correction because only then did the file name (@XDC.CSC-INTER.V2.000002_cert.pem@) match its serial number (@1@ before the change, @2@ after the change). You can get XDC certificates from ftp.xdcinema.com (@user: certif@, @pass: certif@).
 
+
+h2. Recommended reading
+
+* Karagosian, "Who Do You Trust?":http://www.digitalcinemareport.com/digital-cinema-distribution-trusted-devices
+
 h2. 
 
 fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
