@@ -163,7 +163,7 @@ h2. Roll your own certificate chain
 
 See "proof-of-concept script to generate a self-signed root certificate":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb (which will act as trust anchor for the certificate chain), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
 
-Update: Standard openssl X.509 name parsers do the right thing: All components -- O, OU, CN and dnQualifier -- end up as distinct RDNs (_Relative Distinguished Names_)
+Update: Standard openssl X.509 name parsers do the right thing: All components (O, OU, CN and dnQualifier) end up as distinct RDNs (_Relative Distinguished Names_)
 -In "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb the @dnQualifier@ part is simply concatenated to the common name string. I'm not sure that that's the right way. "Get in touch":http://github.com/wolfgangw if you know the answer.-
 
 "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This will hopefully make the process quite transparent and easy to port to different environments.
