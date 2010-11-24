@@ -210,9 +210,9 @@ and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbpri
 
 h2. Test passes: Signed/Encrypted DCPs -- Server ingest and verification
 
-h3. Nov 21 2010 KDMs
+h3. Nov 21 2010 KDM generation
 
-Got a prototype working. It produces valid XML and kdm-decrypt succesfully decrypts the payload. No server tests, yet. Code needs to get dressed, too. Still, a joyous day.
+Got a prototype working. It produces valid XML and kdm-decrypt succesfully decrypts the payload. No server tests, yet. Code needs to get dressed, too. Issue remaining wrt @Id@ annotation of @ID_AuthenticatedPublic@ and @ID_AuthenticatedPrivate@. Still, a joyous day.
 
 h3. Nov 19 2010
 
