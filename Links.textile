@@ -1,5 +1,6 @@
 h2. Featured
 
+* "The Eye and Night Vision":http://www.aoa.org/x5352.xml, an excellent article about human vision (Scotopic, mesopic, photopic vision) and night-vision-related phenomena.
 * Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
 * Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
 
