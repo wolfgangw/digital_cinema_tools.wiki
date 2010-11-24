@@ -36,7 +36,7 @@ to fix it.
 * openjpeg v2: @svn checkout http://openjpeg.googlecode.com/svn/branches/v2/ openjpeg-read-only@
 * Sony SRX-R320 Xenon color primaries (x, y): R 0.68, 0.32 | G 0.265, 0.69 | B 0.15, 0.06
 * Sony Professional’s SRX-R320 Digital Cinema Projector, LMT-300 Media Block and LSM-100 Screen Management System Software
-* "DNxHD related post on ffmpeg-user:":http://archives.free.net.ph/message/20091126.015123.b2b38636.en.html
+* "DNxHD/DPX related post on ffmpeg-user:":http://archives.free.net.ph/message/20091126.015123.b2b38636.en.html
 ** DPX to DNxHD 36: @for f in *.dpx; do convert $f -depth 16 -sampling-factor 4:2:2 -interlace plane -resize 1920x1080! -size 1920x1080 yuv:-; done | ffmpeg -threads 8 -s 1920x1080 -pix_fmt yuv422p -f rawvideo -i - -vcodec dnxhd -b 36Mb -r 23.9760 -y -an out.mov@
 ** DPX to MJPEG: @for f in *.dpx; do convert $f ppm:-; done | ffmpeg -an -y -f image2pipe -vcodec ppm -i - -pix_fmt yuvj422p -vcodec mjpeg -qscale 1 out_mjpeg.mov@
 
