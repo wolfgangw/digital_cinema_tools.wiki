@@ -4,7 +4,8 @@ On this page we'll collect information about digital cinema authentication and c
 
 First practical goal is to make a "digital cinema compliant X.509 certificate chain":https://github.com/wolfgangw/digital_cinema_tools/wiki/Digital-Cinema-X.509-certificate-chains which can be used to sign CPLs, PKLs and KDMs. See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script for the first tiny step towards that goal.
 
-Bits and pieces so far (11/2010). Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw. Regards, Wolfgang Woehl.
+Bits and pieces so far (11/2010). Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
+Regards, Wolfgang Woehl.
 
 h1. Basic operation -- What's missing?
 
