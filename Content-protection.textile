@@ -247,6 +247,8 @@ and another one with @<SignatureMethod>@ declared as @2000/09/xmldsig#rsa-sha1@ 
 
 The first verifies without errors, the second fails. In my opinion both should fail. This on an XDC Solo G3 (5.5.3.88)
 
+Update: See entry above (Nov 19) for the real reason of verification failure.
+
 h3. Nov 13 2010
 
 Verify signed XML (signed with @leaf.key@. @leaf.signed.pem@ would be the corresponding certificate, signed by @intermediate.key@. The certificate @intermediate.signed.pem@ is signed by @ca.key@. These keys and certificates were created with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb).
