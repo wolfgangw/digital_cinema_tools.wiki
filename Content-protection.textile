@@ -25,7 +25,7 @@ the issue became a serious problem, leaving someone else to take the blame).
 
 h2. Essence encryption
 
-p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key (or a number of keys). If you have the key you can decrypt the content.
+p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key (or a number of keys)[0]. If you have the key you can decrypt the content.
 
 p. b) You keep the key in a very safe place. Now you can distribute your encrypted DCP to pretty much anyone. No playback without the key. If you lose the key all distributed DCPs would become unusable. Unfortunate, but not disastrous. You can make a new encrypted DCP and a new key.
 
@@ -278,6 +278,8 @@ h2. Recommended reading
 * Michael Karagosian, "Who Do You Trust?":http://www.digitalcinemareport.com/digital-cinema-distribution-trusted-devices
 
 h2. 
+
+fn0. Content keys for digital cinema essence are 16 bytes long. The highest number these 16 bytes can represent is 340282366920938463463374607431768211456 in base 10 (340.282.366.920.938.463.463.374.607.431.768.211.456)
 
 fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
 
