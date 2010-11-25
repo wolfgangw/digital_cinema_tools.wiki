@@ -276,7 +276,7 @@ Apparently XDC has, at one point in time, issued an intermediate certificate wit
 h2. Recommended reading
 
 * Michael Karagosian, "Who Do You Trust?":http://www.digitalcinemareport.com/digital-cinema-distribution-trusted-devices
-* [[DCinemaSecurityMessage]] XML Schema commented
+* [[Smpte 430-3-2008]] XML Schema with comments
 
 h2. 
 
