@@ -215,6 +215,7 @@ h3. Nov 25 2010 KDM, signing AuthenticatedPublic and AuthenticatedPrivate elemen
 ```console
 xmlsec1 --sign --id-attr:Id http://www.smpte-ra.org/schemas/430-3/2006/ETM:AuthenticatedPublic --id-attr:Id http://www.smpte-ra.org/schemas/430-3/2006/ETM:AuthenticatedPrivate --privkey-pem #{ signer_key_file } --trusted-pem #{ ca_cert_file } --trusted-pem #{ intermediate_cert_file } #{ tmp.path }
 ```
+ 
 
 h3. Nov 21 2010 KDM generation
 
