@@ -294,4 +294,4 @@ fn0. Content keys for digital cinema essence are 16 bytes long. The highest numb
 
 fn1. See "RFC 3280 Internet X.509 Public Key Infrastructure":http://www.ietf.org/rfc/rfc3280.txt (Section 4.2.1.2 option 1) and "Digital Cinema System Specification - Compliance Test Plan":http://www.dcimovies.com/DCI_CTP_v1_1.pdf (Section 2.1.11 Public Key Thumbprint)
 
-fn2. The validity period of a X.509 certificate means _The certificate is valid from this point in time until that point in time. It is invalid before and after this time span_.
+fn2. The validity period of a X.509 certificate means _The certificate is valid from this point in time until that point in time. It is invalid before and after this time span_. Current validity implies _The certificate can be used for signing and verification now_. It also implies _The certificate cannot be used for signing and verification outside its validity period_.
