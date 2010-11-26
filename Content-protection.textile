@@ -6,7 +6,7 @@ First practical goal is to make a "digital cinema compliant X.509 certificate ch
 
 Digital signature is a pre-requisite for key delivery messages. See "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (class @DCSignature@).
 
-Key delivery message code coming up. Watch "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation.
+Key delivery message code coming up. Watch "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@).
 
 Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
 Regards, Wolfgang Woehl.
