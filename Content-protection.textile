@@ -243,7 +243,7 @@ Examination of the certificates revealed that the leaf certificate's validity pe
 
 bq. Reject the certificate if the validity dates of the child certificate are not contained within the validity dates of the parent certificate. Specifically, the start date of the child certificate shall be identical to or later than the start date of the parent certificate, and the end date of the child certificate shall be identical to or earlier than the end date of the parent certificate. [_Validation rule 18_]
 
-Interestingly enough the XDC Solo G3 (5.5.3.88) explicitly logs @... verification should fail@ instead of the expected @... verification failed@. XDC?
+Interestingly enough the XDC Solo G3 (5.5.3.88) explicitly logs @... verification should fail@ instead of the expected @... verification failed@. XDC? Update: I'm thinking the box _would_ indeed fail in the presence of a KDM containing the described above type of out-of-bounds certificate chain. It indicates the potential problem. Will test once the last bug is shaken off the KDM tree.
 
 It's useful to ponder the concept of validity periods and their constraints on certificate chains: If an issuing certificate authority is asked to vouch (by signing) for a certificate the above restriction allows to technically verify the issued certificate _at any given time during its validity period_. Had the issuer certificate's validity expired there would be no technical way to verify, its life-span having run out.
 
