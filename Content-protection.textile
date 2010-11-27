@@ -193,6 +193,14 @@ SignerThumbprint: f8DEbBTn2bfjZ5uWnAi0xWNiy2Q=
 [more Cipherdata sections]
 ```
 
+You can reproduce this by making a target certificate (e.g. @leaf.signed.pem@ from running "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb) and taking it to CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/ to receive a KDM targeting your certificate. Decrypt its CipherData payloads with
+
+```console
+$ kdm-decrypt dci_ref_v1.3.kdm.xml leaf.key
+```
+
+or whatever private key that is the corresponding -- private -- component of your target certificate.
+
 h2. Certificate thumbprint and public key thumbprint
 
 Update: CTP C.2. dc-thumbprint says
