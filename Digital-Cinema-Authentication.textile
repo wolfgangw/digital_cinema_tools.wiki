@@ -225,6 +225,36 @@ and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbpri
 
 h2. Test passes: Signed/Encrypted DCPs -- Server ingest and verification
 
+h3. Nov 26 2010 KDM code dressing and server tests
+
+Some progress with cinemaslides' KDM mode -- transitioning from prototype code to a more general handling rather painful, though. That's why the code is not pushed upstream yet. Will come up in the next days.
+
+The current status of KDM mode I'd describe as _blissfully showstopped_. It works up to the point of successful KDM ingest on a cinema server which will then display the correct time window next to the targeted CPL plus a nifty _unlocked_ icon. Playback select of that CPL does not work, though, and triggers error messages centering around
+
+```console
+-- The KDM for clip (file: E:/CineStore/content/cpl/536517df-99fb-4795-bc77-3bfbc6ffeeb5/a32ffb5a-acb2-4c80-85de-3842423b6005.xml) load failed: SM error [90000131] LIBITM_ERR_KDM_SMPTE_430_1, with xml error [90000527] 2415920423
+-- KDM XML error: 0x80060227
+```
+
+Well,
+
+```console
+$ xmlsec1 verify --pubkey-cert-pem leaf.signed.pem --trusted-pem intermediate.signed.pem --trusted-pem ca.self-signed.pem --id-attr:Id http://www.smpte-ra.org/schemas/430-3/2006/ETM:AuthenticatedPublic --id-attr:Id http://www.smpte-ra.org/schemas/430-3/2006/ETM:AuthenticatedPrivate  k_CRYPT_TST_SOLOG3-MVC200.V5.000487.00000369_20101126_20101206_WOE_OV.xml
+OK
+SignedInfo References (ok/all): 2/2
+$ schema-check k_CRYPT_TST_SOLOG3-MVC200.V5.000487.00000369_20101126_20101206_WOE_OV.xml SMPTE-430-3-2008-ETM.xsd SMPTE-430-1-2006-Amd-1-2009-KDM.xsd
+[no errors]
+```
+
+There might still be some canonicalization issues lurking. Also I'm seeing an awful lot of (Note the namespace prefix definitions for @dsig@ and @enc@ and note the absence of a definition for @ds@)
+
+```xml
+<DCinemaSecurityMessage xmlns="http://www.smpte-ra.org/schemas/430-3/2006/ETM" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:enc="http://www.w3.org/2001/04/xmlenc#">
+<!-- omitted nodes -->
+<ds:DigestMethod xmlns:ds="http://www.w3.org/2000/09/xmldsig#" ...>
+```
+without a @ds@ definition in any of its parent nodes. Nokogiri, for example, will not build an XML node with an undefined namespace prefix. From what I understand I'd say Nokogiri is doing the right thing here and I'm a bit flabbergasted. What am I missing?
+
 h3. Nov 25 2010 KDM, signing AuthenticatedPublic and AuthenticatedPrivate elements
 ```console
 xmlsec1 --sign --id-attr:Id http://www.smpte-ra.org/schemas/430-3/2006/ETM:AuthenticatedPublic --id-attr:Id http://www.smpte-ra.org/schemas/430-3/2006/ETM:AuthenticatedPrivate --privkey-pem #{ signer_key_file } --trusted-pem #{ ca_cert_file } --trusted-pem #{ intermediate_cert_file } #{ tmp.path }
@@ -235,7 +265,7 @@ h3. Nov 21 2010 KDM generation
 
 Got a prototype working. It produces valid XML and kdm-decrypt succesfully decrypts the payload. No server tests, yet. Code needs to get dressed, too. Issue remaining wrt @Id@ annotation of @ID_AuthenticatedPublic@ and @ID_AuthenticatedPrivate@. Still, a joyous day.
 
-h3. Nov 19 2010
+h3. Nov 19 2010 The Matrjoschka Principle
 
 Something interesting came up with another test DCP (Encrypted essence. CPL and PKL carrying certificates made with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb @v0.2010.11.16@ -- these had validity periods of 365 days each): Upon select for playback -- which, expectedly, fails because the CPL has no valid KDM associated -- our XDC logs
 
