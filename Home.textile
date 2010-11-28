@@ -1,6 +1,6 @@
 p. Hi and welcome.
 
-p. Here you'll find a growing collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[links]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is. Watch [[Digital cinema authentication]] for the latest developments concerning signature, essence encryption and KDM generation.
+p. Here you'll find a growing collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[links]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring. Read [[Mystery Meat]] to learn where the beef is. Watch [[Digital Cinema Authentication]] for the latest developments concerning signature, essence encryption and KDM generation.
 
 p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which houses an extensive film collection. In addition we restore and publish forgotten, so-called __lost__ gems of film history and provide daily screenings -- spanning film history in all of its fascinating diversity.
 
