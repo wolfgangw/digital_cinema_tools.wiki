@@ -298,7 +298,7 @@ h2. Recommended reading
 * Michael Karagosian, "Who Do You Trust?":http://www.digitalcinemareport.com/digital-cinema-distribution-trusted-devices
 * [[Smpte 430-3-2008]] XML Schema with comments (todo)
 
-h2. Building CTP's @kdm-decrypt@
+h2. Building CTP's kdm-decrypt
 
 Requires Xerces-c XML, XMLSecurity, OpenSSL and asdcplib libraries.
 ```console
