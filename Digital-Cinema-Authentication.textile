@@ -39,7 +39,7 @@ p. d) The encrypted content keys -- along with data about the usage time window 
 
 p. It's a neat system, in theory. You only need 2 safe places and a couple of guardians (for example a list of trusted devices and a mechanism to revoke trust). The communication channel between the 2 safe places can be quite insecure: DCPs on disks anyone can copy, KDMs via email anyone can read.
 
-There are a number of off-Hollywood use cases for encrypted essence/DCPs. To name one: Film restoration projects sometimes find themselves confronted with unclear, complicated or restrictive rights situations. Guaranteed protected presentations can remedy that problem. Additionally sometimes these projects are works in progress, moving along for years, showing up at special festivals every now and then. Encrypted milestone packages would offer a robust version control. And while some may ask _Isn't that overdoing it a bit?_ I'd offer the observation that proliferation is not exclusively a nuclear materials issue :)
+There are a number of off-Hollywood use cases for encrypted essence/DCPs. To name one: Film restoration projects sometimes find themselves confronted with unclear, complicated or restrictive rights situations. Guaranteed protected presentations can remedy that problem. Additionally sometimes these projects are works in progress, moving along for years, showing up at special festivals every now and then. Encrypted milestone packages would offer a robust version control. And to those who may ask _Isn't that overdoing it a bit?_ I'd offer the observation that proliferation is not exclusively a nuclear materials issue :)
 
 h1. Related SMPTE Standards -- What's missing?
 
