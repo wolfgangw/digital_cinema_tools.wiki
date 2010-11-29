@@ -253,7 +253,7 @@ There might still be some canonicalization issues lurking. Also I'm seeing an aw
 <!-- omitted nodes -->
 <ds:DigestMethod xmlns:ds="http://www.w3.org/2000/09/xmldsig#" ...>
 ```
-without a @ds@ definition in any of its parent nodes. Nokogiri, for example, will not build an XML node with an undefined namespace prefix. From what I understand I'd say Nokogiri is doing the right thing here and I'm a bit flabbergasted. What am I missing?
+without a @ds@ definition in any of @DigestMethod@'s parent nodes. Nokogiri, for example, will not build an XML node with an undefined namespace prefix. From what I understand I'd say Nokogiri is doing the right thing here and I'm a bit flabbergasted. What am I missing?
 
 h3. Nov 25 2010 KDM, signing AuthenticatedPublic and AuthenticatedPrivate elements
 ```console
