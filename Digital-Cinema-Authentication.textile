@@ -265,7 +265,7 @@ h3. Nov 21 2010 KDM generation
 
 Got a prototype working. It produces valid XML and kdm-decrypt succesfully decrypts the payload. No server tests, yet. Code needs to get dressed, too. Issue remaining wrt @Id@ annotation of @ID_AuthenticatedPublic@ and @ID_AuthenticatedPrivate@. Still, a joyous day.
 
-h3. Nov 19 2010 The Matrjoschka Principle
+h3. Nov 19 2010 Certificate chains and The Matrjoschka Principle
 
 Something interesting came up with another test DCP (Encrypted essence. CPL and PKL carrying certificates made with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb @v0.2010.11.16@ -- these had validity periods of 365 days each): Upon select for playback -- which, expectedly, fails because the CPL has no valid KDM associated -- our XDC logs
 
