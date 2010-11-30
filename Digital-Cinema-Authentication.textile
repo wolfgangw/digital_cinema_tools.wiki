@@ -1,6 +1,6 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about digital cinema authentication and content protection: signatures, essence encryption and key delivery messages (KDM).
+On this page we'll collect information about digital cinema authentication and content protection: signatures, [[essence encryption]] and key delivery messages (KDM).
 
 See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to make a "digital cinema compliant X.509 certificate chain":https://github.com/wolfgangw/digital_cinema_tools/wiki/Digital-Cinema-X.509-certificate-chains which can be used to sign CPLs, PKLs and KDMs.
 
@@ -224,6 +224,10 @@ byte_t p_key_buf[8192]; /* buffer holds DER encoded certificate body */
 and this buffer has the data that gets SHA-1'ed and base64 encoded (@dc-thumbprint@'s result). Whereas @openssl x509 -pubkey ... | ...@ obviously operates on the public key data.
 
 h2. Test passes: Signed/Encrypted DCPs -- Server ingest and verification
+
+h3. Nov 29 2010 KDM proof-of-concept code
+
+See "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@).
 
 h3. Nov 26 2010 KDM code dressing and server tests
 
