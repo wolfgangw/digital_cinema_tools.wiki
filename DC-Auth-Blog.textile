@@ -31,7 +31,7 @@ $ kdm-decrypt k_ENCRYPTION-TEST_dcstore.LEAF_20101129_20101227_WOL_OV_4c645d45.x
    # cross-check kdm-decrypt's output with the CPL's KeyId's and the related keydata (stored in $CINEMASLIDESDIR/keys) ...
 ```
 
-h3. Nov 26 2010 KDM code dressing and server tests
+h3. Nov 26 2010 Blissfully showstopped -- KDM code dressing and server tests
 
 Some progress with cinemaslides' KDM mode -- transitioning from prototype code to a more general handling rather painful, though. That's why the code is not pushed upstream yet. Will come up in the next days.
 
