@@ -2,11 +2,11 @@ h1. Digital Cinema Authentication
 
 On this page we'll collect information about digital cinema authentication and content protection: signatures, essence encryption and key delivery messages (KDM).
 
-First practical goal is to make a "digital cinema compliant X.509 certificate chain":https://github.com/wolfgangw/digital_cinema_tools/wiki/Digital-Cinema-X.509-certificate-chains which can be used to sign CPLs, PKLs and KDMs. Update: See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to do just that.
+See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to make a "digital cinema compliant X.509 certificate chain":https://github.com/wolfgangw/digital_cinema_tools/wiki/Digital-Cinema-X.509-certificate-chains which can be used to sign CPLs, PKLs and KDMs.
 
 Digital signature is a pre-requisite for key delivery messages. See "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (class @DCSignature@).
 
-Key delivery message code coming up. Watch "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@).
+For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). 
 
 Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
 Regards, Wolfgang Woehl.
