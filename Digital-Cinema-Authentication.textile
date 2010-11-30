@@ -340,7 +340,6 @@ Verify signed XML (signed with @leaf.key@. @leaf.signed.pem@ would be the corres
 $ xmlsec1 --verify --trusted-pem ca.self-signed.pem --trusted-pem intermediate.signed.pem cpl.xml 
 OK
 SignedInfo References (ok/all): 1/1
-Manifests References (ok/all): 0/0
 
 $ openssl verify -CAfile ca.self-signed.pem -untrusted intermediate.signed.pem leaf.signed.pem 
 leaf.signed.pem: OK
