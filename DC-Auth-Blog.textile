@@ -4,13 +4,13 @@ h3. Nov 30 2010 With a little help from our friends ...
 
 bq. The MessageType value "http://www.smpte-ra.org/430-1/2006/KDM#kdm-key-type" is legal and correct, but, in the event a future revision of the KDM specification requires a revision to the MessageType value, the MessageType value should follow the pattern http://www.smpte-ra.org/430-1/2006/KDM and match the target namespace of the schema.
 
-Note the change concerning @#kdm-key-type@. In the "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code I indeed had the _amended_ version of @MessageType@.
+Note the change concerning @#kdm-key-type@. In the "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code I had indeed used the _amended_ value for @MessageType@.
 
 My assumption that the work of vendors aiming at full SMPTE compliance would include this amendment was, well, just that: an assumption. And a wrong one at that. Fact is the amendment 430-1-Am1-2009 is up for _approval_, thus it needn't necessarily work in servers right now.
 
 Big thanks go out to XDC's R&D for revealing what the related error codes were pointing at. This one was not on my list of things to check and test at all and I probably would have tried a million things before realizing its potential.
 
-It's tiny details like this kind of support that confirm the general impression of a vendor: Quick, up to their game, helpful. It's a good thing when vendors understand that opening up a little will generate more business in the long run. Good for the platform.
+It's tiny details like this kind of support that confirm the general impression of a vendor: Quick, up to their game, helpful. It's a good thing when vendors understand that opening up a little will generate business in the long run. Good for the platform.
 
 h3. Nov 29 2010 KDM proof-of-concept code
 
