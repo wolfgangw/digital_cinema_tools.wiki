@@ -227,7 +227,35 @@ h2. Test passes: Signed/Encrypted DCPs -- Server ingest and verification
 
 h3. Nov 29 2010 KDM proof-of-concept code
 
-See "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@).
+See "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). Right now it is tightly coupled to  "make-dc-certificate-chain.rb's":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb output. It expects 3 related certificates with specific names in a location pointed at with an environment variable called @CINEMACERTSTORE@. It also expects a specific keyfile format and keyfile names (which is created when you run @cinemaslides --encrypt ...@ to build an encrypted DCP):
+
+```console
+<Key UUID>:<Key type>:<Key data>
+```
+
+with the filename set to the key's ID. This is somewhat prototype legacy. Will probably change to key data only.
+
+Here's a recipe for trying it out:
+
+```console
+$ mkdir certstore
+$ cd certstore
+   # generate 3 related certificates in certstore:
+$ make-dc-certificate-chain.rb
+   # add this or an equivalent to .bashrc/.tcshrc to have it set permanently:
+$ export CINEMACERTSTORE=`pwd`
+$ cd ../
+$ mkdir cinemaslidesworkdir
+$ cd cinemaslidesworkdir
+   # again add to .bashrc/.tcshrc:
+$ export CINEMASLIDESDIR=`pwd`
+$ cinemaslides -t dcp --encrypt --title "Encryption Test" -o ENCRYPTION-TEST -x cut,1 <imagefile> <audiofile>
+   # "mis-use" your own leaf certificate as a "device target". this allows for later decryption of the KDM's payload:
+$ cinemaslides --kdm --cpl ENCRYPTION-TEST/cpl_<uuid>_.xml --target $CINEMACERTSTORE/leaf.signed.pem -v debug
+   # KDM file will be called differently:
+$ kdm-decrypt k_ENCRYPTION-TEST_dcstore.LEAF_20101129_20101227_WOL_OV_4c645d45.xml $CINEMACERTSTORE/leaf.key
+   # cross-check kdm-decrypt's output with the CPL's KeyId's and the related keydata (stored in $CINEMASLIDESDIR/keys) ...
+```
 
 h3. Nov 26 2010 KDM code dressing and server tests
 
