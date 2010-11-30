@@ -1,3 +1,17 @@
+h3. Nov 30 2010 With a little help from our friends ...
+
+... at "XDC":http://www.xdcinema.com/technology/cinestore.php the _showstopper_, mentioned below, quite likely is gone. KDM ingest tests tomorrow. Not that there might be no other issues anymore. But this one XDC is explicit about. It concerns a KDM's @MessageType@ tag which the original SMPTE standard (430-1-2006) specifies as having a value of @http://www.smpte-ra.org/430-1/2006/KDM#kdm-key-type@. In 2009 SMPTE released an amendment to that standard (430-1-Am1-2009) which notifies users of a potential change of that value, should there be an official revision of 430-1-2006. The note says
+
+bq. The MessageType value "http://www.smpte-ra.org/430-1/2006/KDM#kdm-key-type" is legal and correct, but, in the event a future revision of the KDM specification requires a revision to the MessageType value, the MessageType value should follow the pattern http://www.smpte-ra.org/430-1/2006/KDM and match the target namespace of the schema.
+
+Note the change concerning @#kdm-key-type@. In the "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code I indeed had the _amended_version of @MessageType@.
+
+My assumption that the work of vendors aiming at full SMPTE compliance would include this amendment was, well, just that: an assumption. And a wrong one at that. Fact is the amendment 430-1-Am1-2009 is up for _approval_, thus it needn't necessarily work in servers right now.
+
+Big thanks go out to XDC's R&D for revealing what the related error codes were pointing at. This one was not on my list of things to check and test at all and I probably would have tried a million things before realizing its potential.
+
+It's tiny details like this kind of support that confirm the general impression of a vendor: Quick, up to their game, helpful. It's a good thing when vendors understand that opening up a little will generate more business in the long run. Good for the platform.
+
 h3. Nov 29 2010 KDM proof-of-concept code
 
 See "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). Right now it is tightly coupled to  "make-dc-certificate-chain.rb's":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb output. It expects 3 related certificates with specific names in a location pointed at with an environment variable called @CINEMACERTSTORE@. It also expects a specific keyfile format and keyfile names (which is created when you run @cinemaslides --encrypt ...@ to build encrypted DCPs):
