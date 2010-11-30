@@ -245,6 +245,7 @@ $ make-dc-certificate-chain.rb
    # add this or an equivalent to .bashrc/.tcshrc to have it set permanently:
 $ export CINEMACERTSTORE=`pwd`
 $ cd ../
+   # cinemaslides uses a work directory to store assets, DCPs (unless you use -o) and content keys:
 $ mkdir cinemaslidesworkdir
 $ cd cinemaslidesworkdir
    # again add to .bashrc/.tcshrc:
