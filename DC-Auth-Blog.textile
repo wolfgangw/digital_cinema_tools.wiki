@@ -14,7 +14,7 @@ It's tiny details like this kind of support that confirm the general impression 
 
 h3. Nov 29 2010 KDM proof-of-concept code
 
-See "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). Right now it is tightly coupled to  "make-dc-certificate-chain.rb's":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb output. It expects 3 related certificates with specific names in a location pointed at with an environment variable called @CINEMACERTSTORE@. It also expects a specific keyfile format and keyfile names (which is created when you run @cinemaslides --encrypt ...@ to build encrypted DCPs):
+See "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). Right now it is tightly coupled to  "make-dc-certificate-chain.rb's":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb output. It expects 3 related certificates with specific names in a specific location pointed at with an environment variable called @CINEMACERTSTORE@. It also expects a specific keyfile format and keyfile names  -- Created when you run @cinemaslides --encrypt ...@ to build encrypted DCPs:
 
 ```console
 <Key UUID>:<Key type>:<Key data>
