@@ -29,14 +29,14 @@ $ mkdir certstore
 $ cd certstore
    # generate 3 related certificates in certstore:
 $ make-dc-certificate-chain.rb
-   # add this or an equivalent to .bashrc/.tcshrc to have it set permanently:
-$ export CINEMACERTSTORE=`pwd`
+   # add the following with an absolute path to .bashrc/.tcshrc to have it set permanently (pwd used here for convenience):
+$ export CINEMACERTSTORE=`pwd` # note the backticks
 $ cd ../
    # cinemaslides uses a work directory to store assets, DCPs (unless you use -o) and content keys:
 $ mkdir cinemaslidesworkdir
 $ cd cinemaslidesworkdir
-   # again add to .bashrc/.tcshrc:
-$ export CINEMASLIDESDIR=`pwd`
+   # again add the following with an absolute path to .bashrc/.tcshrc (pwd used here for convenience):
+$ export CINEMASLIDESDIR=`pwd` # note the backticks
 $ cinemaslides -t dcp --encrypt --title "Encryption Test" -o ENCRYPTION-TEST -x cut,1 <imagefile> <audiofile>
    # "mis-use" your own leaf certificate as a "device target". this allows for later decryption of the KDM's payload:
 $ cinemaslides --kdm --cpl ENCRYPTION-TEST/cpl_<uuid>_.xml --target $CINEMACERTSTORE/leaf.signed.pem -v debug
