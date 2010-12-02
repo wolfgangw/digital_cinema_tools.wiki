@@ -1,6 +1,16 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about digital cinema authentication and content protection: signatures, [[essence encryption]] and key delivery messages (KDM).
+On this page we'll collect information about digital cinema authentication and content protection: signatures, [[essence encryption]] and key delivery messages (KDM). Goal is an open (as in _transparent_ and _reproducible_) set of tools to allow for advanced DCP authoring. The motivation and reasoning is quite simple, really:
+
+The digital cinema platform will grow and flourish even more when access to it and its advanced features will be open and easy. As of 2010 there is surprisingly little authoring-specific open source code available, considering the platform was conceived a decade ago.
+
+While there are a number of commercial solutions available ("Wailua and Waimea":http://www.cinecert.com/products/ probably being the leader of the pack, feature- and scope-wise) the layer of soil that covers the open-source-acre is upsettingly thin.
+
+* There is the solid foundation of CineCert's "asdcplib":http://www.cinecert.com/asdcplib/, intially sponsored by DCI, now transitioned to vendor-support. None of this -- including proprietary products -- would happen without asdcplib.
+* Then there's Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/ which, although just recently published, promises to cover all basic DCP authoring features. It's development is moving fairly quick so make sure to follow Terrence's pages closely. He has promising plans and it will be interesting to see the direction he'll take it to.
+* Finally, "opencinematools":http://code.google.com/p/opencinematools/ used to be mentioned a lot. But, as of 2010, it is unmaintained and hopelessly out-of-date. I'd strongly advise against using it. A bag of worms just waiting to be opened again and again ...
+
+h2. 
 
 See [[DC Auth Blog]] for some blog-ish progress reports. Used to be embedded here but, frankly, the page is too long already, right?
 
@@ -8,7 +18,7 @@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_t
 
 Digital signature is a pre-requisite for key delivery messages. See "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (class @DCSignature@).
 
-For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). @v0.2010.11.29@ contains a showstopper and it will be interesting to hunt that one down.
+For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). @v0.2010.11.29@ contains a number of showstoppers and it will be interesting to hunt those down.
 
 Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
 Regards, Wolfgang Woehl.
