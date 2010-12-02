@@ -6,7 +6,7 @@ bq. The MessageType value "http://www.smpte-ra.org/430-1/2006/KDM#kdm-key-type" 
 
 Note the change concerning @#kdm-key-type@. In the "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code I had indeed used the _amended_ value for @MessageType@.
 
-My assumption that the work of vendors aiming at full SMPTE compliance would include this amendment was, well, just that: an assumption. And a wrong one at that. Fact is the amendment 430-1-Am1-2009 is up for _approval_, thus it needn't necessarily work in servers right now.
+My assumption that the work of vendors aiming at full SMPTE compliance would include this amendment was, well, just that: an assumption. And a wrong one at that. Fact is the amendment 430-1-Am1-2009 is only up for approval, thus it needn't necessarily work in servers right now.
 
 Big thanks go out to XDC's R&D for revealing what the related error codes were pointing at. This one was not on my list of things to check and test at all and I probably would have tried a million things before realizing its potential.
 
