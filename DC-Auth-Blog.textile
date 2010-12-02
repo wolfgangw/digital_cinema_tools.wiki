@@ -1,3 +1,7 @@
+h3. Dec 1 2010 More showstoppers
+
+I'm seeing a whole slew of XML related errors on the XDC Solo G3 now, depending on some tentative changes to the KDM code. Same class of errors, which is good. Cryptic errors nonetheless. Lesson learned: A successful ingest means pretty much nothing. At least our XDC Solo G3 throws the real checks at content only when you select for playback. Pants-down-open-source in progress ...
+
 h3. Nov 30 2010 With a little help from our friends ...
 
 ... at "XDC":http://www.xdcinema.com/technology/cinestore.php the _showstopper_, mentioned below, quite likely is gone. KDM ingest tests tomorrow. Not that there might be no other issues anymore. But this one XDC is explicit about. It concerns a KDM's @MessageType@ tag which the original SMPTE standard (430-1-2006) specifies as having a value of @http://www.smpte-ra.org/430-1/2006/KDM#kdm-key-type@. In 2009 SMPTE released an amendment to that standard (430-1-Am1-2009) which notifies users of a potential change of that value, should there be an official revision of 430-1-2006. The note says
