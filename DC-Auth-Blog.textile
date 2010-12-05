@@ -5,7 +5,7 @@ Finally succeeded in playing an encrypted DCP on our XDC with a KDM out of "cine
 0x9000054D : invalid/malformed EncryptionMethod
 0x9000043D : missing X509IssuerName
 ```
-and the cinemaslides' _valid_, _non-malformed_
+and the cinemaslides KDM's _valid_, _non-malformed_
 ```xml
 <enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p">
 ```
