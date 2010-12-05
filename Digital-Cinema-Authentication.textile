@@ -18,7 +18,7 @@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_t
 
 Digital signature is a pre-requisite for key delivery messages. See "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (class @DCSignature@).
 
-For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). @v0.2010.11.29@ contains a number of showstoppers and it will be interesting to hunt those down.
+For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). -@v0.2010.11.29@ contains a number of showstoppers and it will be interesting to hunt those down.- @v0.2010.12.05@ produces functional KDMs, tested successfully on our XDC Solo G3.
 
 Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
 Regards, Wolfgang Woehl.
