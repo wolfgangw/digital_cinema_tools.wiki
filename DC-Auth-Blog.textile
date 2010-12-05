@@ -1,15 +1,15 @@
 h3. Dec 5 2010 KDM working -- The gory story
 
-Finally succeeded in playing an encrypted DCP on our XDC with a KDM out of "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides. Turns out the XDC's errors were subsequent errors, originating in a namespace prefix definition issue. Staring at
+Finally succeeded in playing an encrypted DCP on our XDC with a KDM out of "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides. Turns out the XDC's errors were subsequent errors, originating in a namespace prefix definition issue. Staring at XDC's error codes
 ```console
 0x9000054D : invalid/malformed EncryptionMethod
 0x9000043D : missing X509IssuerName
 ```
-and the correct
+and the cinemaslides' _valid_, _non-malformed_
 ```xml
 <enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p">
 ```
-and the correct
+and the _non-missing_
 ```xml
 <ds:X509IssuerSerial>
   <ds:X509IssuerName>dnQualifier=3ObtIhFENkqUAjlDlEKzpTnkB5s=,CN=.dcstore.INTERMEDIATE,OU=csc.example.org,O=example.org</ds:X509IssuerName>
@@ -24,7 +24,7 @@ it became increasingly apparent that I was looking at the wrong spot. The non-wo
   xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
   xmlns="http://www.smpte-ra.org/schemas/430-3/2006/ETM">
 ```
-to accomodate for what I took as reference prefix usage (CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/ outputs XML using both @ds@ and @dsig@). While I don't know whether having duplicate values for different prefixes is valid removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2).
+to accomodate for what I took as reference prefix usage (CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/ outputs XML using both @ds@ and @dsig@). While I don't know whether having identical values for different prefixes is valid removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2). I wonder why @enc@ fails, though. Might hint at a server issue with reading in namespace prefixes. Going to ask XDC.
 
 h3. Dec 1 2010 More showstoppers
 
