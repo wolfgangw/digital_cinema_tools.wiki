@@ -16,7 +16,7 @@ and the _non-missing_
   <ds:X509SerialNumber>7</ds:X509SerialNumber>
 </ds:X509IssuerSerial>
 ```
-it became increasingly apparent that I was looking at the wrong spot. The non-working KDM had these namespace prefix definitions (note @ds@ and @dsig@):
+it became apparent that I was looking at the wrong spot. The non-working KDM had these namespace prefix definitions (note @ds@ and @dsig@):
 ```xml
 <DCinemaSecurityMessage
   xmlns:enc="http://www.w3.org/2001/04/xmlenc#"
