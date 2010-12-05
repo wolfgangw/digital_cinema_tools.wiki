@@ -24,7 +24,7 @@ it became increasingly apparent that I was looking at the wrong spot. The non-wo
   xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
   xmlns="http://www.smpte-ra.org/schemas/430-3/2006/ETM">
 ```
-and while I don't know whether having duplicate values for different prefixes is valid removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2).
+to accomodate for what I took as reference prefix usage (CineCert's KDM generator for DCI Test Content v1.3 outputs XML using both @ds@ and @dsig@). While I don't know whether having duplicate values for different prefixes is valid removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2).
 
 h3. Dec 1 2010 More showstoppers
 
