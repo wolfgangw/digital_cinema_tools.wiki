@@ -1,3 +1,31 @@
+h3. Dec 5 2010 KDM working -- The gory story
+
+Finally succeeded in playing an encrypted DCP on our XDC with a KDM out of "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides. Turns out the XDC's errors were subsequent errors, originating in a namespace prefix definition issue. Staring at
+```console
+0x9000054D : invalid/malformed EncryptionMethod
+0x9000043D : missing X509IssuerName
+```
+and the correct
+```xml
+<enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p">
+```
+and the correct
+```xml
+<ds:X509IssuerSerial>
+  <ds:X509IssuerName>dnQualifier=3ObtIhFENkqUAjlDlEKzpTnkB5s=,CN=.dcstore.INTERMEDIATE,OU=csc.example.org,O=example.org</ds:X509IssuerName>
+  <ds:X509SerialNumber>7</ds:X509SerialNumber>
+</ds:X509IssuerSerial>
+```
+it became increasingly apparent that I was looking at the wrong spot. The non-working KDM had these namespace prefix definitions (note @ds@ and @dsig@):
+```xml
+<DCinemaSecurityMessage
+  xmlns:enc="http://www.w3.org/2001/04/xmlenc#"
+  xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+  xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
+  xmlns="http://www.smpte-ra.org/schemas/430-3/2006/ETM">
+```
+and while I don't know whether having duplicate values for different prefixes is valid removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2).
+
 h3. Dec 1 2010 More showstoppers
 
 I'm seeing a whole slew of XML related errors on the XDC Solo G3 now, depending on some tentative changes to the KDM code. Same class of errors, which is good. Cryptic errors nonetheless. Lesson learned: A successful ingest means pretty much nothing. At least our XDC Solo G3 runs the real content and key checks only upon select for playback. Pants-down-open-source in progress ...
