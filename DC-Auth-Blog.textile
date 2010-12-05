@@ -24,7 +24,7 @@ it became apparent that I was looking at the wrong spot. The non-working KDM had
   xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
   xmlns="http://www.smpte-ra.org/schemas/430-3/2006/ETM">
 ```
-to accomodate for what I took as reference prefix usage (CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/ outputs XML using both @ds@ and @dsig@). Having identical values for different prefixes assigned in an XML document's root node is not valid (according to "Namespaces in XML":http://www.w3.org/TR/1999/REC-xml-names-19990114/#scoping-defaulting) and removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2). I wonder why @enc@ fails, though.
+to accomodate for what I took as reference prefix usage (CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/ outputs XML using both @ds@ and @dsig@). Having identical values for different prefixes assigned in an XML document's root node is not valid (according to "Namespaces in XML":http://www.w3.org/TR/1999/REC-xml-names-19990114/#scoping-defaulting). Removing one of them and adjusting prefix usage makes all the difference -- at least on our XDC Solo G3 (5.5.3.88 SP2). I wonder why @enc@ fails, though.
 
 h3. Dec 1 2010 More showstoppers
 
