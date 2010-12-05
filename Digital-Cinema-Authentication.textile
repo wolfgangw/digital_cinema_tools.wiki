@@ -12,7 +12,7 @@ While there are a number of commercial solutions available ("Wailua and Waimea":
 
 h2. 
 
-See [[DC Auth Blog]] for some blog-ish progress reports. Used to be embedded here but, frankly, the page is too long already, right?
+See [[DC Auth Blog]] for some blog-ish progress reports. Used to be embedded here but, frankly, this page is already too long.
 
 See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to make a "digital cinema compliant X.509 certificate chain":https://github.com/wolfgangw/digital_cinema_tools/wiki/Digital-Cinema-X.509-certificate-chains which can be used to sign CPLs, PKLs and KDMs.
 
