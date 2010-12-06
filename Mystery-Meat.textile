@@ -1,3 +1,5 @@
+@2010 Dec 6@ See "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for encrypted DCPs and a proof-of-concept KDM mode (classes DCTools, KDM_SMPTE_430_1_2006, DCSignatureKDM and some infrastructure code).
+
 @2010 Nov 28@ See [[Digital cinema authentication]] for a growing list of notes about signatures, essence encryption and KDMs.
 
 @2010 Nov 22@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to create digital cinema compliant X.509 certificate chains. These can be used to sign CPLs, PKLs and KDMs.
