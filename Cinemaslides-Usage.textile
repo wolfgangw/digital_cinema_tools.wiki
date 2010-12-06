@@ -24,6 +24,8 @@ While any 4K DCI projector can play 2K material out of the box, you can also say
 
 @cinemaslides -t dcp --size 4k --aspect scope [...]@. If your source material has the resolution 4K stills will look glorious indeed.
 
+Say @cinemaslides --help@ and @cinemaslides --examples@ to get an extensive list of options and explanations and more usage examples.
+
 h2. Not so basic usage
 
 * The @--sign@ options allows you to create signed DCPs, using a chain of "digital cinema compliant X.509 certificates":https://github.com/wolfgangw/digital_cinema_tools/wiki/Digital-Cinema-X.509-certificate-chains. You can create a set of certificates with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb. Signed packages are a prerequisite for encrypted packages and KDM targeting.
