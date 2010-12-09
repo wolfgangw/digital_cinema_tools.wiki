@@ -8,7 +8,8 @@ While there are a number of commercial solutions available ("Wailua and Waimea":
 
 * There is the solid foundation of CineCert's "asdcplib":http://www.cinecert.com/asdcplib/, intially sponsored by DCI, now transitioned to vendor-support. None of this -- including proprietary products -- would happen without asdcplib.
 * Then there's Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/ which, although just recently published, promises to cover all basic DCP authoring features. Its development is moving fairly quick so make sure to follow Terrence's pages closely. He has promising plans and it will be interesting to see the direction he'll take it to.
-* Finally, "opencinematools":http://code.google.com/p/opencinematools/ used to be mentioned a lot. It was the first open source effort to leverage sonme of asdcplib's power. But, alas, as of 2010, it is unmaintained, buggy and hopelessly out-of-date. I'd strongly advise against using it.
+* [[Cinemaslides]] offers some advanced authoring features (Encryption and KDM generation). It started out as a tool to create slideshow DCPs and slowly turned into a testbed for more generic features.
+* Finally, "opencinematools":http://code.google.com/p/opencinematools/ used to be mentioned a lot. It was the first open source effort to leverage sonme of asdcplib's power. But, alas, as of 2010, it is unmaintained, buggy and hopelessly out-of-date.
 
 h2. 
 
