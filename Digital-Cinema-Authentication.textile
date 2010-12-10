@@ -262,6 +262,7 @@ h2. Server tests with encrypted DCPs/KDMs out of [[Cinemaslides]]
 | Server model | Software versions | Ingest signed DCP | Ingest encrypted DCP | Ingest KDM | Playback | Notes |
 | XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | OK | |
 | Dolby DSS 200 | 4.2.1.3 | OK | OK | (OK) | (OK) | KDM Ingest only after signature prefix change to @ds@ |
+| Doremi DCP2000 | ? | OK | OK | OK | OK | Ronan Delacroix |
 
 h2. 
 
