@@ -264,7 +264,7 @@ Big Thank You to all who took and are taking the time to test ingest and playbac
 A good test procedure would be
 # Ingest encrypted package
 # Check server log for error messages
-# Before ingesting the KDM: Select for playback to confirm the package is indeed encrypted
+# Before ingesting the KDM: Select for playback to confirm the package is indeed encrypted and thus will not play
 # Ingest KDM
 # Check server log for error messages
 # Select again for playback to confirm the package decrypts and plays back properly
