@@ -1,3 +1,5 @@
+@2010 Dec 12@ "SMPTE-428-7-2007-DCST.xsd":https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd/SMPTE-428-7-2007-DCST.xsd is the normative XML Schema document to test subtitle files for well-formedness and SMPTE compliance. Use @schema-check@ from DCI's "Compliance Test Plan v1.1":http://www.dcimovies.com/DCI_CTP_v1_1.pdf to perform those tests.
+
 @2010 Dec 8@ Plaintext/Encrypted test DCPs with 3 seconds blue screen and 2-channel audio: "PLAINTEXT-BLUE_TST_F_2K_20101208_WOE_OV.zip":https://github.com/wolfgangw/digital_cinema_tools/raw/master/PLAINTEXT-BLUE_TST_F_2K_20101208_WOE_OV.zip and "CRYPT-BLUE_TST_F_2K_20101208_WOE_OV.zip":https://github.com/wolfgangw/digital_cinema_tools/raw/master/CRYPT-BLUE_TST_F_2K_20101208_WOE_OV.zip
 
 @2010 Dec 6@ See "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for encrypted DCPs and a proof-of-concept KDM mode (classes DCTools, KDM_SMPTE_430_1_2006, DCSignatureKDM and some infrastructure code).
