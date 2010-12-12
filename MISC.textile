@@ -60,3 +60,24 @@ to fix it.
 |T-Systems Server                    |   X   |        |       |
 |XDC CineStore Solo G2               |       |   X    |       |
 |XDC CineStore Solo G3               |   X   |   X    |       |
+
+* Dan Hudgins' is developing "Freeish" 6K+ NLE/CC/DI/MIX File based Editing for uncompressed DI, multitrack sound mixing, integrated color correction, DIY Movie film scanning, and DIY Movie filmrecorder software for Digital Cinema. RED (tm) footage can be edited 5K, 4.5K, 4K, 3K, 2K, or 1080p etc. see http://www.DANCAD3D.com/S0620200.HTM (sm) for workflow steps.
+
+Here are "some simplified install instructions":http://www.dvxuser.com/V6/showthread.php?219424-Photos-of-the-Drama-2-3-quot-CCD-prototype&p=2092372&viewfull=1#post2092372 for his software:
+
+bq. The steps to "start" the progams are on the download pages,
+1) Make a folder
+2) Copy the zip into the folder, and extract all the files in the zip into that folder
+3) Go to "run" button in windows lower left desk top and enter "command" to get a command prompt
+4) change to the folder path using the CD command like CD C:\TEST
+5) run the install file, like
+C:\TEST\>INSTALL INSTALL
+6) enter the program name
+C:\TEST\>DANCAD87
+7) Pick the SVGA mode in the video menu if you have a SVGA card.
+8) Try features with 640x480 video modes since LCD monitors do not always switch into other modes under XP Home.
+Once the PIX files have been made, there is no real "delay" on making edits, since the edits are just pointers to the filenames, and you can make a "play list" for the View command to watch an edit very fast if you are not doing a sound mix just MOS playback, if you are doing a sound mix then there is some render time for the audio part.
+Its possible to make a windows "shortcut" after that.
+My system uses fast loading PIX frames for editing, the HD to near 8K frames are not needed all the time during editing.
+As I mentioned you can dual-OS boot the computer if the HD is formatted FAT32, the freeDOS CD just needs to be inserted into the CD drive, and boots in a few seconds, then take it out and reboot back to Windows version whatever, if there are windows issues. I have run the programs under XP Home sp2, in fact today I did some CC for the de-Bayer tests, so what's the problem?
+
