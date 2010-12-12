@@ -41,6 +41,9 @@ to fix it.
 
 * "Using ImageMagick's -clut":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=15903#p57217
 * "Fred Weinhaus' Summed Area Tables or Integral Images":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=14092
+
+h3. 
+
 * Digital cinema servers and supported package formats:
 
 |                                    |SMPTE  |Interop |Ropa CS1|
@@ -60,6 +63,8 @@ to fix it.
 |T-Systems Server                    |   X   |        |       |
 |XDC CineStore Solo G2               |       |   X    |       |
 |XDC CineStore Solo G3               |   X   |   X    |       |
+
+h3. 
 
 * Dan Hudgins' is developing "Freeish" 6K+ NLE/CC/DI/MIX File based Editing for uncompressed DI, multitrack sound mixing, integrated color correction, DIY Movie film scanning, and DIY Movie filmrecorder software for Digital Cinema. RED (tm) footage can be edited 5K, 4.5K, 4K, 3K, 2K, or 1080p etc. see http://www.DANCAD3D.com/S0620200.HTM (sm) for workflow steps.
 
