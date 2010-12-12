@@ -70,7 +70,7 @@ bq. ... developing "Freeish" 6K+ NLE/CC/DI/MIX File based Editing for uncompress
 
 That's what his signature says. What it doesn't mention is that Dan has accumulated a mind-blowing amount of knowledge about film stocks, developing, printing, scanning, cameras, you name it. He is generous and eager to share. And one day I'll want to take a peek into his labs.
 
-Here are "some simplified install instructions":http://www.dvxuser.com/V6/showthread.php?219424-Photos-of-the-Drama-2-3-quot-CCD-prototype&p=2092372&viewfull=1#post2092372 for his above-mentioned software:
+Here are "some simplified install instructions":http://www.dvxuser.com/V6/showthread.php?219424-Photos-of-the-Drama-2-3-quot-CCD-prototype&p=2092372&viewfull=1#post2092372 for his above-mentioned "software":http://www.dancad3d.com/S0620200.HTM:
 
 bq. The steps to "start" the progams are on the download pages,
 1) Make a folder
