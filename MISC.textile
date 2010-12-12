@@ -85,3 +85,4 @@ Once the PIX files have been made, there is no real "delay" on making edits, sin
 Its possible to make a windows "shortcut" after that.
 My system uses fast loading PIX frames for editing, the HD to near 8K frames are not needed all the time during editing.
 
+Alas, I can't get it to run here. It seems to need ancient windows versions and I'm not a particular expert in that field.
