@@ -42,9 +42,9 @@ to fix it.
 * "Using ImageMagick's -clut":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=15903#p57217
 * "Fred Weinhaus' Summed Area Tables or Integral Images":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=14092
 
-h3. 
+h2. Digital cinema servers and ...
 
-* Digital cinema servers and supported package formats:
+... supported package formats:
 
 |                                    |SMPTE  |Interop |Ropa CS1|
 |Dolby DSP 100 & DSS 100             |   X   |   X    |       |
