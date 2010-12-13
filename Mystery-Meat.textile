@@ -18,7 +18,7 @@
 
 @2010 Jul 8@ One of the problems when handling image sequences is making sure a given set of files actually is a continuous sequence. See "sequential.py":http://github.com/wolfgangw/digital_cinema_tools/blob/master/sequential.py for a demo script.
 
-@2010 Jun 6@ "Tiny DCP to test SMPTE 429-5 compliance (Subtitle trackfiles) on servers":http://github.com/wolfgangw/digital_cinema_tools/raw/master/dcp_s429-5_test.tar (Update @2010 Nov 28@: This package is quite likely broken. A compliant package will come online in the coming weeks. It's high on the list.)
+@2010 Jun 6@ -"Tiny DCP to test SMPTE 429-5 compliance (Subtitle trackfiles) on servers":http://github.com/wolfgangw/digital_cinema_tools/raw/master/dcp_s429-5_test.tar- (Update @2010 Nov 28@: This package is quite likely broken. A compliant package will come online in the coming weeks. It's high on the list.)
 
 @2010 May 26@ See [[Cinemaslides]] for notes on a pet project of mine: A commandline tool to build cinema slideshows. Initial alpha v0 to test and play. It'd be cool to hear how this works for you and the random material you throw at it.
 
