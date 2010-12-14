@@ -89,4 +89,4 @@ Alas, I can't get it to run here. It seems to need ancient windows versions and 
 
 h2. 
 
-* Certificates database Dolby <-> Cinea
+* Certificates database Dolby -> Cinea
