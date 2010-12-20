@@ -6,7 +6,7 @@
 
 @2010 Nov 28@ See [[Digital cinema authentication]] for a growing list of notes about signatures, essence encryption and KDMs.
 
-@2010 Nov 22@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to create digital cinema compliant X.509 certificate chains (SMPTE 430-2-2006). These can be used to sign CPLs, PKLs and KDMs.
+@2010 Nov 22@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb for a proof-of-concept script to create key pairs and digital cinema compliant X.509 certificate chains (SMPTE 430-2-2006). These can be used to encrypt essence and sign CPLs, PKLs and KDMs.
 
 @2010 Nov 16@ See "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides (class DCSignature) for an example implementation of digital cinema compliant signature.
 
