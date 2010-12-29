@@ -270,7 +270,8 @@ A good test procedure would be
 # Select again for playback to confirm the package decrypts and plays back properly
 # Send me a little report including model, make, server serial number and server software version. Thanks :)
 
-| Server model | Software versions | Ingest signed DCP | Ingest encrypted DCP | Ingest KDM | Playback | Notes |
+| Server model | Software versions | Ingest signed DCP | Ingest encrypted DCP | Ingest KDM | Playback encrypted DCP| Notes |
+| Dolby DSL 100 | ? | OK | not tested | not tested | not tested | (Terrence Meiczinger) |
 | Dolby DSS 200 | 4.2.1.3 | OK | OK | *(OK)* | OK | KDM Ingest only after signature prefix change from @dsig@ to @ds@ (Pavel Klepinin) |
 | Dolby DSS 200 | 4.2.? | OK | OK | not tested | not tested | (Terrence Meiczinger) |
 | Doremi DCP2000 | ? | OK | OK | OK | OK | (Ronan Delacroix) |
