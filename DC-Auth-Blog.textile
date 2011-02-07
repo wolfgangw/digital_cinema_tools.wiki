@@ -2,9 +2,9 @@ h3. Feb 6 2011 How to store content keys. Some pondering
 
 In digital cinema content keys are 16 bytes long (For details on trackfile and cryptographic infrastructure see SMPTE 429-6-2006). Let's assume 1 content key per MXF container (There can be more). Whoever gets hold of the key and its related, encrypted MXF can immediately decrypt that portion of essence, obviously. Whoever gets us to send her the encrypted key (via KDM) targeting a self-made certificate (that does not belong to a known cinema server) can immediately decrypt that portion of essence. If, for some reason, all we have is encrypted essence and the related content keys, we want to make sure these keys never get replaced by fake ones or else we won't be able to extract plaintext essence anymore.
 
-How best to handle those 16 crucial bytes? I think there is a number of valid ways and one that makes the most sense.
+How to handle those 16 crucial bytes best? I think there is a number of valid ways and one that makes the most sense.
 
-* Plaintext content keys combined with key UUID. Like a file called @f1e404b2-d229-4860-aa74-1445d9e6a806@ (key UUID) which contains @23d1be6dba632e34a1d20983446c07bd@ (16 bytes content key). It's important to keep the key UUID around, otherwise we wouldn't be able to retrieve the right key (which is referenced by UUID in CPLs). The main advantage here is we're ready to go and use the key for a KDM, independent of all else. 
+* Plaintext content keys combined with key UUID. Like a file called @f1e404b2-d229-4860-aa74-1445d9e6a806@ (key UUID) which contains @23d1be6dba632e34a1d20983446c07bd@ (16 bytes content key). It's important to keep the key UUID around, otherwise we wouldn't be able to retrieve the right key (which is referenced by UUID in CPLs). The main advantage here is we're ready to go and use the key for a KDM, independent of all else. This method might be perfectly fine for some scenarios where the value of the essence has a very small financial component.
 
 tbc
 
