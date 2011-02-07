@@ -25,7 +25,8 @@ and the cinemaslides KDM's _valid_, _non-malformed_
 ```
 and the _non-missing_
 ```xml
-<ds:X509IssuerSerial>  <ds:X509IssuerName>dnQualifier=3ObtIhFENkqUAjlDlEKzpTnkB5s=,CN=.dcstore.INTERMEDIATE,OU=csc.example.org,O=example.org</ds:X509IssuerName>
+<ds:X509IssuerSerial>
+  <ds:X509IssuerName>dnQualifier=3ObtIhFENkqUAjlDlEKzpTnkB5s=,CN=.dcstore.INTERMEDIATE,OU=csc.example.org,O=example.org</ds:X509IssuerName>
   <ds:X509SerialNumber>7</ds:X509SerialNumber>
 </ds:X509IssuerSerial>
 ```
