@@ -4,7 +4,7 @@ In digital cinema content keys are 16 bytes long (For details on trackfile and c
 
 How to handle those 16 crucial bytes best? I think there is a number of valid ways and one that makes the most sense.
 
-* Plaintext content keys combined with key UUID. Like a file called @f1e404b2-d229-4860-aa74-1445d9e6a806@ (key UUID) which contains @23d1be6dba632e34a1d20983446c07bd@ (16 bytes content key). It's important to keep the key UUID around, otherwise we wouldn't be able to retrieve the right key (which is referenced by UUID in CPLs). The main advantage here is we're ready to go and use the key for a KDM, independent of all else. This method might be perfectly fine for some scenarios where the value of the essence has a very small financial component.
+* Plaintext content keys combined with key UUID. Like a file called @f1e404b2-d229-4860-aa74-1445d9e6a806@ (key UUID) which contains @23d1be6dba632e34a1d20983446c07bd@ (16 bytes content key). Or a simple key-value store. It's important to keep the key UUID around, otherwise we wouldn't be able to retrieve the right key (which is referenced by CPLs through its UUID). The main advantage here is we're ready to go and use the key for a KDM, independent of all else. This method might be perfectly fine for some scenarios where the value of the essence has a very small financial component and you can, with some confidence, assume noone will be twiddling with your computer.
 
 tbc
 
