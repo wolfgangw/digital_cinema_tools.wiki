@@ -11,6 +11,7 @@ h2. Digital Cinema
 * "ISDCF Recommendation -- SMPTE DCP and Interop Requirements":http://mkpe.com/digital_cinema/isdcf/transition/2010-12-23%20SMPTE%20DCP%20and%20Interop%20Requirements.pdf
 * "Inter-Society Digital Cinema Forum (ISDCF) -- Collection of documents":http://www.mkpe.com/digital_cinema/isdcf/
 * Here's a depressing one: Michael Karagosian lays it all out in his april 2002 NAB presentation "Content Packaging for Digital Cinema":http://mkpe.com/publications/d-cinema/misc/Tutorial-Content_Packaging_for_Digital_Cinema_NAB_2002.pdf. We are moving glacially slow.
+* From 2003: "White Point Issues regarding SMPTE 196, for Film & Digital Projection":http://movingimagetech.com/papers_pages/White%20Point-digital-ASC.pdf
 
 h2. Encryption, KDMs
 
