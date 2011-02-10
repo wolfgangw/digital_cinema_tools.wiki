@@ -1,7 +1,3 @@
-h3. Dec 20 2010 How to store content keys
-
-_Duh!_ moment upon realizing that content keys can be kept safely in a self-targeted KDM as well. Discussion and pondering thoughts coming up.
-
 h3. Dec 5 2010 KDM working -- The gory story
 
 Finally succeeded in playing an encrypted DCP on our XDC with a KDM out of "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides. Turns out the XDC's errors were subsequent errors, originating in a namespace prefix definition issue. Staring at XDC's error codes
