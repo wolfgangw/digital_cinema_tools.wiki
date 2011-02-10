@@ -1,6 +1,6 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about digital cinema authentication and content protection: signatures, [[essence encryption]] and key delivery messages (KDM). Goal is an open (as in _transparent_ and _reproducible_) set of tools to allow for advanced DCP authoring. The motivation and reasoning is quite simple, really:
+On this page we'll collect information about digital cinema authentication and content protection: signatures, essence encryption and key delivery messages (KDM). Goal is an open (as in _transparent_ and _reproducible_) set of tools to allow for advanced DCP authoring. The motivation and reasoning is quite simple, really:
 
 The digital cinema platform will grow and flourish even more when access to it and its advanced features will be open and easy. As of 2010 there is surprisingly little authoring-specific open source code available, considering the platform was conceived a decade ago.
 
