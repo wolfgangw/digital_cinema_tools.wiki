@@ -181,7 +181,7 @@ Check out "x509v3_config":http://www.openssl.org/docs/apps/x509v3_config.html fo
 
 h2. Roll your own certificate chain
 
-See "proof-of-concept script to generate a self-signed root certificate":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb (which will act as trust anchor for the certificate chain), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
+See "proof-of-concept script":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb to generate a self-signed root certificate (which will act as trust anchor for the certificate chain), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
 
 Update: Standard openssl X.509 name parsers do the right thing: All components (O, OU, CN and dnQualifier) end up as distinct RDNs (_Relative Distinguished Names_)
 
