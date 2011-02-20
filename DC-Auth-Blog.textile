@@ -8,11 +8,15 @@ How to handle those 16 crucial bytes best? I think there is a number of valid wa
 
 The main advantage here is we're ready to go and use the key for a KDM, independent of all else. This method might be perfectly fine for some scenarios where the value of the essence has a very small financial component and where we can, with some confidence, assume noone will be twiddling with our computer.
 
-Of course we would have to have a working interface between that datatype and the KDM generator.
+* _Encrypted content keys_. Could be the above plaintext format with a lock, either at the front door or specific to each content key.
 
-* _Encrypted content keys_. 
+Main advantage is the increased level of protection, obviously. Also the protection mechanisms and levels can be custom-tailored for specific constraints.
 
-tbc
+The main disadvantage, like with many custom or proprietary solutions, is the required maintenance of the format in the future. Will we be able to understand our custom protection mechanisms 10 years from now?
+
+* _Self-targeted KDM_. This one makes the most sense to me. Instead of targeting a KDM at a distribution target (a digital cinema server) we deliver the content keys to our own front door. We, as gatekeepers of the targeted private key component, are the only ones able to decrypt that KDM. Also we keep the content keys somewhat in context. Which is good for toolchains and maintenance.
+
+Keeping content keys in self-targeted KDMs involves a strong binding to the issuing facility -- us in this case.
 
 h3. Dec 20 2010 How to store content keys
 
