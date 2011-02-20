@@ -16,7 +16,7 @@ The main disadvantage, like with many custom or proprietary solutions, is the re
 
 * _Self-targeted KDM_. This one makes the most sense to me. Instead of targeting a KDM at a distribution target (a digital cinema server) we deliver the content keys to our own front door. We, as gatekeepers of the targeted private key component, are the only ones able to decrypt that KDM. Also we keep the content keys somewhat in context. Which is good for toolchains and maintenance.
 
-Keeping content keys in self-targeted KDMs involves a strong binding to the issuing facility -- us in this case.
+Keeping content keys in self-targeted KDMs involves a strong binding to the issuing facility -- us in this case. A transfer of the caretaking would happen, again, via KDMs targeted at the other party's certificate.
 
 h3. Dec 20 2010 How to store content keys
 
