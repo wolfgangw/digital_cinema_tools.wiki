@@ -2,7 +2,7 @@ h3. Feb 26 2011 How to hit the bullseye
 
 I'm writing a little tool that will ease the pain with handling Digital Cinema/SMPTE compliant X.509 certificates. Right now the somewhat odd combination of [[Cinemaslides]] and the proof-of-concept script "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb is the only open-source implementation of Digital Cinema related certificate/private key usage (for signature and encryption) and KDM generation I'm aware of. And while it works nicely it still locks us into a rather constrained space: Current [[Cinemaslides]] (v0.2010.12.23) will expect certain filenames and exactly 3 related certificates and "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb will generate exactly these 3, nothing more, nothing less.
 
-We can of course tweak the certificate generation process, mainly to put our own namespace in there, and for one-shot projects this may work just fine.
+We can of course tweak "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb, mainly to put our own namespace in there, and for one-shot projects this may work just fine.
 
 But the minute we want to use these features in real-world production we need more flexibility. For example we would want to be able to bring in an existing, 3rd party certificate chain, use chains with sizes other than 3, check and verify chains etc.
 
@@ -12,7 +12,7 @@ bq. If we distribute content keys to anyone (via KDM) we need to absolutely make
 
 Why? Remember how public-key-cryptography works: The parties involved have key pairs of which one sibling can be made public and the other sibling will be kept private. Although there is a strong mathematical binding between the public and private keys we cannot easily recreate a private key from its related public key only -- The 1-way function used to create the public key constitutes the main elegance of public-key-cryptography. Senders use the public key to encrypt a message and only the related private key of the key pair will decrypt that message correctly.
 
-Neat. There's a snag, though: How do we make sure we're using the right public key?
+Neat. There's a snag, though: How do we make sure we're using the right public key? Anyone can generate a key pair, publish its public key and declare _This is Bob Boogleheimer's public key. If you want to send Bob a secure message use this one_. Anyone who can make us use their fake-Bob public key will be able to decrypt our message intended for Bob.
 
 tbc
 
