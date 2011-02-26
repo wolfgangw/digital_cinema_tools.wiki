@@ -1,3 +1,11 @@
+h3. Feb 26 2011 How to hit the bullseye
+
+I'm writing a little tool that will ease the pain with handling digital cinema/SMPTE compliant X.509 certificates. Right now the somewhat odd combination of [[Cinemaslides]] and the proof-of-concept script "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb is the only open-source implementation of certificate/private key usage (for signature and encryption) and KDM generation I'm aware of. And while it works nicely it still locks you into a rather constrained space: Current [[Cinemaslides]] (v0.2010.12.23) will expect certain filenames and exactly 3 related certificates and "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb will generate exactly these 3, nothing more, nothing less.
+
+You can of course tweak the certificate generation process, mainly to put your own namespace in there, and for one-shot projects this may work just fine.
+
+
+
 h3. Feb 6 2011 How to store content keys. Some pondering
 
 In digital cinema content keys are 16 bytes long (For details on trackfile and cryptographic infrastructure see SMPTE 429-6-2006). Let's assume 1 content key per MXF container (there can be more). Whoever gets hold of the key and its related, encrypted MXF can immediately decrypt that portion of essence, obviously. Whoever gets us to send her the encrypted key (via KDM) targeting a self-made certificate (that does not belong to a known cinema server) can immediately decrypt that portion of essence. If, for some reason, all we have is encrypted essence and the related content keys, we want to make sure these keys never get replaced by fake ones or else we won't be able to extract plaintext essence anymore.
