@@ -10,6 +10,10 @@ While working on a tool to do the latter I was again thinking about an infrastru
 
 bq. If we distribute content keys to anyone (via KDM) we need to absolutely make sure that the certificate we're targeting our KDM at is part of a certified cinema server's certificate chain.
 
+Why? Remember how public-key-cryptography works: The parties involved have key pairs of which one sibling can be made public and the other sibling will be kept private. Although there is a strong mathematical binding between the public and private keys we cannot easily recreate a private key from its related public key only -- The 1-way function used to create the public key constitutes the main elegance of public-key-cryptography. Senders use the public key to encrypt a message and only the related private key of the key pair will decrypt that message correctly.
+
+Neat. There's a snag, though: How do we make sure we're using the right public key?
+
 tbc
 
 h3. Feb 6 2011 How to store content keys. Some pondering
