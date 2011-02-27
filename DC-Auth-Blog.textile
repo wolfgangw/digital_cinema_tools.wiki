@@ -14,7 +14,13 @@ Why? Remember how public-key-cryptography works: The parties involved have key p
 
 Neat. There's a snag, though: How do we make sure we're using the right public key? Anyone can generate a key pair, publish its public key and declare _This is Bob Boogleheimer's public key. If you want to send Bob a secure message use this one_. Anyone who can make us use their fake-Bob public key will be able to decrypt our message intended for Bob.
 
-tbc
+In the real people world that's when grandma Betty Boogleheimer steps up to set things straight. She will say this:
+
+bq. About Bob I don't know. All grown up now, he never shows up anymore. But you go ask my son Benny, a good kid. Look for the tiny fellow with the spots under his chin, that's my Benny.
+
+See what she just did? In a way she _certified_ her son Benny who in turn will do the same for his son Bob Boogleheimer.
+
+tbc, I'm afraid ...
 
 h3. Feb 6 2011 How to store content keys. Some pondering
 
