@@ -18,9 +18,15 @@ In the real people world that's when grandma Betty Boogleheimer steps up to set 
 
 bq. About Bob I don't know. All grown up now, he never shows up anymore. But you go ask my son Benny, a good kid. Look for the tiny fellow with the spots under his chin, that's my Benny.
 
-So she certified her son Benny who in turn will do the same for his son Bob Boogleheimer.
+So she certifies her son Benny Boogleheimer who in turn would vouch for his son Bob Boogleheimer. It is this chain of vouchers that allows Bob to assert _I'm a Boogleheimer, ask grandma Betty. Come to think of her, I should visit more often ..._
 
-tbc, I'm afraid ...
+A chain of certificates offers pretty much that, supported by math. It allows to verify ancestry. Back to our problem of making sure we're using the intended public key:
+
+bq. Given a target certificate we have to verify its ancestry to make sure that it is indeed the intended cinema server we're delivering our content keys to.
+
+At one point in time, no matter how our certificate store is organized, we have to verify that the related certificate chains lead back to a vendor-controlled root certificate (Grandma Betty, if you will). Only if that verification succeeds can we be sure to hit the bullseye with our KDM. So we need a tool for not only checking and verifying content provider certificates but device certificates and their certificate chains as well. Subtle differences there.
+
+Apologies for being lengthy. _The Gradual Construction of Thoughts while Speaking_ is the name of the process.
 
 h3. Feb 6 2011 How to store content keys. Some pondering
 
