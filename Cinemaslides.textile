@@ -38,4 +38,4 @@ p. Something to get you started:
 
 h2. 
 
-fn1. @cinemaslides --type dcp -x cut,0.0417 motion_sequence/ audio.wav@ (frame duration 1/24th of a second) 
+fn1. @cinemaslides --type dcp -x cut,0.042 motion_sequence/ audio.wav@ (frame duration 1/24th of a second) 
