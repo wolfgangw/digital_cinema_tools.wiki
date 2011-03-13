@@ -44,7 +44,7 @@ KDM mode will look for content keys in [[Cinemaslides]]' working directory. Use 
 
 * You know how motion pictures are actually __rapid slideshows__, right? Which means you can use [[Cinemaslides]] to wrap up a feature film for digital cinema:
 ```console
-cinemaslides --type dcp --dcp-out /path/to/big/disk/my_short_film --title "My short film" --kind short [... --issuer etc.] --aspect flat --size 2k --fps 24 --dont-check /store/dcdm/image/* /store/dcdm/audio/audio.wav -x cut,0.042
+cinemaslides --type dcp -x cut,0.042 --dcp-out /path/to/big/disk/my_short_film --title "My short film" --kind short [... --issuer etc.] --aspect flat --size 2k --fps 24 --dont-check /store/dcdm/image/* /store/dcdm/audio/audio.wav
 ```
 where @0.042@ (1 second / 24 frames = 0.0416666666666667 on a float box) specifies the duration of each frame in a 24-fps motion picture. The @--dont-check@ option skips the file checks cinemaslides usually performs to separate useable images from rogue files.
 
