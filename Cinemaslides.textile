@@ -30,6 +30,8 @@ bq. I wonder if slideshows could also be achieved using timed-text tracks.
 
 p. That should be quite elegant, indeed. 8 bpc only, though.
 
+h2. 
+
 p. Something to get you started:
 
 @cinemaslides --help@ to learn about options and parameters.
