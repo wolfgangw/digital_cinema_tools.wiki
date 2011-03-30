@@ -79,4 +79,4 @@ Technically, [[Cinemaslides]] uses 2 mechanisms to match images and assets: Imag
 
 h2. And then what? GUI?
 
-Coming up.
+Coming up. @2011 Mar 30@: Then again, I'm not so sure about _Coming up_. Think I like it the way it is.
