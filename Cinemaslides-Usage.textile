@@ -75,7 +75,7 @@ The asset depot can collect, depending on your usage, a significant amount of fi
 
 By default [[Cinemaslides]] will look for or create a working directory for its needs, located at @HOME/cinemaslidesdir@ (@HOME@ is your home directory, on linux systems something like @/home/<your login>@). This directory holds the asset depot and directories for preview files (which are just links to files in the asset depot). You can tell it to use another location by putting something like @export CINEMASLIDESDIR=/big/disk/slideshows@ in your @bashrc@ (which is a resource and configuration file for your bash shell. See @HOME/.bashrc@ and mind the @.@ in @.bashrc@).
 
-Technically, the match of any given image (wrt transformation state) is based on a number of signifiers plus a digest of that state's source. Which means physical file access and a rather expensive calculation. It is a solid safety check for the physical integrity of assets. But at the same time it makes the asset depot mechanism slower than it could be. A solution would be to assume asset integrity and avoid the costly digest calculation altogether. We'll see.
+Technically, [[Cinemaslides]] uses 2 mechanisms to match images and assets: Images which are about to enter the asset depot will trigger a strong and good enough MD5 digest over file content. The MD5 sum will become part of the asset's filename. Images which are already members of the asset depot will trigger an MD5 sum over their filename (which includes an MD5 sum of their source) for subsequent processing (DCDM tiff to JPEG2000 codestream). That makes in-depot matches quite fast.
 
 h2. And then what? GUI?
 
