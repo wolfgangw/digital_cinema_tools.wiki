@@ -1,3 +1,13 @@
+h3. Mar 26 2011 The Comodo Incident
+
+p. If you have a minute take a look at your browser's certificate manager (Chrome's chrome://settings/certificates, Firefox's Preferences -> Advanced -> Encryption -> View Certificates -> Authorities). Scroll down to find *COMODO CA Limited*. There you'll find a bunch of self-signed authority certificates. Your browser uses these certificates to authenticate websites.
+
+p. If your bank wants to provide secure web access to your account they go to Certficate Authorities like Verisign or Comodo, ask them to sign their certificate and thus establish a trusted certificate chain. Browsers trust companies like Verisign or Comodo to have a number of procedures in place to make sure the requester is actually your bank instead of a rogue imposter -- The rogue imposter would trick you into using his fake bank site which would be authenticated by his fraudulently obtained certificate, enabling him to skim your login credentials.
+
+p. With that in mind read "Comodo's statement":http://blogs.comodo.com/it-security/data-security/the-recent-ra-compromise/, "more details from Comodo":http://www.comodo.com/Comodo-Fraud-Incident-2011-03-23.html, "Mozilla's statement":http://blog.mozilla.com/security/2011/03/25/comodo-certificate-issue-follow-up/ and "the whole story from a skilled user's perspective":https://blog.torproject.org/blog/detecting-certificate-authority-compromises-and-web-browser-collusion.
+
+PS: It is perfectly legitimate to tag the story as _The Comodo Incident_ -- rather than the _Comodo Trusted Partner in Southern Europe Incident_ (where the actual breach occurred). A reliable CA needs to make sure that it can trust its _Trusted Partners_. While making sure is entirely not trivial it is fundamental.
+
 h3. Feb 26 2011 How to hit the bullseye
 
 I'm writing a little tool that will ease the pain with handling Digital Cinema/SMPTE compliant X.509 certificates. Right now the somewhat odd combination of [[Cinemaslides]] and the proof-of-concept script "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb is the only open-source implementation of Digital Cinema related certificate/private key usage (for signature and encryption) and KDM generation I'm aware of. And while it works nicely it still locks us into a rather constrained space: Current [[Cinemaslides]] (v0.2010.12.23) will expect certain filenames and exactly 3 related certificates and "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb will generate exactly these 3, nothing more, nothing less.
