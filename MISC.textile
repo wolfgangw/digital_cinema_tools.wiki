@@ -3,6 +3,7 @@
 * @-recolor@ and @-color-matrix@ related: "-recolor missing from options page":http://www.imagemagick.org/discourse-server/viewtopic.php?f=3&t=16312. Turns out the -recolor functionality actually moved to @magick/deprecate.c@ in ImageMagick 6.6.1 (which means it is still working).
 * Color-profiles-related post at "|magick-developers| about color-space management":http://studio.imagemagick.org/pipermail/magick-developers/2006-October/002666.html
 * "tiff:alpha=associated":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=16530
+* Conform to RGB tiffs: @ffmpeg -y -i sample.mp4 -an -r 24 -pix_fmt rgb24 -vcodec tiff tif/%06d.tif@ (http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=18245&p=70234&hilit=jpeg2000#p70234)
 * "ImageMagick file magic for truetype fonts":http://www.imagemagick.org/discourse-server/viewtopic.php?f=2&t=16319
 Example ~/.magick/magic.xml to solve the issue:
 @<?xml version="1.0" encoding="UTF-8"?>@
