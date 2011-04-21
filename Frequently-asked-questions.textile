@@ -1,7 +1,19 @@
+h2. Docs
+
 h3. Where can I get the SMPTE D-Cinema specification documents?
 
-Standards documents are sold by "SMPTE":http://www.smpte.org/standards/subscriptions. Required reading if you want to do anything beyond using available authoring apps.
+p. Standards documents are sold by "SMPTE":http://www.smpte.org/standards/subscriptions. Required reading if you want to do anything beyond using available authoring apps.
 
 h3. Where can I get the Interop DCP specification documents?
 
-Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to "contact mkpe.com":http://mkpe.com/contact/ who will forward your request to the ftp.digicine.com maintainers.
+p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to "contact mkpe.com":http://mkpe.com/contact/ who will forward your request to the ftp.digicine.com maintainers.
+
+h2. Color and gamma
+
+h3. When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong
+
+p. ...
+
+h2. Encryption, certificates and key delivery messages (KDMs)
+
+p. ...
