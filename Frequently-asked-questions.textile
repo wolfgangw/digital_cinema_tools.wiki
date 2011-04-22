@@ -2,7 +2,7 @@ h2. Docs
 
 h3. Where can I get the SMPTE D-Cinema specification documents?
 
-p. Standards documents are sold by "SMPTE":http://www.smpte.org/standards/subscriptions. Required reading if you want to do anything beyond using available authoring apps.
+p. Standards documents are "sold by SMPTE":http://www.smpte.org/standards/subscriptions. Required reading if you want to do anything beyond using available authoring apps.
 
 h3. Where can I get the Interop DCP specification documents?
 
