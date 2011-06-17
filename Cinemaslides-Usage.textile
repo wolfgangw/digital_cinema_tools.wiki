@@ -40,7 +40,7 @@ Again, at the moment (@v0.2010.12.05@) this is tightly coupled to a set of digit
 ```console
 $ cinemaslides --kdm --cpl ENCRYPTION_TST_F_2K_20101231_WOE_OV/cpl_<UUID>_.xml --start 0 --end 10 --target 200100400530_000487.pem 
 ```
-KDM mode will look for content keys in [[Cinemaslides]]' working directory. Use "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb to create the required set of digital cinema compliant certificates.
+KDM mode will look for content keys in [[Cinemaslides]]' working directory. Use "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb to create the required set of digital cinema compliant certificates and private keys.
 
 * You know how motion pictures are actually __rapid slideshows__, right? Which means you can use [[Cinemaslides]] to wrap up a feature film for digital cinema:
 ```console
