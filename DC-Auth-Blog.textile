@@ -1,3 +1,21 @@
+h3. Jun 26 2011 The Prep Principle
+
+p. Couple of years ago we had a guest who is a giant in his field. An eloquent, sensitive and tender giant. Throughout his career he had created moving images that became iconic in many cases, always strong, never so-so. Even his bread-and-butter shots reach beyond. He had worked next to other giants for decades and the audience he addressed was awestruck. Asked for the secret to his success he said
+
+bq. I was always prepared.
+
+Of course he went on to explain and illustrate what might have appeared mundane to some. Mentioned how part of any solid preparation was to think about alternatives, to learn and know about the relevant gear and then some, to fully appreciate the coming-up tasks, to sometimes move off the beaten (and working) paths. But his advice was really just that: Be. Prepared.
+
+His name: Michael Ballhaus.
+
+While for most of us true greatness may lie beyond our reach we can always at least strive for excellence. In anything we do. Ballhaus' motto is one of the simple recipes required for our daily dish of excellence.
+
+_What's this got to do with anything?_, you may ask. Well, I'm thinking the Prep Principle is in effect everywhere. Imagine your standard user forum board. Enter newbie user _Boom_, saying
+
+bq. Gee, this doesn't work. It needs to work tomorrow. Someone help me.
+
+_Boom_ might be having a lucky day and indeed get helped out. More likely he just should have been _prepared_, would then have asked a better question and might have gotten piled with useful advice, invitations to weddings and birthday parties and serious challenges to run for president.
+
 h3. Mar 26 2011 The Comodo Incident
 
 p. If you have a minute take a look at your browser's certificate manager (Chrome's chrome://settings/certificates, Firefox's Preferences -> Advanced -> Encryption -> View Certificates -> Authorities). Scroll down to find *COMODO CA Limited*. There you'll find a bunch of self-signed authority certificates. Your browser uses these certificates to authenticate websites.
