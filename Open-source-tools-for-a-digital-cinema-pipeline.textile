@@ -51,4 +51,6 @@ See "Wikipedia":http://en.wikipedia.org/wiki/SRGB#Specification_of_the_transform
 
 encodes all tiffs in XYZ to DCI compliant JPEG2000 codestream files (Suffix "j2c"). This is a lossy process as Profiles 3 and 4 specify maximum file sizes and bit rates of streams. Encoding time for a 2K tiff on a recent Intel core is around 2-4 seconds. That's around 5 days for a 100-minute feature. So there :)
 
+"Terrence Meiczinger":https://github.com/tmeiczin has put substantial work into multi-threading the compression process which takes the edge off of that painful estimation (See "OpenDCP":http://code.google.com/p/opendcp/).
+
 * *Coming up*: Wrapping image and audio essence into MXF containers and building a DCP infrastructure with "asdcplib":http://www.cinecert.com/asdcplib/ and "OpenDCP":http://code.google.com/p/opendcp/
