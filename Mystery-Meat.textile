@@ -1,3 +1,5 @@
+@2011 Sep 19@ See "timelapse.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/timelapse.rb for a no-frills timelapse tool to capture sequences of screenshots.
+
 @2011 Apr 9@ See "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/dc_crypto_context.rb for PoC code to collect and check X.509 certificates for Digital Cinema/SMPTE compliance.
 
 @2011 Mar 30@ [[Cinemaslides]] is now a lot faster on pickup runs and re-runs. See the "commit":https://github.com/wolfgangw/digital_cinema_tools/commit/36a768a62db39a6fb606a448f46d675c387e3a97 for code and comments.
