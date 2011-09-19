@@ -1,5 +1,6 @@
 h2. Featured
 
+* Charles Poynton's excellent "Color FAQ":http://www.poynton.com/notes/colour_and_gamma/ColorFAQ.html
 * "DMin, DMax and DRange explained right":http://photo.net/learn/drange/
 * Andrae Steiner's "cinemaslides fork":https://github.com/andrae-steiner/digital_cinema_tools/tree/master/cinemaslides-modular. He's invested a lot of work into breaking out modules and components from the single-file, proof-of-concept mess that cinemaslides is and added a number of features. Check it out.
 * "Film Festival in a box":http://cineform.blogspot.com/2010/08/film-festival-in-box.html by CineForm's David Newman about HD playout using commodity tools.
