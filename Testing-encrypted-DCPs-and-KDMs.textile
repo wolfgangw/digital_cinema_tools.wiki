@@ -22,5 +22,5 @@ Wolfgang Woehl
 | Dolby DSS 200 | 4.2.? | OK | OK | not tested | not tested | (Terrence Meiczinger) |
 | Doremi DCP2000 | ? | OK | OK | OK | OK | (Ronan Delacroix) |
 | Doremi DCP2000 | 2.0.10 (21.1z) | OK | OK | OK | OK | (Jonathan) |
-| XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | OK | |
+| XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | OK | (Wolfgang Woehl) |
 
