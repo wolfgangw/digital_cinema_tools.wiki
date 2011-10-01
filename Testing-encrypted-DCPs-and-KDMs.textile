@@ -11,7 +11,7 @@ Test reports will be much appreciated. A useful test sequence would include the 
 # Select again for playback to confirm the package decrypts and plays back properly
 # Send me a little report including model, make, server/media block serial number and software version.
 
-Thanks in advance. Let's try and make a rock-solid KDM tool.
+Let's try and make a rock-solid KDM tool.
 
 Feedback, corrections, insights, code, as usual, very welcomed and much appreciated. "Get in touch":http://github.com/wolfgangw
 Wolfgang Woehl
