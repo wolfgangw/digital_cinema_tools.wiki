@@ -1,0 +1,26 @@
+Big Thank You to all who test ingest and playback of encrypted DCPs and KDMs generated with [[Cinemaslides]]. Hopefully we'll be able to shake loose a couple of problems in order to make the code as generic and solid as possible. Also I hope that this matrix can be extended to include other open source efforts offering encryption and KDM generation.
+
+Test reports will be much appreciated. A useful test sequence would include the following steps:
+
+# Head over to Downloads to get "TONEPLATES-SMPTE-ENCRYPTED":https://github.com/downloads/wolfgangw/digital_cinema_tools/TONEPLATES-SMPTE-ENCRYPTED_TST_F_XX-XX_ITL-TD_51-XX_2K_WOE_20111001_WOE_OV.zip, unzip and ingest the encrypted package on your server/media block.
+# Check server log for error messages
+# Either create a KDM targeting your server/media block using [[Cinemaslides]] or let me make one for you
+# Before ingesting the KDM: Select for playback to confirm the package will not play
+# Ingest KDM
+# Check server log for error messages
+# Select again for playback to confirm the package decrypts and plays back properly
+# Send me a little report including model, make, server/media block serial number and software version.
+
+Thanks in advance. Let's try and make a rock-solid KDM tool.
+
+Feedback, corrections, insights, code, as usual, very welcomed and much appreciated. "Get in touch":http://github.com/wolfgangw
+Wolfgang Woehl
+
+| Server model | Software versions | Ingest signed DCP | Ingest encrypted DCP | Ingest KDM | Playback encrypted DCP| Notes |
+| Dolby DSL 100 | 4.2.1.3 | OK | not tested | not tested | not tested | (Terrence Meiczinger) |
+| Dolby DSS 200 | 4.2.1.3 | OK | OK | *(OK)* | OK | KDM Ingest only after signature prefix change from @dsig@ to @ds@ (Pavel Klepinin) |
+| Dolby DSS 200 | 4.2.? | OK | OK | not tested | not tested | (Terrence Meiczinger) |
+| Doremi DCP2000 | ? | OK | OK | OK | OK | (Ronan Delacroix) |
+| Doremi DCP2000 | 2.0.10 (21.1z) | OK | OK | OK | OK | (Jonathan) |
+| XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | OK | |
+
