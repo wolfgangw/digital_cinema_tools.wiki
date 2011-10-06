@@ -16,7 +16,7 @@ Let's try and make a rock-solid KDM tool.
 Feedback, corrections, insights, code, as usual, very welcomed and much appreciated. "Get in touch":http://github.com/wolfgangw
 Wolfgang Woehl
 
-| Server model | Versions | Ingest signed DCP | Ingest (signed) encrypted DCP | Ingest KDM | Playback encrypted DCP| Variants & Notes | Tester |
+| Server model | Versions | Ingest signed DCP | Ingest encrypted signed DCP | Ingest KDM | Playback encrypted DCP| Variants & Notes | Tester |
 | DVS Clipster | 4.3.1.3 | OK | OK | OK | OK | t1, mt1, da, ds[1] | Tammo Buhren, "zweiB":http://www.zweib.com |
 | Dolby DSL 100 | 4.2.1.3 | OK | not tested | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://code.google.com/p/opendcp/ |
 | Dolby DSS 200 | 4.2.1.3 | OK | OK | *(OK)* | OK | ds. KDM Ingest only after signature prefix change from @dsig@ to @ds@ | Pavel Klepinin |
