@@ -36,9 +36,9 @@ $ cinemaslides -t dcp --encrypt --title "Encryption test" -o ENCRYPTION_TST_F_2K
 ```
 Again, at the moment (@v0.2010.12.05@) this is tightly coupled to a set of digital cinema compliant certificates made with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb.
 
-* [[Cinemaslides]] has a KDM mode (option @--kdm@) that allows you to create key delivery messages for your DCPs. Use with @--cpl@, @--target@, @--start@, @--end@, @--issuer@ and @--annotation@. Like
+* [[Cinemaslides]] has a KDM mode (option @--kdm@) that allows you to create key delivery messages for your DCPs. Use with @--cpl@, @--target@, @--start@, @--end@, @--formulation@, @--issuer@ and @--annotation@. Like
 ```console
-$ cinemaslides --kdm --cpl ENCRYPTION_TST_F_2K_20101231_WOE_OV/cpl_<UUID>_.xml --start 0 --end 10 --target 200100400530_000487.pem 
+$ cinemaslides --kdm --cpl ENCRYPTION_TST_F_2K_20101231_WOE_OV/cpl_<UUID>_.xml --start 0 --end 10 --target 200100400530_000487.pem --formulation modified-transitional-1
 ```
 KDM mode will look for content keys in [[Cinemaslides]]' working directory. Use "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb to create the required set of digital cinema compliant certificates and private keys.
 
