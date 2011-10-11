@@ -4,7 +4,7 @@ Test reports will be much appreciated. A useful test sequence would include the 
 
 # Head over to Downloads to get "TONEPLATES-SMPTE-ENCRYPTED":https://github.com/downloads/wolfgangw/digital_cinema_tools/TONEPLATES-SMPTE-ENCRYPTED_TST_F_XX-XX_ITL-TD_51-XX_2K_WOE_20111001_WOE_OV.zip, unzip and ingest the encrypted package on your server/media block.
 # Check server log for error messages
-# Either create a KDM targeting your server/media block using [[Cinemaslides]] or let me make one for you
+# Either create a KDM targeting your server/media block using [[Cinemaslides]][1] or let me make one for you
 # Before ingesting the KDM: Select for playback to confirm the package will not play
 # Ingest KDM
 # Check server log for error messages
@@ -17,12 +17,23 @@ Feedback, corrections, insights, code, as usual, very welcomed and much apprecia
 Wolfgang Woehl
 
 | Server model | Versions | Ingest signed DCP | Ingest encrypted signed DCP | Ingest KDM | Playback encrypted DCP| Variants & Notes | Tester |
-| DVS Clipster | 4.3.1.3 | OK | OK | OK | OK | t1, mt1, da, ds[1] | Tammo Buhren, "zweiB":http://www.zweib.com |
+| DVS Clipster | 4.3.1.3 | OK | OK | OK | OK | t1, mt1, da, ds[2] | Tammo Buhren, "zweiB":http://www.zweib.com |
 | Dolby DSL 100 | 4.2.1.3 | OK | not tested | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://code.google.com/p/opendcp/ |
 | Dolby DSS 200 | 4.2.1.3 | OK | OK | *(OK)* | OK | ds. KDM Ingest only after signature prefix change from @dsig@ to @ds@ | Pavel Klepinin |
 | Dolby DSS 200 | 4.2.? | OK | OK | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://code.google.com/p/opendcp/ |
 | Doremi DCP2000 | ? | OK | OK | OK | OK | ds | Ronan Delacroix |
 | Doremi DCP2000 | 2.0.10 (21.1z) | OK | OK | OK | OK | ds | Jonathan K. F. Jensen |
-| XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | OK | t1, mt1, da, ds | Wolfgang Woehl |
+| XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | OK | t1, mt1, da, ds | Wolfgang Woehl, "Digital Cinema Tools":https://github.com/wolfgangw/digital_cinema_tools/wiki |
 
-fn1. KDM formulations: Transitional 1, Modified Transitional 1, DCI Any, DCI Specific
+fn1. Here's a recipe for rolling your own KDMs for TONEPLATES:
+Get the @content_keys.zip@ from "Downloads":https://github.com/wolfgangw/digital_cinema_tools/archives/master, unzip and run
+```
+cinemaslides -v debug --kdm \
+--cpl <path to the cpl from TONEPLATES-SMPTE-ENCRYPTED...> \
+--target <path to public key certificate of your targeted server/media block> \
+--keysdir <path to content_keys> \
+--formulation <kdm formulation>
+```
+This assumes you have a SMPTE compliant certificate chain in CINEMACERTSTORE/, used here to sign the generated KDM. See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb (and preferrably read it before using it) for a proof-of-concept script to create those certificates.
+
+fn2. KDM formulations: Transitional 1, Modified Transitional 1, DCI Any, DCI Specific
