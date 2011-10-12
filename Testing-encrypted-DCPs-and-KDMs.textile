@@ -4,7 +4,7 @@ Test reports will be much appreciated. A useful test sequence would include the 
 
 # Head over to Downloads to get "TONEPLATES-SMPTE-ENCRYPTED":https://github.com/downloads/wolfgangw/digital_cinema_tools/TONEPLATES-SMPTE-ENCRYPTED_TST_F_XX-XX_ITL-TD_51-XX_2K_WOE_20111001_WOE_OV.zip, unzip and ingest the encrypted package on your server/media block.
 # Check server log for error messages.
-# Either create a KDM targeting your server/media block using [[Cinemaslides]][1] or let me make a set for you.
+# Either create a KDM targeting your server/media block using [[Cinemaslides]][1] or let "me":http://github.com/wolfgangw make a set for you.
 # Before ingesting a KDM: Select for playback to confirm the package will not play.
 # Ingest KDM. If you're testing a set of KDM formulations ingest and test 1 KDM at a time.
 # Check server log for error messages.
