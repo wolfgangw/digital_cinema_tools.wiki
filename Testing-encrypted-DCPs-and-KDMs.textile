@@ -1,4 +1,4 @@
-Big Thank You to all who test ingest and playback of encrypted signed DCPs and KDMs generated with [[Cinemaslides]]. Hopefully we'll be able to shake loose a couple of problems in order to make the code as generic and solid as possible. Also I hope that this matrix can be extended to include other open source efforts offering encryption and KDM generation.
+Big _Thank You_ to all who test ingest and playback of encrypted signed DCPs and KDMs generated with [[Cinemaslides]]. Hopefully we'll be able to shake loose a couple of problems in order to make the code as generic and solid as possible. Also I hope that this matrix can be extended to include other open source efforts offering encryption and KDM generation.
 
 Test reports will be much appreciated. A useful test sequence would include the following steps:
 
