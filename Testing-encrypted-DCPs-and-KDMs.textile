@@ -1,4 +1,4 @@
-Big _Thank You_ to all who test ingest and playback of encrypted signed DCPs and KDMs generated with [[Cinemaslides]]. Hopefully we'll be able to shake loose a couple of problems in order to make the code as generic and solid as possible. Also I hope that this matrix can be extended to include other open source efforts offering encryption and KDM generation.
+I'm collecting feedback and data about ingest and playback of encrypted signed DCPs and KDMs generated with [[Cinemaslides]] or other related free tools. The point being to create -- in parallel to proprietary knowledge pools -- a publicly available pool of knowledge about the field.
 
 Test reports will be much appreciated. A useful test sequence would include the following steps:
 
@@ -11,7 +11,7 @@ Test reports will be much appreciated. A useful test sequence would include the 
 # Select again for playback to confirm the package decrypts and plays back properly.
 # Send me a little report including model, make, server/media block serial number and software version.
 
-Let's try and make a rock-solid KDM tool.
+Let's try and make a rock-solid open KDM tool.
 
 Feedback, corrections, insights, code, as usual, very welcomed and much appreciated. "Get in touch":http://github.com/wolfgangw
 Wolfgang Woehl
