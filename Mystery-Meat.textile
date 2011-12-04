@@ -1,3 +1,7 @@
+@2011 Dec 3@ See "kdm-decrypt.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb for a tool to decrypt Interop and SMPTE KDMs.
+
+@2011 Nov 25@ See "xsd-check.rb" for the overhauled schema check tool. Use as an alternative to "CTP's":http://www.dcimovies.com/DCI_CTP_v1_1.pdf @schema-check@.
+
 @2011 Sep 19@ See "timelapse.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/timelapse.rb for a no-frills timelapse tool to capture sequences of screenshots.
 
 @2011 Apr 9@ See "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/dc_crypto_context.rb for PoC code to collect and check X.509 certificates for Digital Cinema/SMPTE compliance.
