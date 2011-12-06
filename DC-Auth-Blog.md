@@ -14,7 +14,7 @@ The proof-of-concept code for building encrypted packages and KDMs with "Cinemas
 
 Point "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/dc_crypto_context.rb at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DC compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb. You will want to tweak the code if you intend to use these in production, of course.
 
-So all of the above are building blocks for more. "Get in touch":https://github.com/wolfgangw if you have questions or need custom solutions.
+So all of the above are building blocks for more. "Get in touch":https://github.com/wolfgangw if you have questions or need a custom solution.
 
 h3. Jun 26 2011 The Prep Principle
 
