@@ -1,3 +1,21 @@
+h3. Dec 5 2011 Tools
+
+Here's a short update about some Digital Cinema related open source tools:
+
+First of all: If you haven't already head on over to "dcinemaforum.com":http://dcinemaforum.com/forum/index.php?action=recent. It's a good entry-level resource for anything related to Digital Cinema. Run by Terrence Meiczinger, author of "OpenDCP":http://code.google.com/p/opendcp/.
+
+"dcp_inspect":https://github.com/wolfgangw/backports/blob/master/dcp_inspect (GPLv3) will inspect DCPs and check consistency and completeness. Basically it simulates ingest and validation, the process any cinema server must perform to make sure it has a valid package to play. One of "dcp_inspect":https://github.com/wolfgangw/backports/blob/master/dcp_inspect's benchmark targets was Mike Radford's awesome "Fox Subtitle Test":https://dci.foxpico.com/basic/3688a587f94e/subtitle-test-v9.tar (aka Killer Reel) which consists of 3 packages actually. Mike's distribution isn't supposed to stress-test ingest but rather SMPTE subtitle implementations of various media blocks and servers. But its somewhat out-of-the-ordinary package structure and cross-references made it an interesting target for ingest consistency checks. So there. "dcp_inspect":https://github.com/wolfgangw/backports/blob/master/dcp_inspect can be quite chatty, see "its report about the Killer Reel":http://pastie.org/2970568 for an example.
+
+The proof-of-concept code for building encrypted packages and KDMs with "Cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides (GPLv3) is well-tested and stable. If you check it out please consider contributing test reports to "Testing encrypted DCPs and KDMs":https://github.com/wolfgangw/digital_cinema_tools/wiki/Testing-encrypted-DCPs-and-KDMs, a server matrix which lists feedback on ingest and playback of encrypted (and signed) packages and KDMs made with open source tools.
+
+"kdm-decrypt.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted key pair. Useful for testing round-trip.
+
+"xsd-check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb will, via Libxml and Nokogiri and in conjunction with "DC related schema files":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd schema check Assetmaps, PKLs, CPLs and KDMs.
+
+Point "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/dc_crypto_context.rb at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DC compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb. You will want to tweak the code if you intend to use these in production, of course.
+
+So all of the above are building blocks for more. "Get in touch":https://github.com/wolfgangw if you have questions or need custom solutions.
+
 h3. Jun 26 2011 The Prep Principle
 
 p. Couple of years ago we had a guest who is a giant in his field. An eloquent, sensitive and tender giant. Throughout his career he had created moving images that became iconic in many cases, always strong, never so-so. Even his bread-and-butter shots reach beyond. He had worked next to other giants for decades and the audience he addressed was awestruck. Asked for the secret to his success he said
