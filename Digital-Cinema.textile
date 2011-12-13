@@ -8,6 +8,8 @@ p. Another aspect of the platform is its quality level. A digital cinema project
 
 p. By the way, __Avatar__ ran on ~26.000 screens worldwide. 8000 of those were Digital Cinema screens (7.382 digital 3D, 553 digital 2D). Digital Cinema will replace film projection within the decade.
 
+p. Update Dec 2011: According to ISDCF Meeting Notes there are 58200 digital screens in 13700 locations worldwide (33000 3D)
+
 h2. What's the benefit?
 
 * A digital cinema package (DCP, digital cinema's equivalent of a distribution print) can carry a number of sound/language versions, title versions, subtitles, even different edits of the film if it's called for. It's a very flexible format.
