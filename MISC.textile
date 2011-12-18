@@ -1,3 +1,7 @@
+* certificate thumbprint base64 to base16:
+```ruby
+Base64.decode64( cert_thumbprint ).unpack('H2'*20).join
+```
 * Building "CTP's":http://www.dcimovies.com/DCI_CTP_v1_1.pdf @schema-check.cpp@ with Xerces 3 fails because @void setDoValidation(const bool)@ had been deprecated in Xerces 2 and is indeed gone in Xerces 3. See "Xerces 2's DOM Programming Guide":http://xerces.apache.org/xerces-c/program-dom-2.html for what to do -- should you need Xerces 3:
 ```diff
 87c87
