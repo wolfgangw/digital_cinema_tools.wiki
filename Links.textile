@@ -1,5 +1,6 @@
 h2. Featured
 
+* "Understanding XML Digital Signature":http://msdn.microsoft.com/en-us/library/ms996502.aspx
 * Charles Poynton's excellent "Color FAQ":http://www.poynton.com/notes/colour_and_gamma/ColorFAQ.html
 * "DMin, DMax and DRange explained right":http://photo.net/learn/drange/
 * Andrae Steiner's "cinemaslides fork":https://github.com/andrae-steiner/digital_cinema_tools/tree/master/cinemaslides-modular. He's invested a lot of work into breaking out modules and components from the single-file, proof-of-concept mess that cinemaslides is and added a number of features. Check it out.
