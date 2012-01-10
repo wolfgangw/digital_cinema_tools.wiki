@@ -17,7 +17,8 @@ Feedback, corrections, insights, code, as usual, very welcomed and much apprecia
 Wolfgang Woehl
 
 | Server model | Versions | Ingest signed DCP | Ingest encrypted signed DCP | Ingest KDM | Playback encrypted DCP| Variants & Notes | Tester |
-| GDC SA-2100A | 7.7a-combined3 | OK | OK | OK | OK | t1, mt1, da, ds[2] | John Roddy |
+| Doremi Showvault (Christie CP4230) | 30.05g / 2.2.3-0 (2.2.0-5) | OK | OK | OK | OK | [2] | Julius Schall, "Digital Cinema Mastering":http://digital-cinema-mastering.com/ |
+| GDC SA-2100A | 7.7a-combined3 | OK | OK | OK | OK | t1, mt1, da, ds | John Roddy |
 | Imax Digital DCP2000 | 1.0.4-2, 2.0.1Y / 20.1.89.20 | Fail | Fail | not tested | not tested | SMPTE DCP not recognized | John Roddy |
 | DVS Clipster | 4.3.1.3 | OK | OK | OK | OK | t1, mt1, da, ds | Tammo Buhren, "zweiB":http://www.zweib.com |
 | Dolby DSL 100 | 4.2.1.3 | OK | not tested | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://code.google.com/p/opendcp/ |
