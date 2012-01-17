@@ -8,7 +8,7 @@ First of all: If you haven't already head on over to "dcinemaforum.com":http://d
 
 The proof-of-concept code for building encrypted packages and KDMs with "Cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides (GPLv3) is well-tested and stable. If you check it out please consider contributing test reports to "Testing encrypted DCPs and KDMs":https://github.com/wolfgangw/digital_cinema_tools/wiki/Testing-encrypted-DCPs-and-KDMs, a server matrix which lists feedback on ingest and playback of encrypted (and signed) packages and KDMs made with open source tools.
 
-"kdm-decrypt.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted key pair. Useful for testing round-trip.
+"kdm-decrypt.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb will decrypt Interop (should you ever run into one) and SMPTE KDMs if you have access to the targeted private key. Useful for testing round-trip.
 
 "xsd-check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb will, via Libxml and Nokogiri and in conjunction with "DC related schema files":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd schema check Assetmaps, PKLs, CPLs and KDMs.
 
