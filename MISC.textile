@@ -8,6 +8,8 @@ rake # build nokogiri
 rake install_gem
 ```
 See [[DC Auth Blog]] (Jan 11 2012 C14N) for what the hassle is all about.
+And, while we're at it: Use "rbenv":https://github.com/sstephenson/rbenv to control your ruby installation. That part of your life will become a lot easier.
+
 * certificate thumbprint base64 to base16:
 ```ruby
 Base64.decode64( cert_thumbprint ).unpack('H2'*20).join
