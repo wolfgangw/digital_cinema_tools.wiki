@@ -1,3 +1,11 @@
+@2012 Feb 12@ See "signature_check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb for a tool to examine and verify signatures in of DCinema documents. Nokogiri with C14N support required.
+
+@2012 Feb 12@ See "x509_extract.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb for a tool to extract X509 certificates from a signed DCinema document.
+
+@2012 Feb 12@ If you come across interesting or amusing historical documents about digital cinema "let me know":https://github.com/wolfgangw. Initial tiny collection in "digital_cinema_history":https://github.com/wolfgangw/digital_cinema_tools/tree/master/digital_cinema_history
+
+@2012 Feb 12@ Interesting paper on "Flicker suppression in JPEG 2000":https://github.com/wolfgangw/digital_cinema_tools/raw/master/jpeg2000/papers/Flicker_Suppression_in_JPEG2000_Using_Segmentation-Based_Adjustment_Of_Block_Truncation_Lengths.pdf
+
 @2011 Dec 3@ See "kdm-decrypt.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/kdm-decrypt.rb for a tool to decrypt Interop and SMPTE KDMs.
 
 @2011 Nov 25@ See "xsd-check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb for the overhauled schema check tool. Use as an alternative to "CTP's":http://www.dcimovies.com/DCI_CTP_v1_1.pdf @schema-check@.
