@@ -1,3 +1,5 @@
+@2012 Feb 25@ See "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb for a tool to examine properties of X509 certificates. Will detect certificate chains.
+
 @2012 Feb 12@ See "signature_check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb for a tool to examine and verify signatures in of DCinema documents. Nokogiri with C14N support required.
 
 @2012 Feb 12@ See "x509_extract.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb for a tool to extract X509 certificates from a signed DCinema document.
