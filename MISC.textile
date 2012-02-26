@@ -5,7 +5,7 @@ do
   asdcp-test -e -k 0123456789abcdef0123456789abcdef -c foo.mxf j2c/
   asdcp-test -i -v foo.mxf |
   grep CryptographicKeyID |
-  sed "s/^.*CryptographicKeyID: \(.*\)$/\1/" |
+  sed 's/^.*CryptographicKeyID: (.*)$/\\1/' |
   xargs uuid -d |
   grep version:
 done
