@@ -1,3 +1,7 @@
+@2012 Feb 26@ Short update related to 2 "ISDCF":http://www.isdcf.com/ISDCF/Home.html technical drafts:
+* [[Cinemaslides]] now allows to generate both _CompositionMetadataAsset_ and _Theater Key Retrieval_ items. Open testbed.
+* "dcp_inspect":https://github.com/wolfgangw/backports will detect and report those items. "dcp_inspect":https://github.com/wolfgangw/backports is slowly maturing and already quite useful for quick overviews and the validity of digital cinema packages. Make sure to follow its progress -- It's going on a mission.
+
 @2012 Feb 25@ See "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb for a tool to examine properties of X509 certificates. Will detect certificate chains.
 
 @2012 Feb 12@ See "signature_check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb for a tool to examine and verify signatures in of DCinema documents. Nokogiri with C14N support required.
