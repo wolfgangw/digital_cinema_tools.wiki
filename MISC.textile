@@ -1,3 +1,5 @@
+* "exerb 101":http://vert.igino.us/2011/01/05/exerb-101-building-windows-executables-with-ruby/
+
 * 
 ```bash
 while true
