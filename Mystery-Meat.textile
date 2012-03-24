@@ -2,11 +2,11 @@
 * [[Cinemaslides]] now allows to generate both _CompositionMetadataAsset_ and _Theater Key Retrieval_ items. Open testbed.
 * "dcp_inspect":https://github.com/wolfgangw/backports will detect and report those items. "dcp_inspect":https://github.com/wolfgangw/backports is slowly maturing and already quite useful for quick overviews and the validity of digital cinema packages. Make sure to follow its progress -- It's going on a mission.
 
-@2012 Feb 25@ See "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb for a tool to examine properties of X509 certificates. Will detect certificate chains.
+@2012 Feb 25@ See "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb for a tool to examine properties of X.509 certificates. Will detect certificate chains.
 
 @2012 Feb 12@ See "signature_check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb for a tool to examine and verify signatures in DCinema documents. Nokogiri with C14N support required.
 
-@2012 Feb 12@ See "x509_extract.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb for a tool to extract X509 certificates from a signed DCinema document.
+@2012 Feb 12@ See "x509_extract.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb for a tool to extract X.509 certificates from a signed DCinema document.
 
 @2012 Feb 12@ If you come across interesting or amusing historical documents about digital cinema "let me know":https://github.com/wolfgangw. Initial tiny collection in "digital_cinema_history":https://github.com/wolfgangw/digital_cinema_tools/tree/master/digital_cinema_history
 
@@ -18,7 +18,7 @@
 
 @2011 Sep 19@ See "timelapse.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/timelapse.rb for a no-frills timelapse tool to capture sequences of screenshots.
 
-@2011 Apr 9@ See "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/dc_crypto_context.rb for PoC code to collect and check X.509 certificates for Digital Cinema/SMPTE compliance.
+@2011 Apr 9@ See "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb for PoC code to collect and check X.509 certificates for Digital Cinema/SMPTE compliance.
 
 @2011 Mar 30@ [[Cinemaslides]] is now a lot faster on pickup runs and re-runs. See the "commit":https://github.com/wolfgangw/digital_cinema_tools/commit/36a768a62db39a6fb606a448f46d675c387e3a97 for code and comments.
 
@@ -42,7 +42,7 @@
 
 @2010 Jul 8@ One of the problems when handling image sequences is making sure a given set of files actually is a continuous sequence. See "sequential.py":http://github.com/wolfgangw/digital_cinema_tools/blob/master/sequential.py for a demo script.
 
-@2010 Jun 6@ -"Tiny DCP to test SMPTE 429-5 compliance (Subtitle trackfiles) on servers":http://github.com/wolfgangw/digital_cinema_tools/raw/master/dcp_s429-5_test.tar- (Update @2010 Nov 28@: This package is quite likely broken. A compliant package will come online in the coming weeks. It's high on the list.)
+@2010 Jun 6@ -"Tiny DCP to test SMPTE 429-5 compliance (Subtitle trackfiles) on servers":http://github.com/wolfgangw/digital_cinema_tools/raw/master/dcp_s429-5_test.tar- (Update @2010 Nov 28@: This package is quite likely broken. A compliant package will come online in the coming weeks. It's high on the list. Update @2012 Mar 24@: Apparently not that high)
 
 @2010 May 26@ See [[Cinemaslides]] for notes on a pet project of mine: A commandline tool to build cinema slideshows. Initial alpha v0 to test and play. It'd be cool to hear how this works for you and the random material you throw at it.
 

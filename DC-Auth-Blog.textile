@@ -12,7 +12,7 @@ The proof-of-concept code for building encrypted packages and KDMs with "Cinemas
 
 "xsd-check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/xsd-check.rb will, via Libxml and Nokogiri and in conjunction with "DC related schema files":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd schema check Assetmaps, PKLs, CPLs and KDMs.
 
-Point "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/dc_crypto_context.rb at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb. You will want to tweak the code if you intend to use these in production, of course.
+Point "dc_crypto_context.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/dc_crypto_context.rb at a directory holding X.509 certificates and it will tell you whether the certificates found in there are SMPTE/DCI compliant, chain-complete and verifyable, thus usable for signing packages. Create a proof-of-concept chain of compliant certificates with "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb. You will want to tweak the code if you intend to use these in production, of course.
 
 So all of the above are building blocks for more. "Get in touch":https://github.com/wolfgangw if you have questions or need a custom solution.
 
