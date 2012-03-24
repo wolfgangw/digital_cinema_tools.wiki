@@ -1,3 +1,5 @@
+@2012 Mar 21@ See "t_to_xyY.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/t_to_xyY.rb for a tiny script to compute xyY from temperature.
+
 @2012 Feb 26@ Short update related to 2 "ISDCF":http://www.isdcf.com/ISDCF/Home.html technical drafts:
 * [[Cinemaslides]] now allows to generate both _CompositionMetadataAsset_ and _Theater Key Retrieval_ items. Open testbed.
 * "dcp_inspect":https://github.com/wolfgangw/backports will detect and report those items. "dcp_inspect":https://github.com/wolfgangw/backports is slowly maturing and already quite useful for quick overviews and the validity of digital cinema packages. Make sure to follow its progress -- It's going on a mission.
@@ -48,8 +50,8 @@
 
 @2010 Mar 14@ See "patch":http://github.com/wolfgangw/digital_cinema_tools/blob/master/opencinematools-mpeg2_support.diff (and "how to apply it":http://wiki.github.com/wolfgangw/digital_cinema_tools/mpeg2-essence-support-for-opencinematools-112) for MPEG2 essence support in "opencinematools 1.1.2":http://code.google.com/p/opencinematools/ (Update @2010 Oct@: Not that I'd recommend using opencinematools in the first place. Development of opencinematools has stalled a long time ago. It is buggy and un-maintained. Check out Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/ instead. His project, although in beta, offers a broader feature set already.)
 
-@2010 Feb 26@ See "rec709-xyz_matrix.rb":http://github.com/wolfgangw/digital_cinema_tools/blob/master/rec709-xyz_matrix.rb for a script to calculate the 3x3 matrix needed to transform ITU REC. 709 to XYZ.
+@2010 Feb 26@ See "rec709-xyz_matrix.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/rec709-xyz_matrix.rb for a script to calculate the 3x3 matrix needed to transform ITU REC. 709 to XYZ.
 
 @2010 Feb 21@ See [[Open source tools for a digital cinema pipeline]] for a sort-of step-by-step DCP pipeline.
 
-@2010 Jan 17@ You're looking at an initial commit to the repository. Right now there is "chromatic_adaptation.rb":http://github.com/wolfgangw/digital_cinema_tools/blob/master/chromatic_adaptation.rb to play with chromatic adaptation numbers. This might be useful when targeting a specific white gamut of digital cinema projectors. See [[White Gamut]] for some notes on the problem.
+@2010 Jan 17@ You're looking at an initial commit to the repository. Right now there is "chromatic_adaptation.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/chromatic_adaptation.rb to play with chromatic adaptation numbers. This might be useful when targeting a specific white gamut of digital cinema projectors. See [[White Gamut]] for some notes on the problem.
