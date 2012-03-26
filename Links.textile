@@ -19,7 +19,13 @@ h2. Digital Cinema
 
 h2. Encryption, KDMs
 
+* "KDM Delivery with Locksmith":http://silveredscreen.blogspot.de/2012/01/locksmith-kdm-delivery.html
+* "A TDL Initiative":http://www.movielabs.com/tdl/
 * "The Cryptographic Doom Principle":http://blog.thoughtcrime.org/the-cryptographic-doom-principle
 * "KDM Naming Convention v1.0":http://www.kdmnamingconvention.com/
 * "Michael Karagosian: Who Do You Trust?":http://www.digitalcinemareport.com/digital-cinema-distribution-trusted-devices
 * CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/
+
+h2. Food for Thought
+
+* "Celluloid":https://github.com/celluloid/celluloid#readme
