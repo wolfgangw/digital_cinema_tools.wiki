@@ -19,6 +19,7 @@ h2. Digital Cinema
 
 h2. Encryption, KDMs
 
+* "The Cryptographic Doom Principle":http://blog.thoughtcrime.org/the-cryptographic-doom-principle
 * "KDM Naming Convention v1.0":http://www.kdmnamingconvention.com/
 * "Michael Karagosian: Who Do You Trust?":http://www.digitalcinemareport.com/digital-cinema-distribution-trusted-devices
 * CineCert's "KDM Generator for DCI Test Content v1.3":http://www.cinecert.com/dci_ref_01/
