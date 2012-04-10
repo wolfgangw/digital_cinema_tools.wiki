@@ -2,7 +2,7 @@ p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/c
 
 p. The dark testbed side of it allows to generate a _CompositionMetadataAsset_ (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc6-Composition-Metadata-Guidelines.pdf) and a _Theater Key Retrieval_ item (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc8-TheaterKeyRetrieval-TKR-v0.2.pdf). Bleeding edge :)
 
-p. Look at [[cinemaslides usage]] for examples and tips. See [[Cinemaslides Installation]] for some notes on requirements and installation.
+p. Look at [[cinemaslides usage]] for examples and tips. See "Digital Cinema Tools Distribution":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki for a setup script to get you going.
 
 p. It -- or rather "ImageMagick":http://www.imagemagick.org/script/index.php, source of endless awesomeness, as well as "Sound eXchange":http://sox.sourceforge.net/ -- conforms a wide range of image and audio files to cinema specs and tries to be smart and fast (Couple of todo's lurking right there).
 
