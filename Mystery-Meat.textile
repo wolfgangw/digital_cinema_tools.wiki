@@ -1,8 +1,10 @@
+@2012 Apr 10@ Easy-to-use "Setup":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup script to install everything required (batteries included) to run [[Cinemaslides]], "dcp_inspect":https://github.com/wolfgangw/backports#readme and "a bunch of other useful tools":https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption related to digital cinema. Enjoy.
+
 @2012 Mar 21@ See "t_to_xyY.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/t_to_xyY.rb for a tiny script to compute xyY from temperature.
 
 @2012 Feb 26@ Short update related to 2 "ISDCF":http://www.isdcf.com/ISDCF/Home.html technical drafts:
 * [[Cinemaslides]] now allows to generate both _CompositionMetadataAsset_ and _Theater Key Retrieval_ items. Open testbed.
-* "dcp_inspect":https://github.com/wolfgangw/backports will detect and report those items. "dcp_inspect":https://github.com/wolfgangw/backports is slowly maturing and already quite useful for quick overviews and the validity of digital cinema packages. Make sure to follow its progress -- It's going on a mission.
+* "dcp_inspect":https://github.com/wolfgangw/backports#readme will detect and report those items. "dcp_inspect":https://github.com/wolfgangw/backports#readme is slowly maturing and already quite useful for quick overviews and validation of digital cinema packages. Make sure to follow its progress -- It's going on a mission.
 
 @2012 Feb 25@ See "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb for a tool to examine properties of X.509 certificates. Will detect certificate chains.
 
