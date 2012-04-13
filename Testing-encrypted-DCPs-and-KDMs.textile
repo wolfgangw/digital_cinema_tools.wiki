@@ -17,7 +17,9 @@ Feedback, corrections, insights, code, as usual, very welcomed and much apprecia
 Wolfgang Woehl
 
 | Server model | Versions | Ingest signed DCP | Ingest encrypted signed DCP | Ingest KDM | Playback encrypted DCP| Variants & Notes | Tester |
-| ROPA CS 2 | CS-008-009-0112 | OK | OK | OK | OK | t1, mt1, da, ds [2] | Andrä Steiner, "github.com/andrae-steiner":https://github.com/andrae-steiner |
+| Fraunhofer easyDCP Creator+ | 2.0.0 (Mac) | OK | OK | OK | OK | mt1, ds [2] | Joen Carlstedt "Svensk Medietext":http://www.medietext.se/html/engelska2010.html |
+| Fraunhofer easyDCP Player+ | 1.8.0 (Mac) | OK | OK | OK | OK | mt1, ds | Joen Carlstedt "Svensk Medietext":http://www.medietext.se/html/engelska2010.html |
+| ROPA CS 2 | CS-008-009-0112 | OK | OK | OK | OK | t1, mt1, da, ds | Andrä Steiner, "github.com/andrae-steiner":https://github.com/andrae-steiner |
 | Doremi Showvault (Christie CP4230) | 30.05g / 2.2.3-0 (2.2.0-5) | OK | OK | OK | OK | t1, mt1, da, ds | Julius Schall, "Digital Cinema Mastering":http://digital-cinema-mastering.com/ |
 | GDC SA-2100A | 7.7a-combined3 | OK | OK | OK | OK | t1, mt1, da, ds | John Roddy |
 | Imax Digital DCP2000 | 1.0.4-2, 2.0.1Y / 20.1.89.20 | Fail | Fail | not tested | not tested | SMPTE DCP not recognized | John Roddy |
