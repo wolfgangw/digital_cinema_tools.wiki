@@ -8,6 +8,35 @@ h3. Where can I get the Interop DCP specification documents?
 
 p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to "contact mkpe.com":http://mkpe.com/contact/ who will forward your request to the ftp.digicine.com maintainers.
 
+h2. AssetMap, PackingList, CompositionPlaylist
+
+h3. What is an asset?
+
+Anything a composition will reference for playback is an asset: Pictures, audio, timed text. PackingLists, which define the content of a digital cinema package, are assets as well. An asset is essentially a file with a unique number (All hell breaks loose if the number is not unique).
+
+Assets can be spread out over several files (rarely done, though).
+
+h3. What is an Assetmap?
+
+An AssetMap maps files to numbers. Numbers are used extensively in digital cinema packages to identify things. Everything (picture, video and audio files, subtitle files, compositions etc.) has a unique number. Here's a snippet from an actual AssetMap:
+
+```xml
+<Asset>
+  <Id>urn:uuid:483c3e49-837d-42af-bf9b-887282966963</Id>
+  <ChunkList>
+    <Chunk>
+      <Path>some_mxf_file.mxf</Path>
+    </Chunk>
+  </ChunkList>
+</Asset>
+```
+
+This snippet says _The asset with the number @483c3e49-837d-42af-bf9b-887282966963@ is found at the file location @some_mxf_file.mxf@_
+
+When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: A number points at a file.
+
+Every time a playback system needs something for playback it will search the internal dictionary for the required number. The dictionary will know where to find the asset with that number. 
+
 h2. Color and gamma
 
 h3. When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong
