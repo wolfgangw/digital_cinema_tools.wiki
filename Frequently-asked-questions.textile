@@ -1,3 +1,5 @@
+<a name="toc"/>
+
 * "Digital Cinema Specification Documents":#dc-spec-docs
 ** "Where can I get the SMPTE D-Cinema specification documents?":#smpte-where
 ** "Where can I get the Interop DCP specification documents?":#interop-where
@@ -7,6 +9,7 @@
 * "Color and gamma":#color
 ** "When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong":#xyz
 * "Encryption, certificates and key delivery messages (KDMs)":#crypt
+** "What is a dcpdig file?":#dcpdig
 
 <a name="dc-spec-docs"/>
 
@@ -22,7 +25,11 @@ p. Standards documents are "sold by SMPTE":http://www.smpte.org/standards/subscr
 
 h3. Where can I get the Interop DCP specification documents?
 
-p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to "contact mkpe.com":http://mkpe.com/contact/ who will forward your request to the ftp.digicine.com maintainers.
+p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to contact the current gatekeeper ("mkpe.com":http://mkpe.com/contact/) who will forward your request to the ftp.digicine.com maintainers.
+
+p. In other words: Interop DCP is a standard everyone is using but is not actually published. Readers are invited to draw their conclusions.
+
+p. "FAQ Contents":#toc
 
 <a name="am-pkl-cpl"/>
 
@@ -55,9 +62,11 @@ An AssetMap maps files to numbers. Numbers are used extensively in digital cinem
 
 This snippet says _The asset with the number @483c3e49-837d-42af-bf9b-887282966963@ is found at the file location @some_mxf_file.mxf@_
 
-When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: A number points at a file.
+When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: A number pointing at a file.
 
 Every time a playback system needs something for playback it will search the internal dictionary for the required number. The dictionary will know where to find the asset with that number. 
+
+p. "FAQ Contents":#toc
 
 <a name="color"/>
 
@@ -69,8 +78,47 @@ h3. When I look at my digital cinema compliant JPEG2000 files the colors look st
 
 p. ...
 
+p. "FAQ Contents":#toc
+
 <a name="crypt"/>
 
 h2. Encryption, certificates and key delivery messages (KDMs)
 
-p. ...
+<a name="dcpdig"/>
+
+h3. What is a dcpdig file?
+
+p. When creating an encrypted DCP with Fraunhofer's "easyDCP Creator+":http://www.easy-dcp.de/product.php?id=15 the app will store plaintext content keys and key IDs in a _DCP digest_ or _dcpdig_. These files are XML and look like this:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<FHG_DCP_DIGEST xmlns="http://www.fhg.de/2009/04/02/dcpdig">
+	<InteropMode>true</InteropMode>
+	<CompositionList>
+	<Composition>
+		<Id>urn:uuid:d69d15ed-82dc-4c12-afc4-72a0a5038f70</Id>
+		<ContentTitleText>Foo</ContentTitleText>
+	<ReelList>
+	<Reel>
+		<Id>urn:uuid:202c6d7b-86f6-4107-883a-f414356676c8</Id>
+	<MainPicture>
+		<Id>urn:uuid:049cc95b-6e14-4fff-ac4b-950a0fb47362</Id>
+		<KeyId>urn:uuid:18bc20f2-df27-46d9-89a6-df869826f097</KeyId>
+		<Key>1409f66d036766b6487302d7b86e712b</Key>
+	</MainPicture>
+	<MainSound>
+		<Id>urn:uuid:24dd593e-2512-4813-abef-68f1364e98da</Id>
+		<KeyId>urn:uuid:1e5b72e9-74a6-4ddf-946a-fd6ccc575b3e</KeyId>
+		<Key>d5708d1d56279e8126ee190fd913c538</Key>
+	</MainSound>
+	</Reel>
+	</ReelList>
+	</Composition>
+	</CompositionList>
+</FHG_DCP_DIGEST>
+```
+
+p. The format is used exclusively by Fraunhofer's apps.
+
+p. "FAQ Contents":#toc
+
