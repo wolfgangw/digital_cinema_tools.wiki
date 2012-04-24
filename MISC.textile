@@ -1,3 +1,20 @@
+* Installing Nokogiri from "current git":https://github.com/tenderlove/nokogiri:
+```bash
+git clone git://github.com/tenderlove/nokogiri.git
+cd nokogiri
+gem install hoe rake-compiler racc rexical minitest # install dev dependencies
+gem install rake -v=0.9.2 # upgrade rake to > 0.9.1
+rake # build nokogiri
+rake install_gem
+```
+See [[DC Auth Blog]] (Jan 11 2012 C14N) for what the hassle is all about.
+And, while we're at it: Use "rbenv":https://github.com/sstephenson/rbenv to control your ruby installation. That part of your life will become a lot easier.
+
+* Extract pages from a PDF with ghostscript:
+```bash
+gs -sDEVICE=pdfwrite -dNOPAUSE -dBATCH -dSAFER -dFirstPage=2 -dLastPage=2 -sOutputFile=extract.pdf input.pdf
+```
+
 * "exerb 101":http://vert.igino.us/2011/01/05/exerb-101-building-windows-executables-with-ruby/
 
 * 
@@ -13,22 +30,11 @@ do
 done
 ```
 
-* Installing Nokogiri from "current git":https://github.com/tenderlove/nokogiri:
-```bash
-git clone git://github.com/tenderlove/nokogiri.git
-cd nokogiri
-gem install hoe rake-compiler racc rexical minitest # install dev dependencies
-gem install rake -v=0.9.2 # upgrade rake to > 0.9.1
-rake # build nokogiri
-rake install_gem
-```
-See [[DC Auth Blog]] (Jan 11 2012 C14N) for what the hassle is all about.
-And, while we're at it: Use "rbenv":https://github.com/sstephenson/rbenv to control your ruby installation. That part of your life will become a lot easier.
-
 * certificate thumbprint base64 to base16:
 ```ruby
 Base64.decode64( cert_thumbprint ).unpack('H2'*20).join
 ```
+
 * Building "CTP's":http://www.dcimovies.com/DCI_CTP_v1_1.pdf @schema-check.cpp@ with Xerces 3 fails because @void setDoValidation(const bool)@ had been deprecated in Xerces 2 and is indeed gone in Xerces 3. See "Xerces 2's DOM Programming Guide":http://xerces.apache.org/xerces-c/program-dom-2.html for what to do -- should you need Xerces 3:
 ```diff
 87c87
