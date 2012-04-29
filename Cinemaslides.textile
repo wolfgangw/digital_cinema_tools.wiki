@@ -1,46 +1,33 @@
-p. "Cinemaslides":http://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides is a commandline-tool to build slideshows and pack them up as "digital cinema packages":http://wiki.github.com/wolfgangw/digital_cinema_tools/digital-cinema (DCPs). It has preview modes to check how transitions (fades, crossfades, cuts) and timings play out. If you must you can tell Cinemaslides to go 24fps-carousel-berserk and pack up your motion picture[1], too. It will sign packages, if requested, build encrypted DCPs and offers a KDM mode to create key delivery messages.
+p. "Cinemaslides":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki is a commandline tool to build slideshows and pack them up as "digital cinema packages":http://wiki.github.com/wolfgangw/digital_cinema_tools/digital-cinema (DCPs). It has preview modes to check how transitions (fades, crossfades, cuts) and timings play out. If you must you can tell Cinemaslides to go 24fps-carousel-berserk and pack up your motion picture[1], too. It will sign packages, if requested, build encrypted DCPs and offers a KDM mode to create key delivery messages.
 
 p. Look at [[cinemaslides usage]] for examples and tips. See "Digital Cinema Tools Distribution":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki for a setup script to install everything required.
 
 <hr>
 
-p. The dark testbed side of it allows to generate a _CompositionMetadataAsset_ (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc6-Composition-Metadata-Guidelines.pdf) and a _Theater Key Retrieval_ item (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc8-TheaterKeyRetrieval-TKR-v0.2.pdf). Bleeding edge :)
+p. Cinemaslides (or rather "ImageMagick":http://www.imagemagick.org/script/index.php, source of endless awesomeness, as well as "Sound eXchange":http://sox.sourceforge.net/) conforms a wide range of image and audio formats to cinema specs and tries to be smart and fast.
 
-p. It -- or rather "ImageMagick":http://www.imagemagick.org/script/index.php, source of endless awesomeness, as well as "Sound eXchange":http://sox.sourceforge.net/ -- conforms a wide range of image and audio files to cinema specs and tries to be smart and fast (Couple of todo's lurking right there).
-
-p. Also, it is a work in progress (e.g. no 3D slideshows yet. It _can_ wrap slides as stereoscopic packages, though).
-
-p. Thanks go out to Ronan Delacroix for discussion and patches wrt cinemaslides' audio section. Andrae Steiner and Terrence Meiczinger offered discussion, testing and valuable suggestions. Check out Andrae's "fork":https://github.com/andrae-steiner/digital_cinema_tools and Terrence's "OpenDCP":http://code.google.com/p/opendcp/
+p. Cinemaslides provides a basic set of transitions: Cuts, Fades and Crossfades. By the way: If you love fades make sure to watch Almodóvar's _Los abrazos rotos_ on film, if possible. Also, every now and then, I have to remind myself to sit down and watch the two all-time greatest of all fades.
 
 p. Technically Cinemaslides is a ruby script acting as glue and organizer between a number of tools: CineCert's/John Hurst's reference implementation for AS-DCP file access "asdcplib":http://www.cinecert.com/asdcplib/, ImageMagick, SoX, MPlayer, OpenJPEG / Kakadu (which is available for demonstration purposes) and bash.
 
+p. Cinemaslides checks for and tells you about missing tools. It stores assets (frames that were cpu-expensive to create) in a depot and picks them up when they're eventually needed again. Instead of copying files it links to files whenever it makes sense.
+
 p. Apart from expressing my affection for slideshows Cinemaslides also serves as some sort of testbed for "dietrich":https://github.com/wolfgangw/dietrich/wiki
 
-p. Cinemaslides provides a basic set of transitions: Cuts, Fades and Crossfades. The latter step through a sigmoid function which creates a much nicer look than linear transitioning. (If you love fades make sure to watch Almodóvar's _Los abrazos rotos_. Also, every now and then, I have to remind myself to sit down and watch the two all-time greatest of all fades.)
-
-p. Cinemaslides checks for and tells you about missing tools. It stores assets (frames that were cpu-expensive to create) in a depot and picks them up when they're eventually needed again. Instead of copying files it links to files whenever it makes sense.
+p. The dark testbed side of it allows to generate a _CompositionMetadataAsset_ (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc6-Composition-Metadata-Guidelines.pdf) and a _Theater Key Retrieval_ item (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc8-TheaterKeyRetrieval-TKR-v0.2.pdf). Bleeding edge :)
 
 p. See [[cinemaslides usage]] to learn more about how to use (and abuse) it. 
 
-h2. 
-
-p. One thing that bugs me about it: For now cinemaslides creates full-length trackfiles which is kind of nuts for slideshows. One way to reduce size is to use _sparse assets_ -- minimum-length trackfiles (1 second each) or one store-all trackfile with minimum-length runs for each slide -- and to reference those via reels for the full-length run of each slide.
-
-p. Another idea is to merely build new composition playlists targeting _fat_ slideshow essence already ingested on a cinema server. Like daily remixes.
-
-p. And yet another way would be what Terrence Meiczinger casually "mentions":http://reduser.net/forum/showthread.php?p=607408#post607408 on "Digital Cinema Package":http://reduser.net/forum/showthread.php?t=33118 (an extensive thread on "reduser":http://reduser.net/forum/index.php that's about to linger into its 2nd year):
-
-bq. I wonder if slideshows could also be achieved using timed-text tracks.
-
-p. That should be quite elegant, indeed. 8 bpc only, though.
+p. Thanks go out to Ronan Delacroix for discussion and patches wrt cinemaslides' audio section. Andrae Steiner and Terrence Meiczinger offered discussion, testing and valuable suggestions. Check out Andrae's "fork":https://github.com/andrae-steiner/digital_cinema_tools and Terrence's widely used "OpenDCP":http://code.google.com/p/opendcp/, a GUI tool to build digital cinema packages from your master files.
 
 h2. 
 
 p. Getting started:
 
-@cinemaslides --help@ to learn about options and parameters.
-@cinemaslides --examples@ to see a couple of example invocations.
-@cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
+* @cinemaslides --help@ to learn about options and parameters.
+* @cinemaslides --examples@ to see a couple of example invocations.
+* @cinemaslides -m -t dcp -k 2k -a scope -b 10 -x crossfade,1,5 -j openjpeg image1 image2 image3 ...@ displays a montage summary to check resizes and goes on to create a 2K Scope DCP with 10 seconds black leader/tail and crossfades for 1 second between all 5 second slides.
+* See "How to use Digital Cinema Tools":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools for more and [[cinemaslides usage]] for even more.
 
 h2. 
 
