@@ -3,6 +3,7 @@
 * "Digital Cinema Specification Documents":#dc-spec-docs
 ** "Where can I get the SMPTE D-Cinema specification documents?":#smpte-where
 ** "Where can I get the Interop DCP specification documents?":#interop-where
+** "Which are the relevant SMPTE D-Cinema documents?":#smpte-which
 * "AssetMap, PackingList, CompositionPlaylist":#am-pkl-cpl
 ** "What is an asset?":#asset
 ** "What is an Assetmap?":#assetmap
@@ -28,6 +29,77 @@ h3. Where can I get the Interop DCP specification documents?
 p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to contact the current gatekeeper ("mkpe.com":http://mkpe.com/contact/) who will forward your request to the ftp.digicine.com maintainers.
 
 p. In other words: Interop DCP is a standard everyone is using but is not actually published. Readers are invited to draw their conclusions.
+
+<a name="smpte-which"/>
+
+h3. Which are the relevant SMPTE D-Cinema documents?
+
+h4. Production:
+
+* *ST 428-1-2006* D-Cinema Distribution Master -- Image Characteristics
+* *ST 428-2-2006* D-Cinema Distribution Master -- Audio Characteristics
+* *ST 428-11-2009* Additional Frame Rates for D-Cinema
+* *ST 428-21-2011* Archive Frame Rates for D-Cinema
+
+h4. Post Production:
+
+* *ST 428-1-2006* D-Cinema Distribution Master -- Image Characteristics
+* *ST 428-2-2006* D-Cinema Distribution Master -- Audio Characteristics
+* *ST 428-3-2006* D-Cinema Distribution Master -- Audio Channel Mapping and Channel Labeling
+* *RP 428-4-2010* D-Cinema Distribution Master -- Audio File Format and Delivery Constraints
+* *RP 428-5-2010* D-Cinema Distribution Master -- Mapping of Images into Constrained Tag Image File
+* *ST 428-7-2010* D-Cinema Distribution Master -- Subtitle
+* *ST 428-10-2008* D-Cinema Distribution Master -- Closed Caption and Closed Subtitle
+* *EG 432-2-2006* Digital Source Processing -- D-Cinema Low Frequency Effects (LFE) Channel Audio Characteristics
+
+h4. Distribution Package (DCP):
+
+* *ST 429-2-2009*  D-Cinema Packaging -- DCP Operational Constraints
+* *ST 429-13-2009* D-Cinema Packaging -- DCP Operational Constraints for Additional Frame Rates
+* *ST 429-3-2007*  D-Cinema Packaging -- Sound and Picture Track File
+* *ST 429-10-2008* D-Cinema Packaging -- Stereoscopic Picture Track File
+* *ST 429-5-2009*  D-Cinema Packaging -- Timed Text Track File
+* *ST 429-12-2008* D-Cinema Packaging -- Caption and Closed Subtitle
+* *ST 429-4-2006*  D-Cinema Packaging -- MXF JPEG 2000 Application
+* *ST 429-6-2006*  D-Cinema Packaging -- MXF Track File Essence Encryption
+* *ST 429-7-2006*  D-Cinema Packaging -- Composition Playlist
+* *ST 429-8-2007*  D-Cinema Packaging -- Packing List
+* *ST 429-9-2007*  D-Cinema Packaging -- Asset Mapping and File Segmentation
+
+h4. Security:
+
+* *ST 430-2-2006* D-Cinema Operations -- Digital Certificate
+* *ST 430-3-2008* D-Cinema Operations -- Generic Extra-Theater Message Format
+* *ST 430-1-2006* D-Cinema Operations -- Key Delivery Message
+* *ST 430-4-2008* D-Cinema Operations -- Log Record Format Specification
+* *ST 430-5-2008* D-Cinema Operations -- Security Log Event Class and Constraints
+* *ST 430-6-2010* D-Cinema Operations -- Auditorium Security Messages for Intra-Theater Communications
+* *ST 430-7-2008* D-Cinema Operations -- Facility List Message
+
+h4. Projection:
+
+* *ST 431-1-2006* D-Cinema Quality -- Screen Luminance Level, Chromaticity and Uniformity
+* *RP 431-2-2007* D-Cinema Quality -- Reference Projector and Environment
+* *RP 428-6-2009* D-Cinema Distribution Master -- Digital Leader
+
+h4. Exhibition:
+
+* *ST 430-6-2010* D-Cinema Operations -- Auditorium Security Messages for Intra-Theater Communications
+* *ST 430-10-2010* D-Cinema Operations -- Auxiliary Content Synchronization Protocol
+* *ST 430-11-2010* D-Cinema Operations -- Auxiliary Resource Presentation List
+
+h4. Reference:
+
+* *ST 431-1-2006* D-Cinema Quality -- Screen Luminance Level, Chromaticity and Uniformity
+* *RP 431-2-2007* D-Cinema Quality -- Reference Projector and Environment
+* *EG 432-1-2010* Digital Source Processing -- Color Processing for D-Cinema
+* *ST 428-1-2006* D-Cinema Distribution Master -- Image Characteristics
+* *ST 428-2-2006* D-Cinema Distribution Master -- Audio Characteristics
+* *ST 433-2008* D-Cinema -- XML Data Types
+* *ST 428-9-2008* D-Cinema Distribution Master -- Image Pixel Structure Level 3 - Serial Digital Interface Signal Formatting
+* *ST 428-19-2010* D-Cinema Distribution Master -- Additional Frame Rates Level AFR2 and Level AFR4 - Serial Digital Interface Signal Formatting
+* *RDD 20-2010* Cinelink 2 Specification
+* *RP 428-6-2009* D-Cinema Distribution Master -- Digital Leader
 
 p. "FAQ Contents":#toc
 
