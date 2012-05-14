@@ -12,7 +12,7 @@ p. Technically Cinemaslides is a ruby script acting as glue and organizer betwee
 
 p. Cinemaslides checks for and tells you about missing tools. It stores assets (frames that were cpu-expensive to create) in a depot and picks them up when they're eventually needed again. Instead of copying files it links to files whenever it makes sense.
 
-p. Apart from expressing my affection for slideshows Cinemaslides also serves as some sort of testbed for "dietrich":https://github.com/wolfgangw/dietrich/wiki
+p. Apart from expressing my affection for slideshows Cinemaslides also serves as some sort of testbed for "dietrich":https://github.com/wolfgangw/dietrich/wiki.
 
 p. The dark testbed side of it allows to generate a _CompositionMetadataAsset_ (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc6-Composition-Metadata-Guidelines.pdf) and a _Theater Key Retrieval_ item (see ISDCF's "draft":http://isdcf.com/papers/ISDCF-Doc8-TheaterKeyRetrieval-TKR-v0.2.pdf). Bleeding edge :)
 
