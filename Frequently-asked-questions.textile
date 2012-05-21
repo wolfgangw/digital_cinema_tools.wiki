@@ -4,7 +4,8 @@
 ** "Where can I get the SMPTE D-Cinema specification documents?":#smpte-where
 ** "Where can I get the Interop DCP specification documents?":#interop-where
 ** "Which are the relevant SMPTE D-Cinema documents?":#smpte-which
-* "AssetMap, PackingList, CompositionPlaylist":#am-pkl-cpl
+* "DCP, AssetMap, PackingList, CompositionPlaylist":#dcp-am-pkl-cpl
+** "What is a DCP? What is a Digital Cinema Package?":#dcp
 ** "What is an asset?":#asset
 ** "What is an Assetmap?":#assetmap
 * "Color and gamma":#color
@@ -103,9 +104,15 @@ h4. Reference:
 
 p. "FAQ Contents":#toc
 
-<a name="am-pkl-cpl"/>
+<a name="dcp-am-pkl-cpl"/>
 
-h2. AssetMap, PackingList, CompositionPlaylist
+h2. DCP, AssetMap, PackingList, CompositionPlaylist
+
+<a name="dcp"/>
+
+h3. What is a DCP? What is a Digital Cinema Package?
+
+[tbw]
 
 <a name="asset"/>
 
