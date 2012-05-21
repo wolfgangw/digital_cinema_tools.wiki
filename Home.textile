@@ -1,5 +1,3 @@
-p. [@2012 Apr 6@ Inadvertently kicked all Watchers, sorry]
-
 h4. Hi and welcome.
 
 p. Here you'll find a growing collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[links]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring.
