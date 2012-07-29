@@ -17,7 +17,8 @@ Feedback, corrections, insights, code, as usual, very welcomed and much apprecia
 Wolfgang Woehl
 
 | Server model | Versions | Ingest encrypted DCP | Ingest KDM | Playback encrypted DCP| Variants & Notes | Tester |
-| Dolby DSS 200 | 4.3.5 (6), SMS 4.3.3.7-d | OK | OK | OK | ds [2] | Olivier Perrière "FreeDCP.net":http://www.freedcp.net |
+| Doremi DCP-2K4 | 21.2 k, 2.2.5-0, SM 2.0.8-0 | OK | OK | OK | ds [2] | Olivier Perrière "FreeDCP.net":http://www.freedcp.net |
+| Dolby DSS 200 | 4.3.5 (6), SMS 4.3.3.7-d | OK | OK | OK | ds | Olivier Perrière "FreeDCP.net":http://www.freedcp.net |
 | Fraunhofer easyDCP Creator+ | 2.0.0 (Mac) | OK | OK | OK | mt1, ds | Joen Carlstedt "Svensk Medietext":http://www.medietext.se/html/engelska2010.html |
 | Fraunhofer easyDCP Player+ | 1.8.0 (Mac) | OK | OK | OK | mt1, ds | Joen Carlstedt "Svensk Medietext":http://www.medietext.se/html/engelska2010.html |
 | ROPA CS 2 | CS-008-009-0112 | OK | OK | OK | t1, mt1, da, ds | Andrä Steiner, "github.com/andrae-steiner":https://github.com/andrae-steiner |
