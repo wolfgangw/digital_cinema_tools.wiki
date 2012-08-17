@@ -9,6 +9,7 @@ h2. Featured
 * Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
 * Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
 * "Understanding gamma correction":http://www.cambridgeincolour.com/tutorials/gamma-correction.htm
+* Bernd Porr's excellent article about "Creating a DCP with OpenDCP":http://berndporr.blogspot.co.uk/2012/07/creating-dcp-with-opendcp.html
 
 h2. Digital Cinema
 
