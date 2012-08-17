@@ -6,7 +6,7 @@ p. See "Digital Cinema Tools Distribution":https://github.com/wolfgangw/digital_
 
 p. Please consider contributing to [[Testing encrypted DCPs and KDMs]].
 
-p. Read [[Mystery Meat]] to learn where the beef is. [[Frequently asked questions]] lists a number of issues that seem to come up again and again. [[DC Auth Blog]] is my notebook about digital signature, essence encryption and KDM generation, mostly. Couple of useful things in there. [[Digital Cinema Authentication]] is a gritty, bare-faced collection of technical notes, all about certificates used in Digital Cinema, Key Delivery Messages, server tests etc. Also feel free to check out progress reports about "Dietrich":https://github.com/wolfgangw/dietrich/wiki, a digital cinema authoring tools suite.
+p. Read [[Mystery Meat]] to learn where the beef is. [[Frequently asked questions]] lists a number of issues that seem to come up again and again. See [[Links]] for some excellent articles related to digital cinema. [[DC Auth Blog]] is my notebook about digital signature, essence encryption and KDM generation, mostly. Couple of useful things in there. [[Digital Cinema Authentication]] is a gritty, bare-faced collection of technical notes, all about certificates used in Digital Cinema, Key Delivery Messages, server tests etc. Also feel free to check out progress reports about "Dietrich":https://github.com/wolfgangw/dietrich/wiki, a digital cinema authoring tools suite.
 
 p. If you find errors or would like to contribute please "get in touch":http://github.com/wolfgangw.
 
