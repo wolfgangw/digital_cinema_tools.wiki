@@ -141,7 +141,7 @@ An AssetMap maps files to numbers. Numbers are used extensively in digital cinem
 
 This snippet says _The asset with the number @483c3e49-837d-42af-bf9b-887282966963@ is found at the file location @some_mxf_file.mxf@_
 
-When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: A number pointing at a file.
+When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: Numbers pointing at files.
 
 Every time a playback system needs something for playback it will search the internal dictionary for the required number. The dictionary will know where to find the asset with that number. 
 
