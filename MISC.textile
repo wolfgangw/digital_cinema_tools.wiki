@@ -1,11 +1,11 @@
-* Installing Nokogiri from "current git":https://github.com/tenderlove/nokogiri:
+* Installing Nokogiri from "current git":https://github.com/sparklemotion/nokogiri:
 ```bash
-git clone git://github.com/tenderlove/nokogiri.git
+git clone git://github.com/sparklemotion/nokogiri.git
 cd nokogiri
 gem install hoe rake-compiler racc rexical minitest # install dev dependencies
 gem install rake -v=0.9.2 # upgrade rake to > 0.9.1
 rake # build nokogiri
-rake install_gem
+rake install_gem && sleep 10 # wait for dangling build threads
 ```
 See [[DC Auth Blog]] (Jan 11 2012 C14N) for what the hassle is all about.
 And, while we're at it: Use "rbenv":https://github.com/sstephenson/rbenv to control your ruby installation. That part of your life will become a lot easier.
