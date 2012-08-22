@@ -5,6 +5,7 @@
 ** "Where can I get the Interop DCP specification documents?":#interop-where
 ** "Which are the relevant SMPTE D-Cinema documents?":#smpte-which
 * "DCP, AssetMap, PackingList, CompositionPlaylist":#dcp-am-pkl-cpl
+** "Our Interop DCPs are working just fine. Why should we switch to SMPTE DCP again?":#transition-interop-smpte
 ** "What is a DCP? What is a Digital Cinema Package?":#dcp
 ** "What is an asset?":#asset
 ** "What is an Assetmap?":#assetmap
@@ -108,6 +109,30 @@ p. "FAQ Contents":#toc
 
 h2. DCP, AssetMap, PackingList, CompositionPlaylist
 
+<a name="transition-interop-smpte"/>
+
+h3. Our Interop DCPs are working just fine. Why should we switch to SMPTE DCP again?
+
+2012 here. If you are still generating Interop DCP today, thinking _I'm not going to fix what ain't broken_: Please consider transforming your workflow towards SMPTE DCP. If only for the benefit of selling a future-proof product to your clients. Use Interop DCP as a fall-back, a last resort to target legacy systems (which will go away in the foreseeable future).
+
+Here are your and your clients' benefits for using SMPTE DCP: 
+
+* Vastly improved security (ContentAuthenticator)
+* Non-broken and non-brittle subtitle and caption tracks
+* 3D subtitles (eventually)
+* Wider range of framerates
+* Composition metadata (probably no vendor will implement this server-side for Interop)
+
+If security matters at all for the content you are handling for your clients that first bullet point alone should be enough to transition towards SMPTE DCP as soon as possible:
+
+Be aware that Interop systems have no standardized way to enforce valid signature of a composition's XML from a KDM's _point of view_. So you can simply remove a composition's signature, modify the composition and still playback with the KDM which, in turn, was issued for a specific signed composition.
+
+Ask your clients if they are up for that. It's like asking Fox whether they would be okay with you screening a self-made condensed version of _Avatar_. With SMPTE DCP, in combination with a specific KDM formulation, this scenario is impossible. 
+
+Also: The vendors of DCI systems need the pressure from authoring and exhibition to iron out bugs and quirks in their SMPTE implementations. Compliance certification goes a long way towards that. But the actual systems in the field need proper feedback from all of us.
+
+All that to the benefit of the initial vision of digital cinema: To provide a common platform for films to play anywhere in the world, be it in Anchorage or in Zhengzhou. Interop DCP won't help much more towards that goal.
+
 <a name="dcp"/>
 
 h3. What is a DCP? What is a Digital Cinema Package?
@@ -200,4 +225,3 @@ p. When creating an encrypted DCP with Fraunhofer's "easyDCP Creator+":http://ww
 p. The format is used exclusively by Fraunhofer's apps.
 
 p. "FAQ Contents":#toc
-
