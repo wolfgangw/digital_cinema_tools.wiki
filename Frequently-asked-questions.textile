@@ -180,7 +180,7 @@ h2. Color and gamma
 
 h3. When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong
 
-p. ...
+[tbw]
 
 p. "FAQ Contents":#toc
 
