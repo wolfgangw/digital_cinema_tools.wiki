@@ -10,8 +10,9 @@
 ** "What is an asset?":#asset
 ** "What is an Assetmap?":#assetmap
 * "Color and gamma":#color
-** "When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong":#xyz
+** [tbw] "When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong":#xyz
 * "Encryption, certificates and key delivery messages (KDMs)":#crypt
+** "What is a KDM?":#kdm
 ** "What is a dcpdig file?":#dcpdig
 
 <a name="dc-spec-docs"/>
@@ -188,11 +189,21 @@ p. "FAQ Contents":#toc
 
 h2. Encryption, certificates and key delivery messages (KDMs)
 
+<a name="kdm"/>
+
+h3. What is a KDM?
+
+_KDM_ is an acronym for _Key Delivery Message_ and it does pretty much exactly that: Deliver 1 or more content keys to a target device. The content keys delivered will be referenced by a specific "composition":#cpl. In addition it tells target devices about the validity range for the delivered content keys. Meaning from when to when devices are allowed to use those content keys.
+
+KDMs are required to be digitally signed.
+
+A KDM is often referred to as the _key_ for a certain "composition":#cpl. While true in the general sense technically that model is not quite on the money.
+
 <a name="dcpdig"/>
 
 h3. What is a dcpdig file?
 
-p. When creating an encrypted DCP with Fraunhofer's "easyDCP Creator+":http://www.easy-dcp.de/product.php?id=15 the app will store plaintext content keys and key IDs in a _DCP digest_ or _dcpdig_. These files are XML and look like this:
+p. When creating an encrypted DCP with Fraunhofer's "easyDCP Creator+":http://www.easy-dcp.de/product.php?id=15 the app will store plaintext content keys (sic) and key IDs in a _DCP digest_ or _dcpdig_. These files are XML and look like this:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
