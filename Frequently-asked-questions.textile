@@ -4,26 +4,33 @@
 ** "Where can I get the SMPTE D-Cinema specification documents?":#smpte-where
 ** "Where can I get the Interop DCP specification documents?":#interop-where
 ** "Which are the relevant SMPTE D-Cinema documents?":#smpte-which
-* "DCP, AssetMap, PackingList, CompositionPlaylist":#dcp-am-pkl-cpl
-** "Our Interop DCPs are working just fine. Why should we switch to SMPTE DCP again?":#transition-interop-smpte
+
+* "DCP, CompositionPlaylist, AssetMap, PackingList":#dcp-am-pkl-cpl
 ** "What is a DCP? What is a Digital Cinema Package?":#dcp
+** "What is a composition? What is a CPL? What is a CompositionPlaylist?":#cpl
 ** "What is an asset?":#asset
 ** "What is an Assetmap?":#assetmap
+** "Our Interop DCPs are working just fine. Why should we switch to SMPTE DCP again?":#transition-interop-smpte
+
 * "Color and gamma":#color
 ** [tbw] "When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong":#xyz
+
 * "Encryption, certificates and key delivery messages (KDMs)":#crypt
 ** "What is a KDM?":#kdm
 ** "What is a dcpdig file?":#dcpdig
 
+
 <a name="dc-spec-docs"/>
 
 h2. Digital Cinema Specification Documents
+
 
 <a name="smpte-where"/>
 
 h3. Where can I get the SMPTE D-Cinema specification documents?
 
 p. Standards documents are "sold by SMPTE":http://www.smpte.org/standards/subscriptions. Required reading if you want to do anything beyond using available authoring apps.
+
 
 <a name="interop-where">
 
@@ -32,6 +39,7 @@ h3. Where can I get the Interop DCP specification documents?
 p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to contact the current gatekeeper ("mkpe.com":http://mkpe.com/contact/) who will forward your request to the ftp.digicine.com maintainers.
 
 p. In other words: Interop DCP is a standard everyone is using but is not actually published. Readers are invited to draw their conclusions.
+
 
 <a name="smpte-which"/>
 
@@ -106,9 +114,62 @@ h4. Reference:
 
 p. "FAQ Contents":#toc
 
+
 <a name="dcp-am-pkl-cpl"/>
 
 h2. DCP, AssetMap, PackingList, CompositionPlaylist
+
+
+<a name="dcp"/>
+
+h3. What is a DCP? What is a Digital Cinema Package?
+
+A Digital Cinema Package (DCP) is a collection of "assets":#asset, listed in a PackingList document, supported by an "AssetMap":#assetmap document.
+
+Consider how this definition does not explicitly mention _CPL_ or _Composition_ or _Audio trackfile_. The reason is: A DCP does not have to carry a _CPL_, it does not have to carry image or audio essence either. It can, of course, and in most cases it will.
+
+
+<a name="cpl"/>
+
+h3. What is a composition? What is a CPL? What is a CompositionPlaylist
+
+In Digital Cinema a composition (or _CompositionPlaylist_) is a timeline consisting of at least one _Reel_ which in turn references the required "assets":#asset for content playback. Usually a _Reel_ will reference _MainPicture_ and _MainSound_ elements, at least. There can be elements for subtitles and closed captions as well.
+
+Another way to think of it: A composition defines precisely what will be seen and heard in the theatre.
+
+Compositions can define non-zero entry points for "assets":#asset, for example in order to skip leader footage etc.
+
+
+<a name="asset"/>
+
+h3. What is an asset?
+
+Anything a Digital Cinema composition will reference for playback is an asset: Pictures, audio, timed text. In addition PackingList documents, which list the content of a "Digital Cinema Package":#dcp, are assets as well. In Digital Cinema context an asset is identified exclusively by a unique number.
+
+
+<a name="assetmap"/>
+
+h3. What is an Assetmap?
+
+An AssetMap maps files to numbers. Numbers are used extensively in digital cinema packages to identify things. Everything (picture, video and audio files, subtitle files, compositions etc.) has a unique number. Here's a snippet from an actual AssetMap:
+
+```xml
+<Asset>
+  <Id>urn:uuid:483c3e49-837d-42af-bf9b-887282966963</Id>
+  <ChunkList>
+    <Chunk>
+      <Path>some_mxf_file.mxf</Path>
+    </Chunk>
+  </ChunkList>
+</Asset>
+```
+
+This snippet says _The asset with the number @483c3e49-837d-42af-bf9b-887282966963@ is found at the file location @some_mxf_file.mxf@_
+
+When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: Numbers pointing at files.
+
+Every time a playback system needs something for playback it will search the internal dictionary for the required number. The dictionary will know where to find the asset with that number. 
+
 
 <a name="transition-interop-smpte"/>
 
@@ -134,48 +195,14 @@ Also: The vendors of DCI systems need the pressure from authoring and exhibition
 
 All that to the benefit of the initial vision of digital cinema: To provide a common platform for films to play anywhere in the world, be it in Anchorage or in Zhengzhou. Interop DCP won't help much more towards that goal.
 
-<a name="dcp"/>
-
-h3. What is a DCP? What is a Digital Cinema Package?
-
-A Digital Cinema Package (DCP) is a collection of "assets":#asset, listed in a PackingList document, supported by an "AssetMap":#assetmap document.
-
-Consider how this definition does not explicitly mention _CPL_ or _Composition_ or _Audio trackfile_. The reason is: A DCP does not have to carry a _CPL_, it does not have to carry image or audio essence either. It can, of course, and in most cases it will.
-
-<a name="asset"/>
-
-h3. What is an asset?
-
-Anything a Digital Cinema composition will reference for playback is an asset: Pictures, audio, timed text. In addition PackingList documents, which list the content of a "Digital Cinema Package":#dcp, are assets as well. In Digital Cinema context an asset is identified exclusively by a unique number.
-
-<a name="assetmap"/>
-
-h3. What is an Assetmap?
-
-An AssetMap maps files to numbers. Numbers are used extensively in digital cinema packages to identify things. Everything (picture, video and audio files, subtitle files, compositions etc.) has a unique number. Here's a snippet from an actual AssetMap:
-
-```xml
-<Asset>
-  <Id>urn:uuid:483c3e49-837d-42af-bf9b-887282966963</Id>
-  <ChunkList>
-    <Chunk>
-      <Path>some_mxf_file.mxf</Path>
-    </Chunk>
-  </ChunkList>
-</Asset>
-```
-
-This snippet says _The asset with the number @483c3e49-837d-42af-bf9b-887282966963@ is found at the file location @some_mxf_file.mxf@_
-
-When ingesting a digital cinema package these number/file pairs will be added to an internal dictionary which keeps track of all the numbers and files. How a server does that varies. But the mechanism will reproduce the essential property of the AssetMap: Numbers pointing at files.
-
-Every time a playback system needs something for playback it will search the internal dictionary for the required number. The dictionary will know where to find the asset with that number. 
 
 p. "FAQ Contents":#toc
+
 
 <a name="color"/>
 
 h2. Color and gamma
+
 
 <a name="xyz"/>
 
@@ -185,9 +212,11 @@ h3. When I look at my digital cinema compliant JPEG2000 files the colors look st
 
 p. "FAQ Contents":#toc
 
+
 <a name="crypt"/>
 
 h2. Encryption, certificates and key delivery messages (KDMs)
+
 
 <a name="kdm"/>
 
@@ -198,6 +227,7 @@ _KDM_ is an acronym for _Key Delivery Message_ and it does pretty much exactly t
 KDMs are required to be digitally signed.
 
 A KDM is often referred to as the _key_ for a certain "composition":#cpl. While true in the general sense technically that model is not quite on the money.
+
 
 <a name="dcpdig"/>
 
