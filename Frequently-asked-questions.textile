@@ -133,7 +133,7 @@ Consider how this definition does not explicitly mention _CPL_ or _Composition_ 
 
 h3. What is a composition? What is a CPL? What is a CompositionPlaylist
 
-In Digital Cinema a composition (or _CompositionPlaylist_) is a timeline consisting of at least one _Reel_ which in turn references the required "assets":#asset for content playback. Usually a _Reel_ will reference _MainPicture_ and _MainSound_ elements, at least. There can be elements for subtitles closed captions and markers as well.
+In Digital Cinema a composition (or _CompositionPlaylist_) is a timeline consisting of at least one _Reel_ which in turn references the required "assets":#asset for content playback. Usually a _Reel_ will reference _MainPicture_ and _MainSound_ elements, at least. There can be elements for subtitles, closed captions and markers as well.
 
 Another way to think of it: A composition defines precisely what will be seen and heard in the theatre. Much like the timeline of an editing application would define what's to be seen and heard on the monitor in master playout.
 
