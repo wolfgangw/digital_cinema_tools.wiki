@@ -1,3 +1,5 @@
+@2012 Sep 9@ "Bluray version":https://github.com/downloads/wolfgangw/digital_cinema_tools/SYNC-TEST_TST_F_20_2K_IND_20120317_DCP_OV.udf of "Jussi Siponen's BBC-inspired sync test":http://dl.dropbox.com/u/12106363/SYNC-TEST_TST_F_20_2K_IND_20120317_DCP_OV.zip (See "discussion":http://www.film-tech.com/cgi-bin/ubb/f16/t001037/p1.html)
+
 @2012 Apr 10@ Easy-to-use "Setup":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup script to install everything required (batteries included) to run [[Cinemaslides]], "dcp_inspect":https://github.com/wolfgangw/backports#readme and "a bunch of other useful tools":https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption related to digital cinema. Enjoy.
 
 @2012 Mar 21@ See "t_to_xyY.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/t_to_xyY.rb for a tiny script to compute xyY from temperature.
