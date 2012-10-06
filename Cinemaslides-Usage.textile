@@ -61,6 +61,8 @@ Because making a DCP is quite CPU-expensive [[Cinemaslides]] offers previews, wh
 
 * Slideshow previews which will play back the actual slideshow. Use @--type preview@ for half size and @--type fullpreview@ for full size. There's a catch: Previews (as of v0.2010.10.05) are hardcoded to use 8bpc renders. This means with previews you can't fully judge image quality, given your source material has exceeding tonality.
 
+Note that once an image has been rendered for preview it will be picked up from the asset depot when experimenting with different combinations of images, durations etc. This speeds up the process substantially.
+
 h2. The asset depot
 
 The high quality level offered by digital cinema carries a price tag: Material needs to be color-transformed and compressed and encoded to a JPEG 2000 codestream. [[Cinemaslides]] pushes the price even higher by rendering fades and crossfades. CPU-wise these are rather expensive operations. For any given material you want to do this __once and once only__.
