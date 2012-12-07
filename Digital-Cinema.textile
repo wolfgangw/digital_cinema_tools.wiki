@@ -4,11 +4,9 @@ p. It's a platform (Like 35 mm film is a platform): Fully spec'd and standardize
 
 p. One of the key features of a platform is: Everyone knows how to use it and it works the same everywhere. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage.
 
-p. Another aspect of the platform is its quality level. A digital cinema projection will give you back every detail you've come to cherish (and paid good money for) in post: 4:4:4, 12bpc, 250Mbps, 5.1, 6.1 or 7.1 audio.
+p. Another aspect of the platform is its quality level. A digital cinema projection will give you back the detail and fidelity you've been creating in acquisition and post: 4:4:4, 12bpc, upto 250Mbps, 5.1, 6.1 or 7.1 uncompressed audio.
 
-p. By the way, __Avatar__ ran on ~26.000 screens worldwide. 8000 of those were Digital Cinema screens (7.382 digital 3D, 553 digital 2D). Digital Cinema will replace film projection within the decade.
-
-p. Update Dec 2011: According to ISDCF Meeting Notes there are 58200 digital screens in 13700 locations worldwide (33000 3D)
+p. Update Dec 2011: According to ISDCF Meeting Notes there are 58200 digital screens in 13700 locations worldwide (33000 3D).
 
 h2. What's the benefit?
 
@@ -16,13 +14,13 @@ h2. What's the benefit?
 
 * A digital cinema projector can be color-corrected. Which means authors -- for the first time in film history -- can actually get their graded colors back from theatre's screens. With 35mm projectors you could correct color shifts introduced by the Xenon lamp, the mirror and the heat shield as well. But it's not practical, hence not done. Ever saw a black and white feature on a changeover setup? Every reel change means a jump in color temperature. With digital cinema projectors color calibration and correction is built-in.
 
-* Pristine image quality from opening night until the end of time. No more mutilated prints. What some projectionists do to film prints goes well beyond a motion picture engineer's worst nightmares: Prints with perfect changeover cues get the _big X scratch_ treatment -- not once, but many times. Up to entire scenes go missing at reel boundaries. Show up again in random places -- if you're lucky. Headers and tails get mixed up. Tail 3 ends up as header 4. Emulsion gets licked to see whether it's, well, the emulsion side (sic). Prints are dragged through projectors that haven't been taken proper care of, ever. All in all: It's nothing short of a miracle we have _any_  film history artefacts left.[1] Digital cinema ends this.
+* Pristine image quality from opening night until the end of time. No more mutilated prints. What some projectionists do to film prints goes well beyond a motion picture engineer's worst nightmares: Prints with perfect changeover cues get the _big X scratch_ treatment -- not once, but many times. Up to entire scenes go missing at reel boundaries. Show up again in random places -- if you're lucky. Headers and tails get mixed up. Emulsion gets _licked_ to see whether it's, well, the emulsion side (sic). Prints are dragged through projectors that haven't been taken proper care of, ever. All in all: It's nothing short of a miracle we have _any_  film history artefacts left.[1] Digital cinema ends this.
 
 * 3D presentation is a built-in capability. Much unlike tedious 35mm dual projector setups with all their inherent problems.
 
 * Digital cinema offers strong content protection which in turn allows for easy distribution.[2] As opposed to film prints which are being accompanied by armed security personnel (to press screenings and opening nights).
 
-* With digital cinema it's inherently easy and cheap to reach the big screen with no/low/modest budget productions. Current quotes from post facilities and labs offering digital cinema services might suggest the opposite. But this will change, you can bet on that.
+* With digital cinema it's inherently easy and cheap to reach the big screen with no/low/modest budget productions. Current quotes from post facilities and labs offering digital cinema services might suggest the opposite. But this will change.
 
 h2. How does it work?
 
