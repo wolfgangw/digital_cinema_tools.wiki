@@ -4,6 +4,7 @@
 ** "Where can I get the SMPTE D-Cinema specification documents?":#smpte-where
 ** "Where can I get the Interop DCP specification documents?":#interop-where
 ** "Which are the relevant SMPTE D-Cinema documents?":#smpte-which
+** "Where can I get the CineCanvas specification document?":#cinecanvas-where
 
 * "DCP, CompositionPlaylist, AssetMap, PackingList":#dcp-am-pkl-cpl
 ** "What is a DCP? What is a Digital Cinema Package?":#dcp
@@ -113,6 +114,13 @@ h4. Reference:
 * *RP 428-6-2009* D-Cinema Distribution Master -- Digital Leader
 
 p. "FAQ Contents":#toc
+
+
+<a name="cinecanvas-where"/>
+
+h3. Where can I get the CineCanvas specification document?
+
+See Texas Instruments' "DLP Cinema Technical Documents":http://www.dlp.com/cinema/technical-docs/default.aspx for "The CineCanvas Specification - Rev C (pdf)":http://www.dlp.com/downloads/pdf_dlp_cinema_CineCanvas_Rev_C.pdf. This document describes the XML file format used by the DLP Cinema Subtitling Process which in turn is used in Interop DCP.
 
 
 <a name="dcp-am-pkl-cpl"/>
