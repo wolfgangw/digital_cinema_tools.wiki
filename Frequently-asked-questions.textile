@@ -116,14 +116,14 @@ h4. Reference:
 * *RDD 20-2010* Cinelink 2 Specification
 * *RP 428-6-2009* D-Cinema Distribution Master -- Digital Leader
 
-p. "FAQ Contents":#toc
-
 
 <a name="cinecanvas-where"/>
 
 h3. Where can I get the CineCanvas specification document?
 
 See Texas Instruments' "DLP Cinema Technical Documents":http://www.dlp.com/cinema/technical-docs/default.aspx for "The CineCanvas Specification - Rev C":http://www.dlp.com/downloads/pdf_dlp_cinema_CineCanvas_Rev_C.pdf (pdf). This document describes the XML file format used by the DLP Cinema Subtitling Process which in turn is used in Interop DCP.
+
+p. "FAQ Contents":#toc
 
 
 <a name="dcp-am-pkl-cpl"/>
