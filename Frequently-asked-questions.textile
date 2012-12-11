@@ -20,6 +20,9 @@
 ** "What is a KDM?":#kdm
 ** "What is a dcpdig file?":#dcpdig
 
+* "Subtitles":#subtitles
+** "Where can I get TI's font compressor utility?":#font-compressor
+
 
 <a name="dc-spec-docs"/>
 
@@ -120,7 +123,7 @@ p. "FAQ Contents":#toc
 
 h3. Where can I get the CineCanvas specification document?
 
-See Texas Instruments' "DLP Cinema Technical Documents":http://www.dlp.com/cinema/technical-docs/default.aspx for "The CineCanvas Specification - Rev C (pdf)":http://www.dlp.com/downloads/pdf_dlp_cinema_CineCanvas_Rev_C.pdf. This document describes the XML file format used by the DLP Cinema Subtitling Process which in turn is used in Interop DCP.
+See Texas Instruments' "DLP Cinema Technical Documents":http://www.dlp.com/cinema/technical-docs/default.aspx for "The CineCanvas Specification - Rev C":http://www.dlp.com/downloads/pdf_dlp_cinema_CineCanvas_Rev_C.pdf (pdf). This document describes the XML file format used by the DLP Cinema Subtitling Process which in turn is used in Interop DCP.
 
 
 <a name="dcp-am-pkl-cpl"/>
@@ -272,5 +275,18 @@ p. When creating an encrypted DCP with Fraunhofer's "easyDCP Creator+":http://ww
 ```
 
 p. The format is used exclusively by Fraunhofer's apps.
+
+p. "FAQ Contents":#toc
+
+
+<a name="subtitles"/>
+
+h2. Subtitles
+
+<a name="font-compressor"/>
+
+h3. Where can I get TI's font compressor utility?
+
+See Texas Instruments' "DLP Cinema Technical Documents":http://www.dlp.com/cinema/technical-docs/default.aspx for "Font Compressor Utility":http://www.dlp.com/downloads/zip_dlp_cinema_font_compressor_install.zip (zip).
 
 p. "FAQ Contents":#toc
