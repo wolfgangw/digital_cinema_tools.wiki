@@ -13,6 +13,7 @@ h2. Featured
 
 h2. Digital Cinema
 
+* FIAF's "Digital Cinema Technologies from the Archive's Perspective":http://www.fiafnet.org/~fiafnet/commissions/TC%20docs/Nowak%20-%20Digital%20Cinema%20Technologies%20v2%200%20FIAF-TC_final%20V1%201.pdf by Arne Nowak is a great primer on the concepts and technologies used in digital cinema
 * "ISDCF Recommendation -- SMPTE DCP and Interop Requirements":http://mkpe.com/digital_cinema/isdcf/transition/2010-12-23%20SMPTE%20DCP%20and%20Interop%20Requirements.pdf
 * "Inter-Society Digital Cinema Forum (ISDCF) -- Collection of documents":http://www.mkpe.com/digital_cinema/isdcf/
 * Here's a depressing one: Michael Karagosian lays it all out in his april 2002 NAB presentation "Content Packaging for Digital Cinema":http://mkpe.com/publications/d-cinema/misc/Tutorial-Content_Packaging_for_Digital_Cinema_NAB_2002.pdf. We are moving glacially slow.
