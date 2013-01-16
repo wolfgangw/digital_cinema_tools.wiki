@@ -186,7 +186,7 @@ Every time a playback system needs something for playback it will search the int
 
 h3. Our Interop DCPs are working just fine. Why should we switch to SMPTE DCP again?
 
-2012 here. If you are still generating Interop DCP today, thinking _I'm not going to fix what ain't broken_: Please consider transforming your workflow towards SMPTE DCP. If only for the benefit of selling a future-proof product to your clients. Use Interop DCP as a fall-back, a last resort to target legacy systems (which will go away in the foreseeable future).
+2013 here. If you are still generating Interop DCP today, thinking _I'm not going to fix what ain't broken_: Please consider transforming your workflow towards SMPTE DCP. If only for the benefit of selling a future-proof product to your clients. Use Interop DCP as a fall-back, a last resort to target legacy systems (which will go away in the foreseeable future).
 
 Here are your and your clients' benefits for using SMPTE DCP: 
 
