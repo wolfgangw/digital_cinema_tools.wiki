@@ -13,6 +13,9 @@
 ** "What is an Assetmap?":#assetmap
 ** "Our Interop DCPs are working just fine. Why should we switch to SMPTE DCP again?":#transition-interop-smpte
 
+* "Festivals in the age of digital":#festivals
+** "Lots of filmmakers are asking about DCP. What can I tell them?":#festivals-dcp
+
 * "Color and gamma":#color
 ** [tbw] "When I look at my digital cinema compliant JPEG2000 files the colors look strange | odd | wrong":#xyz
 
@@ -208,6 +211,17 @@ All that to the benefit of the initial vision of digital cinema: To provide a co
 
 
 p. "FAQ Contents":#toc
+
+
+<a name="festivals">
+
+h2. Festivals in the age of digital
+
+
+<a name="festivals-dcp">
+
+h3. Lots of filmmakers are asking about DCP. What can I tell them?
+
 
 
 <a name="color"/>
