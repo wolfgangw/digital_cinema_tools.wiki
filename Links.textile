@@ -1,5 +1,6 @@
 h2. Featured
 
+* The ever so formidable Charles Poynton lists misconceptions and facts about _Gamma_ in "The rehabilitation of gamma":http://www.poynton.com/PDFs/Rehabilitation_of_gamma.pdf
 * "Understanding XML Digital Signature":http://msdn.microsoft.com/en-us/library/ms996502.aspx
 * Charles Poynton's excellent "Color FAQ":http://www.poynton.com/notes/colour_and_gamma/ColorFAQ.html
 * "DMin, DMax and DRange explained right":http://photo.net/learn/drange/
