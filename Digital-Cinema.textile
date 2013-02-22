@@ -10,13 +10,13 @@ h2. What's the benefit?
 
 * A digital cinema package (DCP, digital cinema's equivalent of a distribution print) can carry a number of sound/language versions, title versions, subtitles, even different edits of the film if it's called for. It's a very flexible format.
 
-* A digital cinema projector can be color-corrected. Which means authors -- for the first time in film history -- can actually get their graded colors back from theatre's screens. With 35mm projectors you could correct color shifts introduced by the Xenon lamp, the mirror and the heat shield as well. But it's not practical, hence not done. Ever saw a black and white feature on a changeover setup? Every reel change means a jump in color temperature. With digital cinema projectors color calibration and correction is built-in.
+* A digital cinema projector can be color-corrected. Which means authors -- for the first time in film history -- can actually get their graded colors back from theatre's screens. Ever saw a black and white feature on a standard changeover setup? Every reel change means a jump in color temperature. With digital cinema projectors color calibration and correction is built-in.
 
-* Pristine image quality from opening night until the end of time. No more mutilated prints. What some projectionists do to film prints goes well beyond a motion picture engineer's worst nightmares: Prints with perfect changeover cues get the _big X scratch_ treatment -- not once, but many times. Up to entire scenes go missing at reel boundaries. Show up again in random places -- if you're lucky. Headers and tails get mixed up. Emulsion gets _licked_ to see whether it's, well, the emulsion side (sic). Prints are dragged through projectors that haven't been taken proper care of, ever. All in all: It's nothing short of a miracle we have _any_  film history artefacts left.[1] Digital cinema ends this.
+* Pristine image quality from opening night until the end of time. No more mutilated prints (What some projectionists do to film prints goes well beyond a motion picture engineer's worst nightmares. It's nothing short of a miracle we have _any_ film history artefacts left.[1]).
 
-* 3D presentation is a built-in capability. Much unlike tedious 35mm dual projector setups with all their inherent problems.
+* 3D presentation is a built-in capability.
 
-* Digital cinema offers strong content protection which in turn allows for easy distribution.[2] As opposed to film prints which are being accompanied by armed security personnel (to press screenings and opening nights).
+* Digital cinema offers strong content protection which in turn allows for easy distribution.[2] As opposed to film prints which are being accompanied by armed security personnel to press screenings and opening nights.
 
 * With digital cinema it's inherently easy and cheap to reach the big screen with no/low/modest budget productions. Current quotes from post facilities and labs offering digital cinema services might suggest the opposite. But this will change.
 
