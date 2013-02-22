@@ -1,5 +1,5 @@
-* [[Cinemaslides]], feeble attempt to recreate the magic of aunt Mimi's hilarious summer-night-shut-all-the-lights slideshow hell.
-* "dcp_inspect":https://github.com/wolfgangw/backports#readme
+* [[Cinemaslides]]
+* A tool for deep inspection and validation of digital cinema packages (DCP): "dcp_inspect":https://github.com/wolfgangw/backports#readme
 * Examine and verify signatures in DCinema documents: "signature_check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb
 * Inspect properties of X.509 certificates and detect chains: "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb
 * Extract X.509 certificates from signed DCinema documents: "x509_extract.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb
