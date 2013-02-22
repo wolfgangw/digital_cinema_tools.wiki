@@ -18,7 +18,7 @@ gs -sDEVICE=pdfwrite -dNOPAUSE -dBATCH -dSAFER -dFirstPage=2 -dLastPage=2 -sOutp
 
 * "exerb 101":http://vert.igino.us/2011/01/05/exerb-101-building-windows-executables-with-ruby/
 
-* 
+* A note wrt asdcplib (v1.7.40 iirc, test this with later versions):
 ```bash
 while true
 do
