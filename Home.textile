@@ -1,6 +1,6 @@
 h4. Hi and welcome.
 
-p. Here you'll find a growing collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[links]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring.
+p. Here you'll find a collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[links]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring.
 
 p. See "Digital Cinema Tools Distribution":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki for an easy-to-use "Setup":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup script. It will install everything required (batteries included) to use "dcp_inspect":https://github.com/wolfgangw/backports#readme, "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides and "a bunch of other useful tools":https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption related to digital cinema.
 
