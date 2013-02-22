@@ -1,4 +1,5 @@
-* Compute xyY from temperature: "t_to_xyY.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/t_to_xyY.rb
+* [[Cinemaslides]], feeble attempt to recreate the magic of aunt Mimi's hilarious summer-night-shut-all-the-lights slideshow hell.
+* "dcp_inspect":https://github.com/wolfgangw/backports#readme
 * Examine and verify signatures in DCinema documents: "signature_check.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/signature_check.rb
 * Inspect properties of X.509 certificates and detect chains: "x509_inspect.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_inspect.rb
 * Extract X.509 certificates from signed DCinema documents: "x509_extract.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/encryption/x509_extract.rb
@@ -9,6 +10,6 @@
 * Simple script to spread out (hard-coded) shell jobs on a multicore CPU: "threads-test.bash":https://github.com/wolfgangw/digital_cinema_tools/blob/master/threads-test.bash. Workflows with a lot of calls to single-threaded apps like openjpeg's @image_to_j2k@ can gain substantially.
 * Proof-of-concept script to generate digital cinema compliant X.509 certificates: "make-dc-certificate-chain":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb. See [[Digital Cinema X.509 certificate chains]] for some documentation.
 * Check a list of strings (e.g. filenames) for numeric sequential streams and produce a composite from skeleton and streams (multiple streams possible) -- like @Reel_01_Final_[000121-010119]_former_[000001-009999].tiff@. It also returns stream directions and markers for UUIDs. See demo script "sequential.py":https://github.com/wolfgangw/digital_cinema_tools/blob/master/sequential.py
-* [[Cinemaslides]], feeble attempt to recreate the magic of aunt Mimi's hilarious summer-night-shut-all-the-lights slideshow hell.
 * Calculate chromatic adaptation transformation matrices: "chromatic_adaptation.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/chromatic_adaptation.rb. See [[White Gamut]] for more.
 * Compute the 3x3 matrix needed to transform ITU REC. 709 to XYZ: "rec709-xyz_matrix.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/rec709-xyz_matrix.rb
+* Compute xyY from temperature: "t_to_xyY.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/color/t_to_xyY.rb
