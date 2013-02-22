@@ -12,7 +12,7 @@ h2. Digital Cinema
 
 * Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
 * Carl Hetherington's "DVD-o-matic":http://carlh.net/software/dvdomatic/ (yes, that's the name)
-* Bernd Porr's excellent article about "Creating a DCP with OpenDCP":http://berndporr.blogspot.co.uk/2012/07/creating-dcp-with-opendcp.html
+* Bernd Porr's excellent article "Creating a DCP with OpenDCP":http://berndporr.blogspot.co.uk/2012/07/creating-dcp-with-opendcp.html
 * Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
 * FIAF's "Digital Cinema Technologies from the Archive's Perspective":http://www.fiafnet.org/~fiafnet/commissions/TC%20docs/Nowak%20-%20Digital%20Cinema%20Technologies%20v2%200%20FIAF-TC_final%20V1%201.pdf by Arne Nowak is a great primer on the concepts and technologies used in digital cinema
 * "ISDCF Recommendation -- SMPTE DCP and Interop Requirements":http://mkpe.com/digital_cinema/isdcf/transition/2010-12-23%20SMPTE%20DCP%20and%20Interop%20Requirements.pdf
