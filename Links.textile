@@ -1,24 +1,25 @@
 h2. Featured
 
-* The ever so formidable Charles Poynton lists misconceptions and facts about _Gamma_ in "The rehabilitation of gamma":http://www.poynton.com/PDFs/Rehabilitation_of_gamma.pdf (1998)
-* "Understanding XML Digital Signature":http://msdn.microsoft.com/en-us/library/ms996502.aspx
 * Charles Poynton's excellent "Color FAQ":http://www.poynton.com/notes/colour_and_gamma/ColorFAQ.html
-* "DMin, DMax and DRange explained right":http://photo.net/learn/drange/
-* Andrae Steiner's "cinemaslides fork":https://github.com/andrae-steiner/digital_cinema_tools/tree/master/cinemaslides-modular.
-* "Film Festival in a box":http://cineform.blogspot.com/2010/08/film-festival-in-box.html by CineForm's David Newman about HD playout using commodity tools.
-* "The Eye and Night Vision":http://www.aoa.org/x5352.xml, an excellent article about human vision (Scotopic, mesopic, photopic vision) and night-vision-related phenomena.
-* Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
-* Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
+* Charles Poynton lists misconceptions and facts about _Gamma_ in "The rehabilitation of gamma":http://www.poynton.com/PDFs/Rehabilitation_of_gamma.pdf (1998)
 * "Understanding gamma correction":http://www.cambridgeincolour.com/tutorials/gamma-correction.htm
-* Bernd Porr's excellent article about "Creating a DCP with OpenDCP":http://berndporr.blogspot.co.uk/2012/07/creating-dcp-with-opendcp.html
+* "DMin, DMax and DRange explained right":http://photo.net/learn/drange/
+* "The Eye and Night Vision":http://www.aoa.org/x5352.xml, an excellent article about human vision (Scotopic, mesopic, photopic vision) and night-vision-related phenomena.
+* "Understanding XML Digital Signature":http://msdn.microsoft.com/en-us/library/ms996502.aspx
+* "Film Festival in a box":http://cineform.blogspot.com/2010/08/film-festival-in-box.html by CineForm's David Newman about HD playout using commodity tools.
 
 h2. Digital Cinema
 
+* Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
+* Carl Hetherington's "DVD-o-matic":http://carlh.net/software/dvdomatic/ (yes, that's the name)
+* Bernd Porr's excellent article about "Creating a DCP with OpenDCP":http://berndporr.blogspot.co.uk/2012/07/creating-dcp-with-opendcp.html
+* Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
 * FIAF's "Digital Cinema Technologies from the Archive's Perspective":http://www.fiafnet.org/~fiafnet/commissions/TC%20docs/Nowak%20-%20Digital%20Cinema%20Technologies%20v2%200%20FIAF-TC_final%20V1%201.pdf by Arne Nowak is a great primer on the concepts and technologies used in digital cinema
 * "ISDCF Recommendation -- SMPTE DCP and Interop Requirements":http://mkpe.com/digital_cinema/isdcf/transition/2010-12-23%20SMPTE%20DCP%20and%20Interop%20Requirements.pdf
 * "Inter-Society Digital Cinema Forum (ISDCF) -- Collection of documents":http://www.mkpe.com/digital_cinema/isdcf/
 * Here's a depressing one: Michael Karagosian lays it all out in his april 2002 NAB presentation "Content Packaging for Digital Cinema":http://mkpe.com/publications/d-cinema/misc/Tutorial-Content_Packaging_for_Digital_Cinema_NAB_2002.pdf. We are moving glacially slow.
 * From 2003: "White Point Issues regarding SMPTE 196, for Film & Digital Projection":http://movingimagetech.com/papers_pages/White%20Point-digital-ASC.pdf
+* Andrae Steiner's "cinemaslides fork":https://github.com/andrae-steiner/digital_cinema_tools/tree/master/cinemaslides-modular.
 
 h2. Encryption, KDMs
 
