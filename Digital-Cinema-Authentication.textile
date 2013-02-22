@@ -1,15 +1,15 @@
 h1. Digital Cinema Authentication
 
-On this page we'll collect information about digital cinema authentication and content protection: signatures, essence encryption and key delivery messages (KDM). Goal is an open (as in _transparent_ and _reproducible_) set of tools to allow for advanced DCP authoring. The motivation and reasoning is quite simple, really:
+On this page we'll collect information about digital cinema authentication and content protection: XML signature, essence encryption and key delivery messages (KDM). Goal is an open source toolset for advanced DCP authoring. The motivation and reasoning is quite simple, really:
 
 The digital cinema platform will grow and flourish even more when access to it and its advanced features will be open and easy. As of 2010 there is surprisingly little authoring-specific open source code available, considering the platform was conceived a decade ago.
 
-While there are a number of commercial solutions available ("Wailua and Waimea":http://www.cinecert.com/products/ probably being the leader of the pack, feature- and scope-wise) the layer of soil that covers the open-source-acre is upsettingly thin:
+While there are a number of commercial solutions available the layer of soil that covers the open-source-acre is upsettingly thin:
 
-* There is the solid foundation of CineCert's "asdcplib":http://www.cinecert.com/asdcplib/, intially sponsored by DCI, now transitioned to vendor-support. None of this -- including proprietary products -- would happen without asdcplib.
-* Then there's Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/ which, although just recently published, promises to cover all basic DCP authoring features. Its development is moving fairly quick so make sure to follow Terrence's pages closely. He has promising plans and it will be interesting to see the direction he'll take it to.
+* There is the solid foundation of CineCert's "asdcplib":http://www.cinecert.com/asdcplib/, intially sponsored by DCI, now transitioned to vendor-support.
+* Then there's Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/ which covers all basic DCP authoring features.
 * [[Cinemaslides]] offers some advanced authoring features (Encryption and KDM generation). It started out as a tool to create slideshow DCPs and slowly turned into a testbed for more generic features.
-* Finally, "opencinematools":http://code.google.com/p/opencinematools/ used to be mentioned a lot. It was the first open source effort to leverage some of asdcplib's power. But, alas, as of 2010, it is unmaintained, buggy and hopelessly out-of-date.
+* Finally, "opencinematools":http://code.google.com/p/opencinematools/. It was the first open source effort to leverage some of asdcplib's power. But, alas, as of 2010, it is unmaintained, buggy and hopelessly out-of-date.
 
 h2. 
 
@@ -19,12 +19,12 @@ See "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_t
 
 Digital signature is a pre-requisite for key delivery messages. See "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides for one possible implementation (class @DCSignature@).
 
-For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@). -@v0.2010.11.29@ contains a number of showstoppers and it will be interesting to hunt those down.- @v0.2010.12.05@ produces functional KDMs, tested successfully on our XDC Solo G3 and a pair of Doremi DCP2000s.
+For KDM generation see "cinemaslides'":https://github.com/wolfgangw/digital_cinema_tools/blob/master/cinemaslides proof-of-concept code (classes @DCTools@, @KDM_SMPTE_430_1_2006@ and @DCSignatureKDM@).
 
 Contributions, corrections etc. highly appreciated. "Get in touch":http://github.com/wolfgangw.
 Regards, Wolfgang Woehl.
 
-h1. Basic operation -- What's missing?
+h1. Basic operation
 
 h2. Digital certificates and D-Cinema signatures
 
@@ -42,7 +42,7 @@ the issue became a serious problem, leaving someone else to take the blame).
 
 h2. Essence encryption
 
-p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key (or a number of keys)[0]. If you have the key you can decrypt the content.
+p. a) Content intended for distribution via DCP gets encrypted. Result: encrypted trackfiles and a key[0]. If you have the key you can decrypt the content.
 
 p. b) You keep the key in a very safe place. Now you can distribute your encrypted DCP to pretty much anyone. No playback without the key. If you lose the key all distributed DCPs would become unusable. Unfortunate, but not disastrous. You can make a new encrypted DCP and a new key.
 
@@ -52,9 +52,9 @@ p. d) The encrypted content keys -- along with data about the usage time window 
 
 p. It's a neat system, in theory. You only need 2 safe places and a couple of guardians (for example a list of trusted devices and a mechanism to revoke trust). The communication channel between the 2 safe places can be quite insecure: DCPs on disks anyone can copy, KDMs via email anyone can read.
 
-There are a number of off-Hollywood use cases for encrypted essence/DCPs. To name one: Film restoration projects sometimes find themselves confronted with unclear, complicated or restrictive rights situations. Guaranteed protected presentations can remedy that problem. Additionally sometimes these projects are works in progress, moving along for years, showing up at special festivals every now and then. Encrypted milestone packages would offer a robust version control. And to those who may ask _Isn't that overdoing it a bit?_ I'd offer the observation that proliferation is not exclusively a nuclear materials issue :)
+There are a number of off-Hollywood use cases for encrypted essence/DCPs. To name one: Film restoration projects sometimes find themselves confronted with unclear, complicated or restrictive rights situations. Guaranteed protected presentations can remedy that problem. Additionally sometimes these projects are works in progress, moving along for years, showing up at special festivals every now and then. Encrypted milestone packages offer a robust version control.
 
-h1. Related SMPTE Standards -- What's missing?
+h1. Related SMPTE Standards
 
 * SMPTE 429-6-2006 D-Cinema Packaging – MXF Track File Essence Encryption
 * SMPTE 430-1-2006 D-Cinema Operations – Key Delivery Message
@@ -183,28 +183,27 @@ h2. Roll your own certificate chain
 
 See "proof-of-concept script":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb to generate a self-signed root certificate (which will act as trust anchor for the certificate chain), an intermediate certificate, signed by the root CA, and a leaf certificate, signed by the intermediate certificate.
 
-Update: Standard openssl X.509 name parsers do the right thing: All components (O, OU, CN and dnQualifier) end up as distinct RDNs (_Relative Distinguished Names_)
+Standard openssl X.509 name parsers do the right thing: All concatenated components (O, OU, CN and dnQualifier) end up as distinct RDNs (_Relative Distinguished Names_)
 
--In "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb the @dnQualifier@ part is simply concatenated to the common name string. I'm not sure that that's the right way. "Get in touch":http://github.com/wolfgangw if you know the answer.-
-
-"make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This will hopefully make the process quite transparent and easy to port to different environments.
+"make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb intentionally does not use ruby-specific OpenSSL bindings. Instead it builds plain shell calls to openssl. This keeps the process transparent and facilitates porting it to different environments.
 
 h2. Decrypting a KDM's CipherData payload
 
-Fabrizio Carraro on "Digital Cinema Package":http://www.reduser.net/forum/showpost.php?p=630751&postcount=314:
+@base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-CipherData.bin@
 
-bq. [...] The Cipherdata section of the KDM was successfully decrypted using @base64 -di cipherdata.txt | openssl rsautl -inkey my_privkey.pem -decrypt -oaep > decoded-cipherData.bin@ The resulting 138 bytes file corresponds to that defined in the SMPTE document S430.1. The last 16 bytes contain the AES128 key.
+The resulting file @decoded-CipherData.bin@ corresponds to a CipherData package (138 bytes) specified in SMPTE  S430-1-2006 (section 6.1.2). The last 16 bytes contain the AES content key.
 
-Alternatively, use "CTP's":http://www.dcimovies.com/DCI_CTP_v1_1.pdf @kdm-decrypt <kdm file> <target private key>@ (section C. Source code C.4) for a plaintext representation of a KDM's Cipherdata payloads:
-```console
- CipherDataID: f1dc124460169a0e85bc300642f866ab
-SignerThumbprint: f8DEbBTn2bfjZ5uWnAi0xWNiy2Q=
- CPL Id: 01fd6ce3-6da2-4be5-b3c7-422260c2169b
- Key Id: e47b76ad-1bcf-49e8-bb6d-3d86a79f27e2
- Key Type: MDIK
- Not Before: 2010-11-02T20:04:19-00:00
- Not After: 2010-12-02T20:04:19-00:00
- Key Data: 3f28f88e6326bb57392cf56340a1ab4b
+Alternatively, use "Digital Cinema Tools Distribution's":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki "kdm-decrypt":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/How-to-use-Digital-Cinema-Tools#wiki-kdm-decrypt: @kdm-decrypt <kdm file> <target private key>@ for a plaintext representation of a KDM's Cipherdata payloads:
+```@plaintext=
+  {:structure_id=>"f1dc124460169a0e85bc300642f866ab",
+   :signer_thumbprint=>"OkM036kZs4Xwy6JhPJgjBnuSH2k=",
+   :cpl_id=>"eece17de-77e8-4a55-9347-b6bab5724b9f",
+   :key_type=>"MDIK",
+   :key_id=>"4ac4f922-8239-4831-b23b-31426d0542c4",
+   :not_valid_before=>"2012-08-14T05:00:45+02:00",
+   :not_valid_after=>"2012-09-11T07:24:45+02:00",
+   :key_data=>"8a2729c3e5b65c45d78305462104c3fb"},
+ @type=:smpte>
 [more Cipherdata sections]
 ```
 
