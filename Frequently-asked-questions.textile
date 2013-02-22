@@ -221,16 +221,27 @@ h2. Festivals in the age of digital
 
 h3. Lots of filmmakers are asking about DCP. What can I tell them?
 
+p. Festivals today are in a tough spot. As the access to DCP authoring tools has widened and improved the variety of quirks, defects and creative outbursts has increased along. Here's a list of good practices and no-no's (in progress and so far in no particular order) for filmmakers who intend to submit home-authored DCPs to festivals.
+
 p. Good practices include:
 
-* Use the "Digital Cinema Naming Convention":http://digitalcinemanamingconvention.com to annotate and name your compositions and packages. E.g. for a title like "Der Fluss war einst ein Mensch" (BRD 2011, Jan Zabeil) use "DER-FLUSS-WAR-EINST-EIN-MENSCH" as ContentTitle particle. Do not make an acronym out of the real title (like "DFWEEM") or even -- as in this case -- "TRUTBAM". Noone will have a clue what this thing is.
+* Use a validation tool to inspect and check your final package. See "dcp_inspect":https://github.com/wolfgangw/backports#readme for an open source/free tool to do it.
 
-* If you are using Fraunhofer's easyDCP Creator tool make sure to replace the default ContentTitle and package annotation. Otherwise your package and composition will show up on servers as "easyDCP Creator composition ..."
+* Use the "Digital Cinema Naming Convention":http://digitalcinemanamingconvention.com to annotate and name your compositions and packages. E.g. for a title like "Der Fluss war einst ein Mensch" (BRD 2011, Jan Zabeil) use the _first_ 14 characters of "DER-FLUSS-WAR-EINST-EIN-MENSCH" as ContentTitle particle. Do _not_ make an acronym out of the real title (like "DFWEEM") or even -- as in this case -- "TRUTBAM". Noone will have a clue what this thing is.
+
+* If you are using Fraunhofer's easyDCP Creator tool make sure to replace the default ContentTitle and package annotation. Otherwise your package and composition will show up on servers as "easyDCP Creator+ Project (2013-01-02T12:34:56)" and "easyDCP Creator+ Composition 1 (2013-01-02T12:34:56)".
+
+* Create a proper cinema sound mix. L and R only might do on a laptop. It won't in a cinema. Sweet spots can be tiny in a cinema. L/R only mixes will mean that the left half of the audience will hear everything from the left side only. The right side of the audience ... well, you get the point.
+
+p. No-no's:
+
+* Do not use pocket drives which need 2 USB plugs (data and power). Chances are the recipient will have to copy your package to a proper medium or even reject your drive.
+
+* Do not use Apple filesystems on your distribution drives. See "ISDCF Document 3 - Hard Disc Drive formats ":http://isdcf.com/papers/ISDCF-Doc3-Filesystem-Structure.pdf for what you shall use instead.
+
+* Do not add DCSubtitle to the one and only composition in your package when it has burned-in subtitles. Duh.
 
 p. "FAQ Contents":#toc
-
-
-
 
 <a name="color"/>
 
