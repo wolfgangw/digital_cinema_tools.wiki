@@ -1,10 +1,8 @@
 h2. What is it?
 
-p. It's a platform (Like 35 mm film is a platform): Fully spec'd and standardized. High quality motion pictures in the age of files.
+p. It's a platform (Like 35 mm film is a platform): Fully spec'd and standardized. High quality motion pictures in the age of files. It works the same everywhere. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage.
 
-p. One of the key features of a platform is: Everyone knows how to use it and it works the same everywhere. Anyone can target it, be it a major studio or so-called _Indies_. Results are reproducible, be it on a digital screen in Bombay or in Anchorage.
-
-p. Another aspect of the platform is its quality level. A digital cinema projection will give you back the detail and fidelity you've been creating in acquisition and post: 4:4:4, 12bpc, upto 250Mbps, 5.1, 6.1 or 7.1 uncompressed audio.
+p. Another aspect of the platform is its quality level. A digital cinema projection will give you back the detail and fidelity you've been creating in acquisition and post: 4:4:4, 10 to 12bpc, upto 500Mbps, 5.1, 6.1 or 7.1 uncompressed audio.
 
 p. Update Dec 2011: According to ISDCF Meeting Notes there are 58200 digital screens in 13700 locations worldwide (33000 3D).
 
