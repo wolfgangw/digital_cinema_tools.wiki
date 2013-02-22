@@ -4,7 +4,7 @@ h2. Featured
 * "Understanding XML Digital Signature":http://msdn.microsoft.com/en-us/library/ms996502.aspx
 * Charles Poynton's excellent "Color FAQ":http://www.poynton.com/notes/colour_and_gamma/ColorFAQ.html
 * "DMin, DMax and DRange explained right":http://photo.net/learn/drange/
-* Andrae Steiner's "cinemaslides fork":https://github.com/andrae-steiner/digital_cinema_tools/tree/master/cinemaslides-modular. He's invested a lot of work into breaking out modules and components from the single-file, proof-of-concept mess that cinemaslides is and added a number of features. Check it out.
+* Andrae Steiner's "cinemaslides fork":https://github.com/andrae-steiner/digital_cinema_tools/tree/master/cinemaslides-modular.
 * "Film Festival in a box":http://cineform.blogspot.com/2010/08/film-festival-in-box.html by CineForm's David Newman about HD playout using commodity tools.
 * "The Eye and Night Vision":http://www.aoa.org/x5352.xml, an excellent article about human vision (Scotopic, mesopic, photopic vision) and night-vision-related phenomena.
 * Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
