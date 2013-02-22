@@ -63,11 +63,14 @@ Example ~/.magick/magic.xml to solve the issue:
 @<magicmap>@
 @<magic name="TTF" offset="0" target="\000\001\000\000"/>@
 @</magicmap>@
+
 * How to build asdcplib's S429-5-cgi.cpp:
 @$ cd $ASDCPLIB_CURRENT/src@
 @make S429-5-cgi@ (Terrence, thanks for insisting :)
+
 * @Oct 2010@ Update: Replace opencinematools with Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/. Cleaner code, more features and actively maintained.
-"asdcplib":http://www.cinecert.com/asdcplib/ 2010.05.13 - bug fixes, enhancements, v1.6.34 "Changed AudioDescriptor 'SampleRate' element name to 'EditRate' to make it consistent with the other types."
+
+* "asdcplib":http://www.cinecert.com/asdcplib/ 2010.05.13 - bug fixes, enhancements, v1.6.34 "Changed AudioDescriptor 'SampleRate' element name to 'EditRate' to make it consistent with the other types."
 
 This will break building opencinematools-1.1.2. Change opencinematools-1.1.2/src/mkcpl:592
 ```diff
