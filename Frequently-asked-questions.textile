@@ -45,7 +45,7 @@ h3. Where can I get the Interop DCP specification documents?
 
 p. Read "SMPTE and Interop DCP Guidelines Including Accessibility":http://mkpe.com/smpte-dcp/ (PDF). This document is maintained by "MKPE Consulting LLC":http://mkpe.com/ (who host numerous interesting resources). Section _Transitional 1, or JPEG Interop or Interop DCP (Legacy Format)_ lists the required set of Interop documents which are available at "ftp://ftp.digicine.com/Document_Release_2.0":ftp://ftp.digicine.com/Document_Release_2.0. In order to receive access credentials you will need to contact the current gatekeeper ("mkpe.com":http://mkpe.com/contact/) who will forward your request to the ftp.digicine.com maintainers.
 
-p. In other words: Interop DCP is a standard everyone is using but is not actually published. Readers are invited to draw their conclusions.
+p. In other words: Interop DCP is a _de-facto_ standard everyone is using but is not actually published.
 
 
 <a name="smpte-which"/>
