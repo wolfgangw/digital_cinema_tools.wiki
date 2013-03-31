@@ -1,3 +1,5 @@
+@2013 Mar 31@ This page hasn't seen the updates it deserves. Most important update would be the improvements and additional features in "dcp_inspect":https://github.com/wolfgangw/backports#readme, among them an eye-watering effort to check and whine about "naming convention compliance":http://digitalcinemanamingconvention.com in ContentTitleText.
+
 @2012 Sep 9@ Update: Jussi will create a corrected package any day now. Once that's in place I'll build a Bluray version and post it here. --"Bluray version":https://github.com/downloads/wolfgangw/digital_cinema_tools/SYNC-TEST_TST_F_20_2K_IND_20120317_DCP_OV.udf of "Jussi Siponen's BBC-inspired sync test DCP":http://dl.dropbox.com/u/12106363/SYNC-TEST_TST_F_20_2K_IND_20120317_DCP_OV.zip (See "discussion":http://www.film-tech.com/cgi-bin/ubb/f16/t001037/p1.html).--
 
 Note that the 20120317 version has -- mistakenly -- audio late by ~20 msec. Not a biggie for many but not perfect either. That version is deprecated and will be replaced by a corrected version with perfect sync (A Bluray conversion will follow soon after).
