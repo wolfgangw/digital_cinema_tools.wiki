@@ -27,9 +27,9 @@ Wolfgang Woehl
 | GDC SA-2100A | 7.7a-combined3 | OK | OK | OK | t1, mt1, da, ds | John Roddy |
 | Imax Digital DCP2000 | 1.0.4-2, 2.0.1Y / 20.1.89.20 | Fail | not tested | not tested | SMPTE DCP not recognized | John Roddy |
 | DVS Clipster | 4.3.1.3 | OK | OK | OK | t1, mt1, da, ds | Tammo Buhren, "zweiB":http://www.zweib.com |
-| Dolby DSL 100 | 4.2.1.3 | not tested | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://code.google.com/p/opendcp/ |
+| Dolby DSL 100 | 4.2.1.3 | not tested | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://opendcp.org |
 | Dolby DSS 200 | [4.2.1.3] [4.3.9 (13)] | OK | *(OK)* | OK | [ds. KDM Ingest only after signature prefix change from @dsig@ to @ds@] [mt1] | [Pavel Klepinin] [Tom Aspy] |
-| Dolby DSS 200 | 4.2.? | OK | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://code.google.com/p/opendcp/ |
+| Dolby DSS 200 | 4.2.? | OK | not tested | not tested | ds | Terrence Meiczinger, "OpenDCP":http://opendcp.org |
 | Doremi DCP2000 | ? | OK | OK | OK | ds | Ronan Delacroix |
 | Doremi DCP2000 | 2.0.10 (21.1z) | OK | OK | OK | ds | Jonathan K. F. Jensen |
 | XDC Cinestore Solo G3 | 5.5.3-88 (SP2) | OK | OK | OK | t1, mt1, da, ds | Wolfgang Woehl, "Digital Cinema Tools":https://github.com/wolfgangw/digital_cinema_tools/wiki |
