@@ -32,7 +32,7 @@ Like
 
 where @%06d@ tells ffmpeg to create 6-digit zero-padded filenames.
 
-* *How to convert sRGB (Gamma ~2.2) to X'Y'Z' (Gamma 2.6)*: "ImageMagick's":http://www.imagemagick.org/script/index.php *convert* lets you perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
+* *How to convert sRGB (Gamma ~2.2, "see this note on sRGB gamma":#srgb-gamma) to X'Y'Z' (Gamma 2.6)*: "ImageMagick's":http://www.imagemagick.org/script/index.php *convert* lets you perform color transforms, handle embedded color profiles, adjust bit-depth, scale, gamma de/encode etc.
 
 Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindbloom.com/. See "RGB/XYZ Matrices":http://www.brucelindbloom.com/Eqn_RGB_XYZ_Matrix.html for RGB <> XYZ color transform equations and important notes.
 
@@ -45,9 +45,9 @@ takes all tiffs in the current directory, drops the alpha channel, scales bit-de
 The convert above merely demonstrates a number of operations. It would have to be tweaked to meet any real-world requirements:
 
 # With ImageMagick the order of operators and settings matters. If your source material has 16-bit color channels you wouldn't want to scale to 12 bits _before_ gamma decoding or scaling or the color transform but _afterwards_.
-# sRGB's gamma is not exactly 2.2. A correct linearization of sRGB would be
+#(#srgb-gamma) sRGB's gamma is not exactly 2.2. A correct linearization of sRGB would be
 @convert srgb-gradient.tiff -fx "p <= 0.04045 ? p / 12.92 : ((p + 0.055) / 1.055) ^ 2.4" linear.tiff@
-There's a linear part for values below 0.04045 and a power function for higher values. The difference is subtle but real (Easy to see with gradients and a posterize action to, like, 16 levels). Because color transforms have to be performed on linear values any errors from linearization will propagate into color errors on the silver screen. Alas, ImageMagick's @-fx@ operator, while powerful, is quite cpu-expensive. And, unfortunately, ImageMagick's LUT's are even slower.
+There's a linear part for values below 0.04045 and a power function for higher values. The difference is subtle but real (Easy to see with gradients and even easier with a posterize action to, like, 16 levels). Because color transforms have to be performed on linear values any errors from linearization will propagate into color errors on the silver screen.
 See "Wikipedia":http://en.wikipedia.org/wiki/SRGB#Specification_of_the_transformation for the math and an explanation for why 0.04045 is used instead of "0.03928":http://www.w3.org/Graphics/Color/sRGB. And, to close the circle, here is a correct sRGB companding function in ImageMagick's @-fx@ lingo:
 @p <= 0.0031308 ? p * 12.92 : 1.055 * p ^ ( 1 / 2.4 ) - 0.055@
 # Jussi Siponen "mentions":http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=13936#p55703 an issue with DCI-compliant image dimensions. He suggests padding (within a convert statement) for non-compliant dimensions, like @-background black -gravity center -extent 1998x1080@ for flat 2K and @-background black -gravity center -extent 2048x858@ for scope 2K. It'd be interesting to learn whether some cinema servers actually choke on non-compliant image dimensions. The XDC G3 doesn't.
