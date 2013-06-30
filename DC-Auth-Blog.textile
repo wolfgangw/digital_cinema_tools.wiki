@@ -4,16 +4,18 @@ Here's a neat little trick how to generate a diff from stereoscopic material wit
 
 There's a nice shot in _The Hobbit – An unexpected Journey_ where they combined a focus rack and a sweeping convergence plane (both from back to foreground). The shot starts out focusing on Bilbo in the background and ends up on Gollum's ring which rests on rock in the foreground. With a stereo diff you can actually see the convergence zone -- a dark band without structure -- sweep towards you.
 
-"FFmpeg's filtergraph":http://ffmpeg.org/ffmpeg-filters.html mechanism is quite versatile and allows us to generate a stereo diff in one go:
+"FFmpeg's filtergraph":http://ffmpeg.org/ffmpeg-filters.html mechanism is very versatile and allows to generate a stereo diff in one go:
 <pre><code>ffmpeg -i jp2k_hobbit_trlf1_s_3d_rev_3D_24fps_4b81acb4-088b-4893-a577-7a6c5ee702a7_video.mxf \
   -filter_complex "split [a] [b]; [a] select=not(mod(n\,2)) [left]; [b] select=mod(n\,2) [right]; [left][right] blend=all_mode=subtract" \
   -crf 18 diff.mkv</code></pre>
 
-All elements of the filtergraph described in <code>-filter_complex</code> have in- and output(s). The trick is to take a stereoscopic container with alternating left/right sequence and pick each eye based on frame number (<code>n</code>).
+All elements of the filtergraph described in <code>-filter_complex</code> have in- and output(s), using explicitly named labels (I'm omitting implicit labels like <code>in</code> for the 1st-in-graph input and <code>out</code> at the end). E.g. <code>split</code> is a filter which clones 1 input to x outputs, using 2 named <code>a</code> and <code>b</code> here. The trick is to take a stereoscopic container with alternating left/right sequence and pick each eye based on frame number (<code>n</code>).
+
+This simple example should wet your appetite enough to invest a day or two in reading about and experimenting with FFmpeg filtergraphs. And when you're done don't forget to "donate to the FFmpeg project":http://www.ffmpeg.org/donations.html :)
 
 h3. Jun 15 2013 Deep inspection
 
-Wouldn't it be nice if "dcp_inspect":https://github.com/wolfgangw/backports#readme told you more about a compositions's audio properties? RMS peaks, level peaks, silence in channels etc. -- all these can be useful to confirm or detect what is really going on soundwise. Couple that with a bunch of useful hints (e.g. nag about Left/Right-only audio or levels too high) and it just might help out in authoring where lots of people are struggling to do the right thing.
+Wouldn't it be nice if "dcp_inspect":https://github.com/wolfgangw/backports#readme told you more about a composition's audio properties? RMS peaks, level peaks, silence in channels etc. -- all these can be useful to confirm or detect what is really going on soundwise. Couple that with a bunch of useful hints (e.g. nag about Left/Right-only audio or levels being too high) and it just might help out in authoring where lots of people are struggling to do the right thing.
 
 Of course, once we peek inside a container's content to examine its core properties we need a mechanism to not only do it for plaintext essence but for encrypted essence as well. So there's going to be a <code>--dkdms</code> option. Should be quite useful for festivals, too. Working the kinks out here. Upstream coming up.
 
