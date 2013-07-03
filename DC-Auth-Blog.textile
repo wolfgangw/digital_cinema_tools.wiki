@@ -1,3 +1,5 @@
+h3. Jul 3 2013 "A Father's Letter":https://github.com/wolfgangw/digital_cinema_tools/wiki/A-Father's-Letter
+
 h3. Jun 29 2013 Diffing stereoscopic material with FFmpeg
 
 Here's a neat little trick how to generate a diff from stereoscopic material with FFmpeg. These diffs are one way to visualize convergence plane and disparity. It's really simple: Take left and right eye and blend in subtraction mode. This will reduce structure where there is little to no disparity and emphasize structure vice versa. The result allows you to peek inside the bag of tricks used in contemporary stereoscopic filmmaking.
