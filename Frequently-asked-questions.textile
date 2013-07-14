@@ -249,7 +249,7 @@ p. No-no's:
 
 * Do not use pocket drives which need 2 USB plugs (data and power). Chances are the recipient will have to copy your package to a proper medium or even reject your drive.
 
-* Do not use Apple filesystems on your distribution drives. See "ISDCF Document 3 - Hard Disc Drive formats ":http://isdcf.com/papers/ISDCF-Doc3-Filesystem-Structure.pdf for what you shall use instead.
+* Do not use Apple filesystems on your distribution drives. See "ISDCF Document 3 - Hard Disc Drive formats":http://isdcf.com/papers/ISDCF-Doc3-Filesystem-Structure.pdf for what you shall use instead.
 
 * Do not add DCSubtitle to the one and only composition in your package when it has burned-in subtitles. Duh.
 
