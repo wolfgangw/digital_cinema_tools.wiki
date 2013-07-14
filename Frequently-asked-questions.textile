@@ -227,11 +227,23 @@ p. Good practices include:
 
 * Use a validation tool to inspect and check your final package. See "dcp_inspect":https://github.com/wolfgangw/backports#readme for an open source/free tool to do it.
 
-* Use the "Digital Cinema Naming Convention":http://digitalcinemanamingconvention.com to annotate and name your compositions and packages. E.g. for a title like "Der Fluss war einst ein Mensch" (BRD 2011, Jan Zabeil) use the _first_ 14 characters of "DER-FLUSS-WAR-EINST-EIN-MENSCH" as ContentTitle particle. Do _not_ make an acronym out of the real title (like "DFWEEM") or even -- as in this case -- "TRUTBAM". Noone will have a clue what this thing is.
+* Use the "Digital Cinema Naming Convention":http://digitalcinemanamingconvention.com to annotate and name your compositions and packages. E.g. for a title like "Der Fluss war einst ein Mensch" (BRD 2011, Jan Zabeil) use the _first_ 14 characters of "DER-FLUSS-WAR-EINST-EIN-MENSCH" as ContentTitle particle. Do _not_ make an acronym out of the real title (like "DFWEEM") or even -- as in this case -- "TRUTBAM" which might be an acronym of the title's albanian translation, who knows. Noone will have a clue what this thing is.
 
-* If you are using Fraunhofer's easyDCP Creator tool make sure to replace the default ContentTitle and package annotation. Otherwise your package and composition will show up on servers as "easyDCP Creator+ Project (2013-01-02T12:34:56)" and "easyDCP Creator+ Composition 1 (2013-01-02T12:34:56)".
+* If you are using Fraunhofer's easyDCP Creator tool make sure to replace the default ContentTitle and package annotation. Otherwise your package and composition will show up on servers as "easyDCP Creator+ Project (2013-01-02T12:34:56)" and "easyDCP Creator+ Composition 1 (2013-01-02T12:34:56)". Again noone will have a clue what this thing is.
 
-* Create a proper cinema sound mix. L and R only might do on a laptop. It won't in a cinema. Sweet spots can be tiny in a cinema. L/R only mixes will mean that the left half of the audience will hear everything from the left side only. The right side of the audience ... well, you get the point.
+* Create a proper cinema sound mix. L/R-only might do on a laptop. It definitely won't in a cinema. Sweet spots can be tiny in a cinema. L/R-only mixes will mean
+** that people in the sweet spot will hear stuff that's supposed to come from center (dialogue) coming from everywhere instead
+** that the left half of the audience will hear everything from the left side only
+** that the right side of the audience ... well, you get the point.
+
+* Label your distribution medium properly:
+** Full, exact and unabridged ContentTitleText of all compositions on the medium, e.g. ```AVATAR-3D_FTR_S_EN-EN_OV_51_2K_TCF_20091203_MOD_i3D-gb_OV```
+** Full, exact and unabridged film title in its original language
+** Full, exact, unabridged and relevant language version film titles
+** Audio language versions: Which languages? Subtitles: Which languages?
+** Picture dimensions: 2048x858 or 4096x1716 or 1998x1080 or 3996x2160. If your images are letter- or pillarboxed (they shouldn't be) note the details
+** Plaintext or encrypted? Make it clear whether playback of any given composition on your medium will require a KDM
+** Contact information (email and mobile phone)
 
 p. No-no's:
 
