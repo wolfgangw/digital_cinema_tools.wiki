@@ -241,7 +241,7 @@ p. Good practices include:
 ** Full, exact and unabridged film title in its original language
 ** Full, exact, unabridged and relevant language version film titles
 ** Audio language versions: Which languages? Subtitles: Which languages?
-** Picture dimensions: 2048x858 or 4096x1716 or 1998x1080 or 3996x2160. If your images are letter- or pillarboxed (they shouldn't be) note the details
+** Picture dimensions: 2048x858 or 4096x1716 or 1998x1080 or 3996x2160. If your images are letter- or pillarboxed note the details
 ** Plaintext or encrypted? Make it clear whether playback of any given composition on your medium will require a KDM
 ** Contact information (email and mobile phone)
 
