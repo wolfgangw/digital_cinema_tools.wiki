@@ -10,7 +10,7 @@ h2. Featured
 
 h2. Digital Cinema
 
-* Terrence Meiczinger's "opendcp":http://code.google.com/p/opendcp/
+* Terrence Meiczinger's "OpenDCP":http://opendcp.org/
 * Carl Hetherington's "DVD-o-matic":http://carlh.net/software/dvdomatic/ (yes, that's the name)
 * Bernd Porr's excellent article "Creating a DCP with OpenDCP":http://berndporr.blogspot.co.uk/2012/07/creating-dcp-with-opendcp.html
 * Chris Perry's "Making a DCP entirely with open source tools":http://bitfilms.blogspot.com/2010/11/making-dcp-entirely-with-open-source.html
