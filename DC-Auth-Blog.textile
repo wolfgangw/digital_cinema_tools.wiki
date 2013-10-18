@@ -4,7 +4,7 @@ h3. Jun 29 2013 Diffing stereoscopic material with FFmpeg
 
 Here's a neat little trick how to generate a diff from stereoscopic material with FFmpeg. These diffs are one way to visualize convergence plane and disparity. It's really simple: Take left and right eye and blend in subtraction mode. This will reduce structure where there is little to no disparity and emphasize structure vice versa. The result allows you to peek inside the bag of tricks used in contemporary stereoscopic filmmaking.
 
-There's a nice shot in _The Hobbit – An unexpected Journey_ where they combined a focus rack and a sweeping convergence plane (both from back to foreground). The shot starts out focusing on Bilbo in the background and ends up on Gollum's ring which rests on rock in the foreground. With a stereo diff you can actually see the convergence zone -- a dark band without structure -- sweep towards you.
+There's a nice shot in _The Hobbit – An unexpected Journey_ where they combined a focus rack and a convergence  sweep (both from back to foreground). The shot starts out focusing on Bilbo in the background and ends up on Gollum's ring which rests on rock in the foreground. With a stereo diff you can actually see the convergence zone -- a dark band without structure -- sweep towards you.
 
 "FFmpeg's filtergraph":http://ffmpeg.org/ffmpeg-filters.html mechanism is very versatile and allows to generate a stereo diff in one go:
 <pre><code>ffmpeg -i jp2k_hobbit_trlf1_s_3d_rev_3D_24fps_4b81acb4-088b-4893-a577-7a6c5ee702a7_video.mxf \
