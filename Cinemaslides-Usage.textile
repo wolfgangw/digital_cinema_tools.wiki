@@ -1,6 +1,6 @@
 h2. Basic usage
 
-p. [[Cinemaslides]] lets you create digital slideshows real fast. Pick up your digital camera, shoot some people in the lobby and have them up on the big screen just before the main feature:
+p. [[Cinemaslides]] lets you create digital slideshows real fast. Pick up your digital camera, take some pictures of people in the lobby and have them up on the big screen just before the main feature:
 
 @cinemaslides --type dcp Madeleine.jpg Happy_Birthday.wav@
 
