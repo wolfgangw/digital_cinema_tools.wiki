@@ -232,7 +232,7 @@ Clearly label your DCP. Adhere to standards. If unsure ask someone who is aware 
 
 * Use a validation tool to inspect and check your final package. See "dcp_inspect":https://github.com/wolfgangw/backports#readme for an open source/free tool to do it.
 
-* Use the "Digital Cinema Naming Convention":http://digitalcinemanamingconvention.com to annotate and name your compositions and packages. E.g. for a title like "Der Fluss war einst ein Mensch" (BRD 2011, Jan Zabeil) use the _first_ 14 characters of "DER-FLUSS-WAR-EINST-EIN-MENSCH" as ContentTitle particle: "DER-FLUSS-WAR". Do _not_ make an acronym out of the real title (like "DFWEEM") or even -- as in this case -- "TRUTBAM" which might be an acronym of the title's albanian translation, for what it's worth. Noone will have a clue what this thing is.
+* Use the "Digital Cinema Naming Convention":http://digitalcinemanamingconvention.com to annotate and name your compositions and packages. E.g. for a title like "Der Fluss war einst ein Mensch" (BRD 2011, Jan Zabeil) use the _first_ 14 characters of "DER-FLUSS-WAR-EINST-EIN-MENSCH" as ContentTitle particle: "DER-FLUSS-WAR". Do _not_ make an acronym out of the real title (like "DFWEEM") or even -- as in this case -- "TRUTBAM" which might be an acronym of the title's albanian translation, for what it's worth. Noone will have a clue what this thing is. The last thing you want is festival techs having to guess.
 
 * If you are using Fraunhofer's easyDCP Creator tool make sure to replace the default ContentTitle and package annotation. Otherwise your package and composition will show up on servers as "easyDCP Creator+ Project (2013-01-02T12:34:56)" and "easyDCP Creator+ Composition 1 (2013-01-02T12:34:56)". Again noone will have a clue what this thing is.
 
