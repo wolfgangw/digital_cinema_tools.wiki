@@ -244,8 +244,8 @@ Clearly label your DCP. Adhere to standards. If unsure ask someone who is aware 
 * Label your distribution medium properly:
 ** Full, exact and unabridged ContentTitleText of all compositions on the medium, e.g. ```AVATAR-3D_FTR_S_EN-EN_OV_51_2K_TCF_20091203_MOD_i3D-gb_OV```
 ** Exact runtime lengths of all compositions on the medium
-** Full, exact and unabridged film title in its original language
-** Full, exact, unabridged and relevant language version film titles
+** Full, exact and unabridged film title in its original language -- Not the value of ContentTitleText but the true original title of the film
+** Full, exact, unabridged and relevant language version film titles -- Again not the the value of ContentTitleText but the true version titles of the film
 ** Audio language versions: Which languages? Subtitles: Which languages?
 ** Picture dimensions: 2048x858 or 4096x1716 or 1998x1080 or 3996x2160. If your images are letter- or pillarboxed note the details
 ** Plaintext or encrypted? Make it clear whether playback of any given composition on your medium will require a KDM
