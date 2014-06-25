@@ -50,7 +50,9 @@ $ cinemaslides --kdm\
 
 KDM mode will look for content keys in [[Cinemaslides]]' working directory:
 
-```$CINEMASLIDESDIR/keys```
+```console
+$CINEMASLIDESDIR/keys
+```
 
 Each content key is a single file. Filename is the KeyId (a UUID), content of the file is @<key id>:<key type>:<key data>@, like @15dca13d-9af4-4ca8-a097-64d3b9e38743:MDIK:e54a2a6b38dda96b9eb59ccec64f6ba9@ in a file called @15dca13d-9af4-4ca8-a097-64d3b9e38743@. @MDIK@ is image essence key, @MDAK@ is audio essence key.
 Use "make-dc-certificate-chain.rb":https://github.com/wolfgangw/digital_cinema_tools/blob/master/make-dc-certificate-chain.rb to create the required set of digital cinema compliant certificates and private keys.
