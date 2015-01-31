@@ -7,7 +7,7 @@ p. The following are basic building blocks for an ad-hoc [[Digital Cinema]] pipe
 * Another key problem is the complexity of the JPEG2000 encoding. Expressed in computing cycles it is a very expensive process. It is also only in parts a parallelable process (which would be where the massive amounts of processing units -- like on GPUs -- could help).
 ** FPGA/ASIC solutions (not easily affordable) achieve "realtime" encoding by casting the process in iron. See "intoPIX":http://www.intopix.com/products/index/index/id/15/lang/en for an example.
 ** There is CUDA (on off-the-shelf GPUs, quite affordable) and the likes (See "CUJ2K":http://cuj2k.sourceforge.net/index.html for an example -- alas, as of October 2011, CUJ2K v1.1 does not produce DCI compliant "Profile-3":http://www.digitalpreservation.gov/formats/fdd/fdd000212.shtml and "Profile-4":http://www.digitalpreservation.gov/formats/fdd/fdd000213.shtml codestreams.)
-** Last but not least there are efforts to improve the situation by massive multi-threading where it still takes significant time to encode 1 frame but doing it n times on n CPU cores will offset the costs. See Terrence Meiczinger's "OpenDCP":http://code.google.com/p/opendcp/ and his @opendcp_j2k@ for a multi-threaded wrapper for openjpeg. Update @Apr 30 2013@: Also see Carl Hetherington's peculiar-named "DVD-o-matic":http://carlh.net/software/dvdomatic/ (name change due :) which will spread out encoding over a range of network nodes if asked.
+** Last but not least there are efforts to improve the situation by massive multi-threading where it still takes significant time to encode 1 frame but doing it n times on n CPU cores will offset the costs. See Terrence Meiczinger's "OpenDCP":http://www.opendcp.org and Carl Hetherington's "DCP-o-matic":http://dcpomatic.com which will spread out encoding over a range of network nodes if asked.
 
 * Efficiency: Setting up a shell script to walk all those steps is as easy as it is inefficient. Every image file would be touched a number of times. Every step would involve disk access to and fro. Some of the tools are not multi-threaded. Etc.pp.
 
@@ -38,9 +38,9 @@ Check out Bruce Lindbloom's "great math and color pages":http://www.brucelindblo
 
 For example (assuming sRGB source)
 
-@for f in *tiff; do echo $f; convert $f -alpha off -depth 12 -gamma 0.454545 -resize 1998x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -gamma 2.6 xyz-2.6-$f; done@
+@for f in *tiff; do echo $f; convert $f -alpha off -depth 12 -gamma 0.454545 -resize 1998x1080 -recolor "0.4124564 0.3575761 0.1804375 0.2126729 0.7151522 0.0721750 0.0193339 0.1191920 0.9503041" -evaluate multiply 0.9166 -gamma 2.6 xyz-2.6-$f; done@
 
-takes all tiffs in the current directory, drops the alpha channel, scales bit-depth to the SMPTE spec'd 12 bits per component, decodes gamma (from sRGB's standard and _approximated_ 2.2), scales to 2K (keeping the original aspect ratio), applies an sRGB to XYZ color transform and finally encodes to the SMPTE spec'd gamma of 2.6. (You want to transform color with linear values, hence the gamma decode, then the color transform and then the concluding gamma encode.)
+takes all tiffs in the current directory, drops the alpha channel, scales bit-depth to the SMPTE spec'd 12 bits per component, decodes gamma (from sRGB's standard and _approximated_ 2.2), scales to 2K (keeping the original aspect ratio), applies an sRGB to XYZ color transform, corrects for DCinema Luminance level (Edit 2015.01.31: See "mboufleur's investigation":https://github.com/wolfgangw/digital_cinema_tools/issues/28) and finally encodes to the SMPTE spec'd gamma of 2.6. (You want to transform color with linear values, hence the gamma decode, then the color transform and then the concluding gamma encode.)
 
 The convert above merely demonstrates a number of operations. It would have to be tweaked to meet any real-world requirements:
 
@@ -58,6 +58,6 @@ See "Wikipedia":http://en.wikipedia.org/wiki/SRGB#Specification_of_the_transform
 
 encodes all tiffs in XYZ to DCI compliant JPEG2000 codestream files (Suffix "j2c"). This is a lossy process as Profiles 3 and 4 specify maximum file sizes and bit rates of streams. Encoding time for a 2K tiff on a recent Intel core is around 2-4 seconds. That's around 5 days for a 100-minute feature. So there :)
 
-"Terrence Meiczinger":https://github.com/tmeiczin has put substantial work into multi-threading the compression process which takes the edge off of that painful estimation (See "OpenDCP":http://code.google.com/p/opendcp/).
+"Terrence Meiczinger":https://github.com/tmeiczin has put substantial work into multi-threading the compression process which takes the edge off of that painful estimation (See "OpenDCP":http://www.opendcp.org).
 
 * *Coming up*: Wrapping image and audio essence into MXF containers and building a DCP infrastructure with "asdcplib":http://www.cinecert.com/asdcplib/ and "OpenDCP":http://code.google.com/p/opendcp/
