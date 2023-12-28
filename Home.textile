@@ -1,12 +1,12 @@
 h4. Hi and welcome.
 
+p. See "Digital Cinema Tools Distribution":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki for an easy-to-use "Setup":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup script. It will install everything required (batteries included) to use "dcp_inspect":https://github.com/wolfgangw/backports#readme and a bunch of other useful tools related to digital cinema.
+
+p. Quick note from the future: The articles linked below were written many moons ago. We were excited to learn and determined to share. Proceed with mercy.
+
 p. Here you'll find a collection of useful "documents":https://github.com/wolfgangw/digital_cinema_tools/tree/master/xsd/, [[scripts]] and [[links]] which deal, in the broadest sense, with [[Digital Cinema]] mastering and authoring.
 
-p. See "Digital Cinema Tools Distribution":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki for an easy-to-use "Setup":https://github.com/wolfgangw/digital_cinema_tools_distribution/wiki/Setup script. It will install everything required (batteries included) to use "dcp_inspect":https://github.com/wolfgangw/backports#readme, "cinemaslides":https://github.com/wolfgangw/digital_cinema_tools/wiki/Cinemaslides and "a bunch of other useful tools":https://github.com/wolfgangw/digital_cinema_tools/tree/master/encryption related to digital cinema.
-
-p. Please consider contributing to [[Testing encrypted DCPs and KDMs]].
-
-p. Read [[Mystery Meat]] to learn where the beef is. [[Frequently asked questions]] lists a number of issues that seem to come up again and again. See [[Links]] for some excellent articles related to digital cinema. [[DC Auth Blog]] is my notebook about digital signature, essence encryption and KDM generation, mostly. Couple of useful things in there. [[Digital Cinema Authentication]] is a gritty, bare-faced collection of technical notes, all about certificates used in Digital Cinema, Key Delivery Messages, server tests etc. Also feel free to check out progress reports about "Dietrich":https://github.com/wolfgangw/dietrich/wiki, a digital cinema authoring tools suite.
+p. Read [[Mystery Meat]] to learn where the beef is. [[Frequently asked questions]] lists a number of issues that seem to come up again and again. See [[Links]] for some excellent articles related to digital cinema. [[DC Auth Blog]] is my notebook about digital signature, essence encryption and KDM generation, mostly. Couple of useful things in there. [[Digital Cinema Authentication]] is a gritty, bare-faced collection of technical notes, all about certificates used in Digital Cinema, Key Delivery Messages, server tests etc.
 
 p. If you find errors or would like to contribute please "get in touch":http://github.com/wolfgangw.
 
@@ -17,9 +17,9 @@ p. I work at the Munich Filmmuseum, Munich's municipal cinematheque, which house
 p. What we take away from tracking down and screening thousands of film prints throughout the years, are, from a technical point of view, two major trends:
 
 * Significant deterioration of most prints (not only old prints)
-* Serious and, in many cases, scientific effort and investment to restore and secure select historic works and produce new negatives and screening prints
+* Serious and, in many cases, scientific effort and investment to restore and secure select historic works and produce new digital masters.
 
-p. In other words: While some select works enjoy proper attention and care, large parts of our film heritage are literally doomed, mostly due to the lack of incentive and the significant costs of re-releases to screening prints. It became clear that digital tools would offer a chance, at least, to improve that situation. So we were thrilled when, in the summer of 2009, we could muster the budget to take our first steps into this promising terrain.
+p. In other words: While some select works enjoy proper attention and care, large parts of our film heritage are literally doomed, mostly due to the lack of incentive and the significant costs of re-releases. It became clear that digital tools would offer a chance, at least, to improve that situation. So we were thrilled when, in the summer of 2009, we could muster the budget to take our first steps into this promising terrain.
 
 p. To establish an open platform for digital cinema production and distribution was the general idea of the "Digital Cinema Initiative":http://www.dcimovies.com/ and their "specification":http://www.dcimovies.com/specification/index.tt2. Much like the __35mm__ platform (specified in 1916) which has had a lot of breath.
 
@@ -36,9 +36,7 @@ p. Because DCI was aiming for a well-defined digital cinema standard the enginee
 
 p. A DCDM is transformed -- via a meticulously defined process -- into a DCP.
 
-p. See [[Open source tools for a digital cinema pipeline]] for commandline examples (keeping in mind that, due to the nature of these ad-hoc examples, the border between DCDM and DCP can be rather blurry).
-
-p. See [[Cinemaslides]] for a DIY glue tool to create slideshow (or motion picture, for that matter) DCPs. It can, in a proof-of-concept kind of way, build encrypted DCPs and generate KDMs (Key delivery messages).
+p. See [[Open source tools for a digital cinema pipeline]] for commandline examples.
 
 p. The required information and knowledge is, while public, somewhat buried in man-pages, specs and SMPTE standards. However, there is no reason DCDM/DCP production should remain more complicated and opaque than, say, the creation of DVDs or BluRay media.
 
